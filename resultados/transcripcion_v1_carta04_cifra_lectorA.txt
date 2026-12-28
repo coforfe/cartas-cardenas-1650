@@ -1,0 +1,32 @@
+# Carta 4 (Londres, 23-IX-1650 al pie), cifra. Imágenes 021 (renglones de cifra 01-09), 022 (01-14) y 023 (01-04). Lector A (Claude),
+# 2026-12-28, protocolo v1. No se corrige. Transcrita para la prueba 1 (predicción sellada en af057e8), antes de ver el descifrado.
+# Claro intercalado: 021, la derrota del ejército escocés el 13 de setiembre (Dunbar), con muertos, prisioneros, banderas y piezas;
+# 022, el aviso llegó el sábado 17, Cromwell en Edimburgo y tomada Leith, con 44 piezas de cañón.
+# En 022_07 hay una añadidura encima del renglón («4 ∞, lu el»), que se copia entre corchetes y no se cuenta.
+021_01: 4* 35 ma m so 55 et ro 7 at el t 43 di f
+021_02: at dal ne f m 37 er n. mo ig di' na 2 no 36 3 35 170 , ne
+021_03: 55 pa re xa m4 45 ir 28 m ta no vin' lu el re 34 e 38 n
+021_04: t- n 55 3 55,, re 52 x 41 e ne la 47 n xa di 3 ri no lu q
+021_05: 70 46 mi^o di' na ne 18 dal g 3 g 35 7 mi' na ne 3 55 18 la
+021_06: m 35 mil q ne 18 lu x lo 38 4* le 48 3 55,, xa na no OT? 45
+021_07: e 73 3 el 53 n ro 7 el 46 me 35 e no 55 lo u 47 7 er ma ti 40 mi
+021_08: re 35 170 55 so e 53 si le e 4* 3 ur 55 38 n si e 30 lu q mo e
+021_09: si e 53 n q 3 re 34 45 no n 4* [claro: el buen suceso que sus armas han tenido en Escocia…]
+022_01: 4* 55 xa ri' no ru me ro el la e 53 ro q 55 ro 38 36 lo
+022_02: mi' 3 er ma ti' 40 m 35 25 so 18 ne n mi' fa ne 18 van
+022_03: q 35 du x 20 28 m 54 40 ne el so gos 4* [claro: Este aviso llegó sábado 17 de setiembre…]
+022_04: 4* ti' er ra re 55 el si 3 t
+022_05: mi' ne e si' f lo 37 30 45 at van 3 ra 37 m ne el mo
+022_06: mi' 3 43 lu mi' er no re si 41 m 3 18= 6 lo m re 34
+022_07: 48. 180 [encima: 4 ∞, lu el] tan,, ne t 46 re m 55 el so da so m4 xa lo 45 25 mi'
+022_08: 37 so no at la m 35 mil 35 mo e 55,, n so 55 ne re 3 da
+022_09: 136 ne 3 55 18 ven 4*.
+022_10: 4* el 53 n mi' al xa e L 45 q no 3 55,, 38 n 148 n ne 18
+022_11: la m 35 mil 7 ne fol el 55 7 x 42 ar ne si m= 3 43
+022_12: da mo e ma m 30 ne da ma= 18 3 f 4* er 55 re 7 x=
+022_13: 55 / e 7 6 7 3 ar na er L 46 el so n no n 40 mi' or el
+022_14: 35 xo n 52 37 na u lo m 35 ta m q 180 re mo e XX 52
+023_01: 44 ar 38 n du x 43 n ru me ro n ne el si 44 x
+023_02: do p4 4* mo e 55 la 46 me re 3 27 m ta 45 ne ta
+023_03: 41 45 55 mi' 27 nu' 18 mil lo u 45 el le 45 m re
+023_04: tu so mi' or er et 4* [claro: Dios g[uar]de a V.E. los muchos años que deseo. Londres 23 de setiembre 1650]

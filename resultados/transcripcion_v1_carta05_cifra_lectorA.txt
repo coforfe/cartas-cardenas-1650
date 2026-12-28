@@ -1,0 +1,56 @@
+# Carta 5 (Londres, 30-IX-1650 al pie; sin cubierta), cifra. Imágenes 026 (renglones de cifra 01-14), 027 (01-22) y 028 (01-16).
+# Lector A (Claude), 2026-12-28, protocolo v1, leída sobre la imagen entera (sin recortes). No se corrige.
+# Transcrita para la prueba 1 (predicción sellada en af057e8), antes de ver el descifrado.
+# Antes de la cifra, en claro (026): faltan las cartas de Flandes; ha recibido la de V.E. de 27 de agosto con buenas nuevas de su salud.
+026_01: 4* 3 38 55 vin te xa ta e na no 36 mi 30 ne 35 6 ig g 46
+026_02: ri' or 55 xa 135 er el so gos 35 lu x m si 7 6 f 36 e so ne ru
+026_03: ti' mi n L 48. lu x no ne mi' m 3 vin 55 3 ur 55 36 n xa
+026_04: 41 no lu q re e ri lo 36 38 el ta n 55 er t-? 43 re 36 n ne'
+026_05: rog? mo e et ma n 52 33 ne 38 n mu 17 la no n er x m4
+026_06: q la ra e 3^o te 40 g 3 m 55 ri 43 re 36 n na' re 35 53 ta
+026_07: 45 e x 18 38 n 74 lu mi x 46 e 4* g lo e ne 45 e 55 ur
+026_08: ne 37 53 ne so e so x 43 m ti' na u mo te 52 no er 7 40 vi'
+026_09: lu lo 37 ma g 3 u 6 52 na lo m so 18 er 35 46 at g 48
+026_10: si t mi' or ne sil 43 ne di 3 33 g 3 m ne 146 / ir ti 42 na
+026_11: u 4* ta po m mil xa m4 e no re ir 28 m ta no n lo m f- n
+026_12: ne 18 ti n to la m 35 mil q te m ma ne 46 n ne 3 55,, 55
+026_13: xa e el so no er t- 55 lo m xo ti' mi' mi' el ma ru 3 36 n
+026_14: ru me mi no n er ta u 47 u q er re di m4 xa e ri no
+027_01: mi' de m van 7 x me n 38 n ne 37 e 55 e si n ra ma
+027_02: no n ne 35 XX OT? 36 ri 3 g 3 xo m ma no n 4* q 3 ir
+027_03: si e 33 lo m ri e nu na 55 ri' 43 re 36 n na ro 7 er el si
+027_04: lu e 53 le m ne 46 to n 35 3 27 mi' or ne 38 n D el
+027_05: q 35 3 ti' n so u^3,, 55 mo e OT? 45 e L 45 da 60 re xa di' ar
+027_06: g no 46 nu mi' er no 4*.
+027_07: 4* ne el mo mi 3 ni me e 55 t 48 tu et re er ma ti 40 da
+027_08: xa mi 3 el si m 37 e OT? mo e ir si e 53 ne f mu lo m
+027_09: 3 55 18 lu el 53 55 el ne tu fa 6 ig lo m so e mi 3. 4* ne
+027_10: 3 55,, 36 xa e x. ig di 3 no el 53 n mi al ro mo m= f
+027_11: ne gos 177 46 28 m g 3 m et y. le 48. et ten el so so
+027_12: e 3 ne 35 e [tachado] no 55 ri 27 mi 18 mil lo u 45 ma ig le
+027_13: 3. m tu fo n mi al er 3 55 18 la il lo m 35 el si 46 37
+027_14: na u ne 18 q 47 37 m ne 18 ten 4*
+027_15: 4* lo mo 114 ne xa de m 18 36 30 no 3 35 6 n 55 ne
+027_16: 7^o 6 a OT? L. et dal ne OT? 38 n si m q 35 g 47 e me. ra
+027_17: 6 ra de 18. xi 60 n ne 18 van mi 29 e 53 55 xa di 3
+027_18: er el si ven. tu 47 f 35 g 47 e me ra q at dal mi me
+027_19: e 36 x ig di 3 45 e at lap? la 35 52 43. 43 si 42
+027_20: er no lo m re 34 48 re t 47 x er el si ven g mo
+027_21: e mi 37 x et 3 to m ne 38 n D el 4*
+027_22: 3 55,, re xa lu lo 37 ma no 55 148 n ne fil le 36 3 48
+028_01: e 206 ta 35 30 mo e 3^H 148 n ne D el 55 7 x 42 ar ne
+028_02: n ti m 40. mo e ma m 30 ne tu fo 7 3 38 m q 55
+028_03: 53 ta 48 e 38 n 2^H g et 163 135 / 48 e 3 li 55 4* 44
+028_04: x da 55 xa li ma no tu fo 3 38 n ne 18 la m 35 mil
+028_05: q 38 n ir si 46 ra no n 36 da e so e et OT? 47 53 ro
+028_06: 37 mi so e no at 75 ne el so no 178 53 te 192 mo e
+028_07: fil q 3 re 34 46 e et mo te m mi f lu el ne 163 / ta
+028_08: 41 45 re^o OT? 7 6 45 35 49 6 40 er si 45 ne 18 4* le
+028_09: 48 ti er L 45 n 43 3 ma da 46 e mo e 38 ne el
+028_10: mo mi 3 nu no 55 la re e 3. 48 54 45 3 de x m
+028_11: so mo e t- / mo 48 40 4*
+028_12: ne pol 43 re 52 xi 41 to 146 4* ne 6 m 35 e na 36
+028_13: 3 q ne 55 35 le n si ar na so e 7 6 7 3 er 3 55 18
+028_14: ven 55 er nu lo 37 e xa e tu x m 53 er 7 40 re ta
+028_15: 40 XX 171 n mo e 55 t- 55 na 45 46 nu mi no 3
+028_16: ti re 45 lo 36 el so no 4* [claro: Dios g[uar]de a V.E. muchos años como deseo. Londres 30 de setiembre 1650]

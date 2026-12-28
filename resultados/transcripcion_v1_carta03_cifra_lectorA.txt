@@ -1,0 +1,70 @@
+# Carta 3 (Londres, 16-IX-1650 al pie; cubierta 15-IX), cifra. Imágenes 013 (renglones de cifra 01-13), 014, 015 y 016.
+# Lector A (Claude), 2026-12-28, protocolo v1. No se corrige. Transcrita para la prueba 1 (predicción sellada en af057e8), antes de ver el descifrado.
+# Antes de la cifra, en claro (013): «Dos cartas de V.E. he recibido juntas esta semana, de 12 y 20 de agosto…».
+# Signos nuevos: «O-» óvalo cruzado (013_06); «p4» = «ρ» con un 4 debajo (014_08, 014_23); «f-» = f con raya; «4^H» = 4 con una H volada;
+# «OT?» = otras formas («{», «2» sobre T, «e» subrayada).
+013_01: 4* 38 n ne el si la m 35 mil 43 mo e si e 53 n mo e xa
+013_02: de m be 3 di x m 53 38 n g 37 x 33 n t- / lo n so 55 el t 43
+013_03: di 3 vin xi mi' x 48 e 38 6 n lo' er 35 ri' OT? 7 6 er si 53 ta
+013_04: e no 35 n ma m so n ne 38 n ra me m no si n g x ig di ar
+013_05: no te 35 n ti al ri' e 3 lo 47 m 4* g 3 35 55 57 55 mi' ne 55 te
+013_06: 7 6 f 35 da e 38 n g 46 7 6 36 32 el ne O- m' 60 et rog ne
+013_07: el so no 55 et 35 34 43 te 46 mo 43 mi 3 lo m so 18 43 le e?
+013_08: ra da 55 lo mi' 3^o 36 30 m 42 e 34 e g 46 7 6 36 32 f 4*
+013_09: g gu n mil re t 46 x 55 177 na m 3 er si e ne m el 53. 3 lo 45
+013_10: x 48 e 38 n g 37 x 33 n g 53 ta 48 e 35 n ma m so n ne 38 n
+013_11: 46 37 32 f ro n 55 7 x 42 ar er 124 n. no e ne 43 xa m4 48
+013_12: e mo ra f- / 55 53 ma re at el so no ne ru n mo ra n ri 43
+013_13: el 3 35 mo lo 45 e g 3 ne at 34 e m' 41 48 177 38 n el 54 mi' ar si n.
+014_01: ne 18 re ti 40 47 f ne ra e L f ten? 4* q 74 lo m 35 xi
+014_02: 36 pe n 55 re xi mi' x 48 e er ten ne 35 ven / x 37 ra de L.
+014_03: re OT? g 48 xi de 55 42 e 34 e ru lo mi' 53 ne el so mo 48 40
+014_04: 7 3 pa 3 el 54 mi' 3 m 3 38 n re ti 40 47 el 55 29 x 45 ne 18
+014_05: 3 q 29 e na no n 177 D el xa e lu lo 37 ma no 55 35 n ma
+014_06: m so n ne el 53 n la u 46 n mo e si 42 ar mo ra n.
+014_07: mo e L 45 et el so no 4* le 48 38 mi' x m 53 el 55 43 xa di 3
+014_08: er 124 / n mo ra f- / 55 53 ma re at g 46 re e si p4 4*
+014_09: g el 53 re mo 43 me er 55 el so re ta 40 be xa e x ig di 3 no
+014_10: 38 n g 37 x 33 n ri' e 3 lo 47 m q ri' e 18= x 30 m 3 146 /
+014_11: ne 38 n 46 37 32 f ro n 4*.
+014_12: 4* ne el mo mi 3 t- / e 55 re xa e 3 61 n so no 35 n mi 26
+014_13: 46 e mi' al 55 xa di 3 er L 46 eo? van 3 55 18 la m 35 mil
+014_14: q 38 n g 46 m' ma e si n. q 55 re xa e 7 42 no tin n mo
+014_15: e xa de m et van 27 m ta no 7 40 ne t 35 45 mi' or 55 36
+014_16: g 46 re e so 48 e. ne si n so e no 38 n g 48 me m' ti er 53 n
+014_17: ne ru la u 46 q 35 q no 35 L 47 3 ne 35 ta u 46. g
+014_18: to n L 45 e no 3 m= x le e 52 ti er 53 ne xa de m re OT? 6
+014_19: no 38 n ti n to n 35 n 4* g ne' ta n ne xa de m 38 27 m
+014_20: ta no 36 xi mi' x 48 e 55 er 7 40 q OT? 36 ri 3 38 lu lo 37 ma'
+014_21: re et ti n to re e so no er 7 40 ri m4 55 m4 ta e ne le
+014_22: 42 si e mi' 3 no e ne g 48 si p 53' 55 re xu ti m4 da 3 dil
+014_23: q at p4 ne t- q OT? 36 ri 3 q re f lo 37 33 3 ne 26 e ne m 35
+015_01: er 180 lu mi' x re 4* 55 el mo ra xa m 53 er L 46 si 42
+015_02: na. q 55 3 55,, re xa el L 45 40^o no 144 4* le 48 po 43 te
+015_03: ta 45 7 6 18 38 ne 18 38 lo m 55 et mi 3 55 re 46 ro 18 di
+015_04: f 3 er L 45 m er el mo mi' 3 x 45 mul 55 7 6 42 x re
+015_05: er tin / n el so n ir mi' OT? 42? na ne n q x p L 45 7 3 30 e
+015_06: mi' al 4* el so re el L 45 e no ma na mi 3 t- ne
+015_07: 55 xa pa e le 36 3 no lo m 55 38 n y re xa m4 e 7 x mi' 43
+015_08: n q et ne el mo me re n 29 x 45 pa ne 35 n 28 m 52 27
+015_09: ma mi' or el 46 28 m g 3 no mo e du er 33 18 le ne gus
+015_10: 55 36 xa di 3 18 36 30 no ne 35 n 6 n 35 n ne el mo mi' 3
+015_11: 4* q ne 3 55,, re x ig di ar 4^H ti' 18 ma da 18 38 n g 6
+015_12: ti 18 OT? n er 46 29 x m 7 f ne 18 y ne t 48 lu et 3
+015_13: ma m 33 ne 18 da' 48 e ne OT? 46 g 4*
+015_14: 4* ne 6 m 35 e na re 52 x 41 e 49 6 41 n 44 x da n 177 38 n
+015_15: 6 m 35 e ne re n lo m 55 el 53 n mi' al re xa e na no OT? 45
+015_16: mi' al lu lo 37 ma n lo m 35 53 ta ne 7 3 si 28 m lo?.
+015_17: q 29 x m si ne nu e ma 40 e q 163 / n g 35 g al L
+015_18: 136 mil lo m 35 ne fa m 36 to e er ut 53 42 3 mo e 55
+015_19: t- 7 3 ma na mi' 3 xe ta 18 or le f m 4*
+015_20: 4* ne pol? xa du et 53 3 55,, ur 148 D 55 29 x 4^H te re
+015_21: n xa 3 37 n do 3 ma m 30 no ne te m ma e mi' al lo m
+015_22: 55 et il ne 18 la m 35 mil 43 36 xe 60 er L 45 m. mu
+015_23: po ma li so e 46 27 x 46 55 18= x 30 45 e 3 138 ne e L 48
+016_01: ne no n mi' al 4^H 148 n ne g 46 ra 45 38 n D el
+016_02: xa e 53 ta no ne 38 n 55 7 x 42 ar 3 57 n do 3 ne 18
+016_03: lo 45 ri 18 4* mo e 55 re xa lo 45 el L 46 fa no 144
+016_04: t- / g 35 g 3. le 48 43 re ri da n so 45 3 48 ig le m
+016_05: 35 gus ne tin lu e 53 43 le m ti' 52 er no el so 192
+016_06: 38 n x ig da 45 g L er 55 re xa m4 e 7 43 n g 163 n 4* [claro: Dios g[uar]de a V.E. muchos años como deseo. Lond[re]s 16 de setiembre 1650]
