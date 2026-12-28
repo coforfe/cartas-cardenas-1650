@@ -286,3 +286,14 @@ comprobarla. Eso permite:
 - Según la ficha, son documentos de dominio público que «pueden reproducirse y utilizarse sin permiso previo», con mención al Ministerio
   de Cultura y cita del archivo, la signatura y la URL de PARES (comprobado el 2026-12-28).
 - Reservado en Cyphersolver: https://github.com/dbourdeau/cyphersolver/issues/4743
+
+## Edición y publicación (2026-12-28)
+
+- **Lectura comentada** en `lectura_cartas_cardenas_1650.md` (español) y `lectura_cartas_cardenas_1650.en.md` (inglés): de qué trata cada
+  carta, con su tabla y su parecido. Los resúmenes salen del descifrado de la época.
+- **Clave legible** en los dos README, entre las marcas `<!-- clave -->`. La escribe `analisis/clave_en_readme.py` desde las dos tablas
+  congeladas, sin cambiarlas: no se corrige a mano.
+- **Comprobado antes de publicar:** `leer_todas.py` da las mismas lecturas y el mismo resumen que el commit `f2c1e2e`; las fases
+  `comprobar` de las pruebas 1 y 2, ejecutadas en una copia limpia del repositorio, dan los mismos resultados.
+- El renglón de ejemplo de los README (carta 11, renglón 063_02) es la salida literal de la tabla B, cotejada con
+  `resultados/lecturas_v1/carta11.txt`.

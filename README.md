@@ -1,0 +1,240 @@
+# The cipher letters of Alonso de Cárdenas, ambassador in London, to the Duke of the Infantado, 1650-1653: a reproducible study
+
+**English** · [Español](README.es.md)
+
+**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas).**
+
+> **Status:**
+> - **Two keys rebuilt and tested**, each with its prediction sealed before looking:
+>   - table A (September to November 1650) reads three letters that were not used to build it, with 89-90 % of their lettering;
+>   - table B (from November 1650 to 1653) reads two letters held out from the start, with 81 %.
+> - **Every letter has its period decipherment** behind it. What is new is the key and the system, not the content.
+> - We have found no earlier reading of these keys. Reported on Cyphersolver (<!-- aviso -->[notice 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
+>   It **still needs** review by an expert.
+
+**Go to:** [What they say](#what-they-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) ·
+[Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [Limits](#limits) ·
+[Reproduce it](#how-to-reproduce-it)
+
+## Executive summary
+
+*Last updated: 28 December 2026.*
+
+Between 1650 and 1653 **Alonso de Cárdenas**, Philip IV's ambassador in London, wrote every week to the **Duke of the Infantado**,
+ambassador in Rome and later Viceroy of Sicily. Thirty-seven letters survive in the Archivo Histórico de la Nobleza (Toledo),
+OSUNA,CT.13,D.1(1-37), published by the Spanish Ministry of Culture on PARES. Thirty-six have a part in cipher and, behind it, the
+decipherment made by the duke's secretariat.
+
+This is a historical and linguistic study. «Cipher», «key» and «decipher» refer only to these seventeenth-century letters.
+
+![On the left, lines of cipher with numbers and syllables, such as «et 60 es 173 53 40 55»; on the right, in ordinary handwriting, «De aqui lo que se offrece decir a V.E. es que el Rey no ha salido de Escocia»](docs/img/cartas_1650_cifra_y_descifrado.jpg)
+
+*Letter 11, of 11 November 1650. Left, the beginning of the cipher (view 63 of the viewer); right, the beginning of the period
+decipherment (view 66). Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37), PARES 3939367; cropped.*
+
+### What we know
+
+- **There are two tables, not one** (checked): the letter of 4 November 1650 is read with table A (0.87) and that of 11 November no
+  longer is (0.17); with table B it gives 0.87. The change falls between those two dates, and table B is still in use in 1653.
+- **Both belong to the same family** (checked in the tests):
+  - a consonant-vowel **written syllable** is read with another consonant and the same vowel: in table B, `no` = «co», `pe` = «de»,
+    `ga` = «la»;
+  - **two-digit numbers** go in rows of five: in table B, 50-54 = na ne ni no nu;
+  - a **nomenclator** gives frequent words numbers of their own: in table B, 60 = «que», 173 = «rey» (king), 174 = «reyno» (kingdom);
+  - there are **signs with no value**, such as the crossed 8, which opens and closes the passages.
+- **The tables read text that was not used to build them** (checked): tests 1 and 2, below.
+
+### What we do not know
+
+- The nomenclator words that occur only a few times: the aligner gives some of them in pieces (161 = «ortug», 162 = «ugues»).
+- Whether the period decipherer made mistakes or left things out: we have not compared it letter by letter.
+- Whether these tables are related to those of London 1624 and 1687, in the same series: we have not measured it.
+
+## Historical context and people
+
+- **[Alonso de Cárdenas](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(ambassador))** (c. 1592-1664) writes the letters. He was
+  Philip IV's ambassador to England and stayed in London after the execution of Charles I, when the kingdom became the
+  **[Commonwealth of England](https://en.wikipedia.org/wiki/Commonwealth_of_England)**.
+- **The [Duke of the Infantado](https://en.wikipedia.org/wiki/Duke_of_the_Infantado)**, Rodrigo de Sandoval y Mendoza, receives them: in
+  1650 as ambassador in Rome; in 1653 in Palermo and Messina (inferred from the covers).
+- **[Oliver Cromwell](https://en.wikipedia.org/wiki/Oliver_Cromwell)** appears in almost all of them: the Scottish campaign of 1650 after
+  the [Battle of Dunbar](https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)), the Representative Body of 1653
+  ([Barebone's Parliament](https://en.wikipedia.org/wiki/Barebone%27s_Parliament)) and its dissolution in December.
+- **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_England)**, king in Scotland, among the Scottish factions.
+- **[Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham)**, the English resident killed in Madrid in 1650. His death, unpunished,
+  weighs on every dealing.
+- **[Philip IV](https://en.wikipedia.org/wiki/Philip_IV_of_Spain)**; the «tyrant of Portugal», John IV of Braganza; and the
+  **[First Anglo-Dutch War](https://en.wikipedia.org/wiki/First_Anglo-Dutch_War)**, which fills the letters of 1653.
+
+## What they say, in Spanish and English
+
+The annotated reading, letter by letter, is in [`lectura_cartas_cardenas_1650.en.md`](lectura_cartas_cardenas_1650.en.md) (in Spanish,
+[`lectura_cartas_cardenas_1650.md`](lectura_cartas_cardenas_1650.md)).
+
+**In English.** In 1650 the English republic does not recognise Cárdenas as ambassador: his post is opened and his letter of credence
+is only admitted months later. The letters follow Cromwell's campaign in Scotland and the ambassador's great fear: that London will
+recognise the «tyrant of Portugal» and settle with France, while Spain lets the chance slip. Those of 1653 follow the war with Holland,
+the peace talks, the Spanish silver seized by English ships and Cromwell's government, up to the dissolution of Parliament in December.
+
+**En español.** En 1650 la república inglesa no reconoce a Cárdenas como embajador: le abren el correo y tardan meses en admitir su
+carta de creencia. Las cartas siguen la campaña de Cromwell en Escocia y el gran temor del embajador: que Londres reconozca al
+«tirano de Portugal» y se arregle con Francia, mientras España pierde la ocasión. Las de 1653 siguen la guerra con Holanda, las
+negociaciones de paz, la plata española apresada por barcos ingleses y el gobierno de Cromwell, hasta la disolución del Parlamento
+en diciembre.
+
+**A sample line** (letter 11, line 2 of the cipher):
+
+| | Text |
+|:---:|:---:|
+| Cipher | `et 60 es 173 53 40 55 gi po pe et no ni L? 56 lu a go r` |
+| Table B, sign by sign | es que el rey no a sa li do de es co ci a se gu n lo s |
+| Period decipherment | es que el Rey no ha salido de Escocia, segun los |
+| English | that the King has not left Scotland, according to the |
+
+<!-- clave -->
+
+## The key and the cipher system
+
+The embassy used two tables of the same family: table A until 4 November 1650 and table B from 11 November. In both, a written syllable changes its consonant and keeps its vowel, two-digit numbers go in rows of five, and there is a nomenclator of words and signs with no value. What follows is written by `analisis/clave_en_readme.py` from the frozen tables; it is not edited by hand. A «·» in the table stands for «any vowel».
+
+#### Table A: 7 September to 4 November 1650 (letters 1-10)
+
+**Written syllables.** A consonant-vowel syllable is read with another consonant and the same vowel:
+
+| Written | Read | Example |
+|:---:|:---:|:---:|
+| `d·` | b· | `da` = ba |
+| `l·` | p· | `la` = pa |
+| `m·` | c· | `ma` = ca |
+| `n·` | d· | `na` = da |
+| `r·` | s· | `ra` = sa |
+| `t·` | m· | `ta` = ma |
+| `x·` | h· | `xa` = ha |
+
+**Reversed syllables.** A vowel-consonant syllable changes its final consonant:
+
+| Written | Read | Example |
+|:---:|:---:|:---:|
+| `·l` | ·s | `el` = es |
+| `·r` | ·n | `er` = en |
+| `·t` | ·l | `et` = el |
+
+**Numbers in rows of five.** The first number of the row gives the consonant and the place gives the vowel (a, e, i, o, u):
+
+| Row | Read |
+|:---:|:---:|
+| 25-29 | fa fe fi fo fu |
+| 30-34 | ga ge gi go gu |
+| 35-39 | la le li lo lu |
+| 40-44 | na ne ni no nu |
+| 45-49 | ra re ri ro ru |
+| 50-54 | ta te ti to tu |
+| 57-61 | ja je ji jo ju |
+
+**Single letters, numbers and signs**: `3` a · `6` i · `7` v · `18` l · `19` m · `43` no · `55` que · `60` jo · `98` lo · `e` n · `f` o · `g` y · `ig` m · `m` r · `m4` lla · `m=` rr · `n` s · `q` y · `t` c · `u` d · `van` rey · `x` e · `y` f
+
+**Syllables that do not follow their row**: `da` ba · `de` be · `fe` che · `fo` yo · `lo` po · `po` yo · `qi` ne · `si` te · `so` ta · `ti` mi · `xe` ce
+
+**Nomenclator: words with a sign of their own**: `10` aviso · `70` bien · `72` buenos · `74` como · `75` consejo · `85` consideracion · `93` conveniente · `124` ellos · `135` hecho · `136` particular · `144` mucho · `163` otra · `176` particular · `177` para · `192` resolucion · `207` señor · `2ot` satisfacion · `D` ingles · `dil` su magestad · `dol` estado · `fal` flandes · `fil` francia · `fol` frances · `gi` catolico · `go` ciudad · `gos` gente · `gu` guerra · `gus` guerra · `lot` carta · `mil` mente · `mol` medio · `mul` ministro · `pol` portugal · `poz` portugal · `rog` secretaria · `t-` aquello · `ten` tiempo · `tin` todos · `tos` trata · `vin` v.e.
+
+**Signs with no value** (nulls or punctuation): `/` · `4*`
+
+*Table A was closed and sealed before test 1. Word equivalents with few cases are less certain.*
+
+#### Table B: 11 November 1650 to December 1653 (letters 11-37)
+
+**Written syllables.** A consonant-vowel syllable is read with another consonant and the same vowel:
+
+| Written | Read | Example |
+|:---:|:---:|:---:|
+| `c·` | j· | `ca` = ja |
+| `d·` | d· | `da` = da |
+| `f·` | y· | `fa` = ya |
+| `g·` | l· | `ga` = la |
+| `l·` | g· | `la` = ga |
+| `m·` | c· | `ma` = ca |
+| `n·` | c· | `na` = ca |
+| `p·` | d· | `pa` = da |
+| `r·` | t· | `ra` = ta |
+| `s·` | r· | `sa` = ra |
+| `x·` | c· | `xa` = ca |
+| `y·` | p· | `ya` = pa |
+
+**Reversed syllables.** A vowel-consonant syllable changes its final consonant: `ac` an · `as` al · `at` as · `ec` en · `es` el · `et` es · `ic` in · `oc` on · `ot` os · `uc` un · `us` ul
+
+**Numbers in rows of five.** The first number of the row gives the consonant and the place gives the vowel (a, e, i, o, u):
+
+| Row | Read |
+|:---:|:---:|
+| 30-34 | ba be bi bo bu |
+| 35-39 | fa fe fi fo fu |
+| 45-49 | ma me mi mo mu |
+| 50-54 | na ne ni no nu |
+| 55-59 | sa se si so su |
+| 95-99 | na ne ni no nu |
+
+**Single letters, numbers and signs**: `2` a · `3` a · `7` s · `8` b · `9` y · `10` n · `13` p · `16` i · `17` l · `20` l · `22` n · `23` p · `25` t · `26` x · `38` f · `40` a · `41` e · `42` i · `43` mi · `44` u · `60` que · `66` bi · `76` di · `79` d · `85` as · `93` el · `97` el · `120^+` pe · `141)` mto · `14^+` d · `2+` os · `20i` be · `2^+` dos · `3-` l · `36-` e · `3i` be · `4i` e · `5-` so · `60÷` qui · `6^+` e · `8^+` qua · `C_` a · `Ja` d · `L` a · `Lu` gu · `O_` lga · `P_` aq · `X` o · `a` n · `ae` an · `b-+` co · `d` b · `den` u · `don` en · `e` m · `ee` en · `er` uga · `et-` es · `f` l · `fen` anc · `ff` nz · `g` y · `h` g · `h-` g · `i` e · `ie` in · `l` x · `loi` b · `m` e · `miu` ci · `n` f · `o` a · `o^{8}` u · `oen` des · `p` i · `por` dos · `q` d · `r` s · `rim` ti · `s` t · `u` r · `ue` un · `x` o · `y` z · `{` a · `÷` ui
+
+**Syllables that do not follow their row**: `ma` ma · `me` em · `qi` e
+
+**Nomenclator: words with a sign of their own**: `67` buena · `83` spana · `84` anol · `98` stado · `108` genl · `109` guera · `111` c · `112` guera · `118` ngles · `142` medio · `143` inis · `144` nego · `147` sario · `150` nabio · `157` ange · `160` port · `161` ortug · `162` ugues · `167` robi · `168` paz · `169` per · `170` puert · `173` rey · `174` reyno · `177` repca · `180` sum · `193` tiemp · `194` todo · `196` mbien · `201` e · `611` ta · `20-` ando · `37-` acer · `3^8-` tres · `4^+` uatro · `9-` como · `D` rmada · `bi` trata · `bl` trata · `dan` landa · `g-` como · `oan` olan · `oon` orden · `pun` araqu · `ral` resol · `san` sobre · `sen` serbo · `son` isfac · `til` trata · `tu` trata
+
+**Signs with no value** (nulls or punctuation): `4` · `6` · `8-` · `∧`
+
+*Table B values are given as the aligner produced them. Some are pieces of words (161 = «ortug», 162 = «ugues»), because the aligner shares the letters of one word among neighbouring signs; the period decipherment reads «portugueses» (the Portuguese). Only signs seen at least twice, whose leading value wins in 35 % of cases or more, are listed.*
+
+<!-- /clave -->
+
+## Recent changes and conclusions
+
+### The two keys of the London embassy, rebuilt and tested · 28 December 2026
+
+![Cipher of letter 11 and its period decipherment](docs/img/cartas_1650_cifra_y_descifrado.jpg)
+
+*Letter 11 (11 Nov 1650), the first written with table B. Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37),
+PARES 3939367; cropped.*
+
+- We transcribed the cipher and the period decipherment of the 36 letters in cipher.
+- The embassy changed table between 4 and 11 November 1650.
+- Both tables, rebuilt from the cipher-decipherment pairs, read letters that were not used to build them: 0.89-0.90 for A and 0.81 for B.
+- With every letter read with its table, the match with the decipherment runs from 0.77 to 0.95.
+
+## All the tests, in order
+
+| Test | Question | Result | Verdict |
+|:---:|:---|:---:|:---:|
+| 1 | Does table A, closed and sealed, read letters 3, 4 and 5? | 0.891 · 0.886 · 0.898 (threshold 0.688) | **Confirmed** |
+| 2 | Does table B read the held-out letters 13 and 26? | 0.810 · 0.805 (threshold 0.531); letter 13 with table A, 0.191 | **Confirmed** |
+
+The full records, with controls and sealed predictions, are in [`informe_cartas_cardenas_1650.md`](informe_cartas_cardenas_1650.md)
+(in Spanish).
+
+## Limits
+
+- **One reader per letter.** The cipher of each letter was copied by a single reader (Claude or a sub-agent that did not see the key).
+  A second reader and a consensus version are still missing.
+- **The match measures the lettering, not the meaning.** The missing 10-20 % mixes copying errors, doubtful signs, nomenclator words
+  with few cases and spelling.
+- **Table B** has 226 signs with a value. Those with few cases, above all the numbers from 100 to 199, are less certain.
+- **The content was already known:** every cipher has its period decipherment. We have not read any passage that lacked one.
+
+## How to reproduce it
+
+The programs only read the transcriptions of these letters. The photos are not in the repository: they are downloaded from PARES, as
+[`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) explains (in Spanish).
+
+```bash
+python3 -I analisis/prueba_cotejo.py . comprobar
+python3 -I analisis/prueba_tabla_b.py . comprobar
+python3 -I analisis/leer_todas.py .
+python3 -I analisis/clave_en_readme.py .
+```
+
+## Licence and credits
+
+- **Photos:** Ministerio de Cultura. Archivo Histórico de la Nobleza, OSUNA,CT.13,D.1(1-37),
+  [PARES 3939367](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939367). Public-domain documents that «may be
+  reproduced and used without prior permission», citing the source.
+- **This work:** the code is under the MIT licence ([LICENSE](LICENSE)); texts, figures and results under CC BY 4.0
+  ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
+- Transcription, tables and reading made with Claude Code (Claude, by Anthropic), directed by the author.

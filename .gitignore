@@ -1,0 +1,21 @@
+# Solo se versiona lo que está en esta lista blanca
+/*
+!/.gitignore
+!/informe_cartas_cardenas_1650.md
+!/README.md
+!/README.es.md
+!/lectura_cartas_cardenas_1650.md
+!/lectura_cartas_cardenas_1650.en.md
+!/LICENSE
+!/LICENSE-CC-BY-4.0.md
+!/docs/
+!/analisis/
+!/resultados/
+!/datos/
+/datos/*
+!/datos/PROCEDENCIA.md
+
+__pycache__/
+*.pyc
+.DS_Store
+._*
