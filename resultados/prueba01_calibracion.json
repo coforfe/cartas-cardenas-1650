@@ -1,0 +1,11 @@
+{
+ "prueba": 1,
+ "seed": 20370001,
+ "control_positivo_carta1_clave_v1": 0.893,
+ "control_negativo_cruzado": [
+  0.197,
+  0.185
+ ],
+ "control_negativo_barajado_max": 0.482,
+ "umbral": 0.688
+}
