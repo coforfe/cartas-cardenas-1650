@@ -1,0 +1,43 @@
+# Carta 1 (1650), cifra. Imágenes 002 (renglones 01-10), 003 (01-22) y 004 (01-07). Lector A (Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: Burdeos trata de defenderse; se espera la ejecución del acuerdo hecho con el gobernador de «Longon»
+# (Porto Longone), y que desde el 15 de agosto se habrá seguido la rendición de aquella plaza.
+# «OT?» = un signo como «{» (002_02, 003_03) o «ρ» con un 4 debajo (003_20). En 004 un doblez tapa parte del margen derecho.
+002_01: 4* 38 n D el 38 ne re ar
+002_02: 7 6 7 3 mil lo m et ir si 46 n 55 re 36 n ri OT? 7 x ne 3 re
+002_03: 34 45 m et mo te m mi f ne 36 7 at si 3 55 so e 53 ni
+002_04: n 54 m do ma 7 ra da e 38 n li 45 so n fol el 55 mo
+002_05: e 55? 74 mi na u ne 3 55 18 l4? x m 53 ir 26 n so da e
+002_06: 38 n ta 46 n ne q so 37 3 4*
+002_07: 4* ne 35 gu ne el mo mi 3 43 re f y 46 me el so re ta
+002_08: 40 43 de na u ne 6 19 lo m so e mi 3 55 ne' mi' m 3 vin
+002_09: 4* la 46 me 55 t- 7 3 ta n ne el la mi f ne 38 55
+002_10: re le e ra da , lo m 55 38 n el mo me re n mo g?
+003_01: er no 35 el si 46 37 na u ne ru 52 x m= 3 q 35 mo e mi
+003_02: mi' or ne 38 n D el tos e ne 3 35 m 30 m 35 gus g
+003_03: 43 7 x 42 m mo e 124 n 3 60 m 40 na ri' e OT? 45 e ne
+003_04: n 7 er so 57 n 4* q 3 ri re xa e 28 m 52 27 ma no 144
+003_05: la 46 mi' er no 36 n 55 et ten el so^o e 3 ne 35 e si 55 43 lu x
+003_06: ne so m na m er 48 ig le m re 42 er 46 52 45 m re t 48 tu
+003_07: et 4* mu po y re ru n si e so ne 38 n 7 6 7 x 46 n 55 36
+003_08: 7 ar lo m ta m 55 er xi ig di x m 43^o el mo ra re 34 45 4*
+003_09: 38 n ir ne le e ni' er si n mo ti er g ar 3 ne n mo e 27 3
+003_10: m 144 ne 38 n g. 46 n di si 47 3 43 n 55 3 q ne e L 48
+003_11: ne 18 la m 35 mil q 75 ne el so no no e. ne lo m lo 37
+003_12: 52 ma 38 n 53 36 45 da e 4* q 3 ur 55 xa n so 3 f 45 43
+003_13: re xa 7 il 53 3 t. mi or lu lo 37 ma er 55 re ta 42 27 el
+003_14: si el so ne n mo e 27 ar g 3 q 7 43 n q 163 n ma ti 40
+003_15: e 74 xa n so 3 55,, el mi x m 53 55 g 48 mu 45 e et
+003_16: 46 mol q 55 177 lo 41 m 36 er el 53 tos e ne 7 42 m re
+003_17: 38 n ir ne le e mi' er si n q 36 7 x 36 m n. 55 ar si n
+003_18: el so da e tu q f lu el 53 n 4* q 3 55 7 x m na u
+003_19: 43 n el so 47 3 70 55. 38 n g 46 n di si 47 3 43 n 55
+003_20: na re e ne tin lu e 53 ri e ta 43 er et OT? lu el 124
+003_21: n ro e 98 n 55 7 L 45 di x ra e 35 n 192 el 55 et la m
+003_22: 35 mil xu di x 45 53 ta no mo e L 45 fil q pol? 4*
+004_01: 4* 35 3 t mi' or ne xa de m 55,, so no 35 ma de g 3^o 35
+004_02: el so 54 3 ne 18 van ma m 38 n 55 el so XX er 35 e e
+004_03: 57 ne el so go 29 x so e 31 41 45 18 mil 3 XX ti 40 ne
+004_04: ne tin n q so e 53 et mo' e mu m ro ne gos , 3 mu
+004_05: mi' 3^o 7 x m 35 45 re 7 6 x 48 48 e f lo 37 30 n n 3
+004_06: 55,, so m 35 ne 43 fe 3 m= x le e 52 no n ne xa a m
+004_07: 135 192 so e da m da 45 4* [claro: Dios g[uar]de a V.E. los muchos años que deseo. Londres 2 de ¿? 1650]

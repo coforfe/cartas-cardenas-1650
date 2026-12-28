@@ -1,0 +1,43 @@
+# Carta 1 (1650) leída a ciegas con la clave de trabajo sacada SOLO de la carta 2 (analisis/clave_trabajo.py, SHA-256 014a6e74…),
+# ANTES de leer su descifrado (imágenes 5-6). Aviso: la imagen 5 se vio en miniatura al hacer el inventario («texto en claro sobre el Parlamento»), no se leyó.
+# Resultado: sale castellano seguido en casi todos los renglones (Escocia, los independientes y presbiterianos, la estatua del rey Carlos en la lonja).
+# No es una prueba sellada: no se escribió antes cuánto tenía que salir. Signos sin valor o de valor nuevo: tos, gus, gu, 124, 144, ten, mol, van, fil, pol, 19, 70, 98, 135, 192, fe, go, OT?.
+002_01: · lo s embaxador es lo de se an
+002_02: v i v a mente po r el in te re s que se le s si <OT?> v e de a se
+002_03: gu ra r el co me r ci o de le v al te a que ta n to di
+002_04: s tu r bo ca v sa ba n lo s pi ra ta s <fol> es que co
+002_05: n que como ci da d de a que l <l4?> e r to in fe s ta ba n
+002_06: lo s ma re s de y ta li a ·
+002_07: · de la <gu> de es co ci a no se o f re ce es ta se ma
+002_08: na no be da d de i <19> po r ta n ci a que de ci r a v.e.
+002_09: · pa re ce que <t-> v a ma s de es pa ci o de lo que
+002_10: se pe n sa ba <,> po r que lo s es co ce se s co y
+003_01: en do la es te re li da d de su ti e r a y la co n ci
+003_02: ci on de lo s embaxador es <tos> n de a la r ga r la <gus> y
+003_03: no v e ni r co n <124> s a jo r na da si n <OT?> ra n de
+003_04: s v en ta ja s · y a si se ha n fo r ti fi ca do <144>
+003_05: pa re ci en do le s que el <ten> es ta n a de la n te que no pu e
+003_06: de ta r da r en ro m pe r se ni en re ti ra r se <t> ro mu
+003_07: el · cu <po> f se su s te n ta de lo s v i v e re s que le
+003_08: v an po r ma r que en hi m bi e r no es co sa se gu ra ·
+003_09: lo s in de pe n di en te s co mi en y an a de s co n fi a
+003_10: r <144> de lo s y re s bi te ri a no s que a y de n <L> ro
+003_11: de l pa r la mente y consejo de es ta do do n de po r po li
+003_12: ti ca lo s to le ra ba n · y a un que ha s ta a o ra no
+003_13: se ha v is to a <t.> ci on pu po li ca en que se ma ni fi es
+003_14: te es ta de s co n fi an y a y v no s y otra s ca mi na
+003_15: n como ha s ta a que es ci e r to que y ro cu ra n el
+003_16: re <mol> y que para po ne r le en es to <tos> n de v ni r se
+003_17: lo s in de pe n ci en te s y le v e le r s que an te s
+003_18: es ta ba n mu y o pu es to s · y a que v e r da d
+003_19: no s es ta ri a <70> que lo s y re s bi te ri a no s que
+003_20: da se n de todos pu n to si n ma no en el <OT?> pu es <124>
+003_21: s so n <98> s que v <L> ra bi e sa n la s <192> es que el pa r
+003_22: la mente hu bi e ra to ma do co n <L> ra <fil> y <pol?> ·
+004_01: · la a <t> ci on de ha be r que ta do la ca be y a la
+004_02: es ta tu a de l <van> ca r lo s que es ta <XX> en la n n
+004_03: ja de es ta <go> fu e ta n ge ne ra l mente a <XX> mi na de
+004_04: de todos s y ta n to el co n cu r so de gente <,> a cu
+004_05: ci a v e r la ra se v i e ro ro n o po li ga s s a
+004_06: que ta r la de no <fe> a r e pe n ti do s de ha <a> r
+004_07: <135> <192> ta n ba r ba ra ·
