@@ -1,0 +1,45 @@
+# Carta 26 (Londres, 22-VIII-1653), cifra. Imágenes 143 (renglones 01-17) y 144 (01-09). Lector B (subagente Claude, lector nuevo para las cartas apartadas), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (143): ha llegado la carta de V.E. del 1 de julio con buenas nuevas de su salud; queda alegre y reconocido por el favor
+# de dárselas. Después, toda la cifra seguida. Despedida en claro tras 144_09: «Dios g[uard]e a V.E. muchos años como deseo. Londres 22 de Agosto 1653»,
+# firma Don Alonso de Cárdenas; al pie, «S[eño]r Duque del Infantado».
+# Notación (la de los demás lectores de este sistema): «8-» = 8 cruzado por una raya; «8» = 8 sin raya; «7» = «)» o «ɔ» suelto (y dentro de un número,
+# «5)» = 57, «4)» = 47, «3)» = 37); «{» = llave suelta; «÷» = raya con punto encima y debajo (tras 60); «D» = letra grande subrayada; «x» = x con lazo.
+# Signos o marcas que no están en el protocolo:
+# - «2^f-» y «3^f-»: un 2 abierto pequeño (o un 3) con una f pequeña cruzada volada encima (143_02, 143_11, 143_17, 144_02). Lo mismo «140^f-», «200^f-».
+# - «^o»: o volada (143_01 «m^o»). «^v»: v volada (143_13 «o^v»). «'»: marca como coma o acento encima, a la derecha.
+# - «L_»: ángulo «L» con raya debajo (143_02). «D»: D grande con raya debajo (144_05).
+# - «Λ»: ángulo como v invertida; solo en el interlineado de 144_03.
+# - «/»: trazo oblicuo largo que sale de la llave (144_03 «{ /»).
+# - «r»: r de forma «ꝛ», pequeña, suelta (143_02, 143_03, 143_05, 143_09, 143_15-16, 143_17, 144_01, 144_03-05, 144_08-09).
+# - «177?» (143_02, 144_05): 1 seguido de dos formas «ɔ» de un solo seno, con un pequeño gancho; podría ser 133.
+# - «40»: 4 de lazo cerrado como q; «20»: 2 abierto («ꝛo», 143_15, 144_01, 144_04, 144_05). Se distinguen bien en esta mano.
+# - «so» frente a «50»: la s de la sílaba a veces es alta y parecida al 5 de «56»; marcado «50?» donde no se decide.
+# - 144_03 y 144_04 repiten casi la misma secuencia («go 7 la r ro 7 60 23 se re a pi {»); sobre 144_03 hay un renglón de signos interlineados
+#   («8 Λ» repetido), que se copia entre corchetes. Bajo 143_10 hay un trazo de tinta grueso horizontal (bajo «go 7 156»), que no parece signo.
+# - En la cabecera de 143 se ve calcado (no en espejo) el texto de 144_01-05; y en la mitad inferior de 144, el de 143: no se copia.
+143_01: 8- go 60 pe { 60÷ yu m po pe m^o u o 20i? et 8- 60 ya se ne 56
+143_02: 40 mu e 23 gi po o go 7 L_ r pe et ra r 2^f- 177? r ee et re us ri' 48
+143_03: no e 30 re es pe 56 x pe 60 8 ec y ae m a s sa e 30 r, yu
+143_04: et ec ga 40 fa 46 et 3 si 8 m es no a 56 ce so d su a 40 a
+143_05: pa po yo u ga 8 p ro si o h sa m' at yu d gi na r. g o 60÷
+143_06: 56? 40 56 so' ga po pi { pon pa u ga 7 196 yo u es 34 ec 185 60 ru
+143_07: 8 p m so a 8- go m' m u ro et 60 es pe 7 na ga d so 40 57 po h
+143_08: sa a pe pe { e 30 7 ya u re r g 53 46 53 u es pe 7 s so y x pe
+143_09: 150 r ee 8 50? g ee 156,, 8- no a 60 57 56 57 lu p m 56 ga 34 es ra pe
+143_10: po 7 no 47 55 si ot pe oan 60 40 a 60 pa po { 60÷ 38- go 7 156 7
+143_11: 2^f- ya u ri po ga 56 45 so ya 55 pa o pa u 42- o go 7 98 7 108 et
+143_12: pe ga no o gi m' oc 60 56 ge 7 40 23 so yu et ro 8 ec g si {
+143_13: o^v 37 ca u 56 ga 112 x d 7 ri so pa 141 g no a pu sa m' oc 8-
+143_14: 70 la ri 59 55 a ra 8 x gu a ra g 8- .
+143_15: 8- es 161 53 o na 30 pe 55 gi u pe 20 me 30 sa y x pe go r
+143_16: o 3 se 41? po se r 8- g o x sa ge 40 san 8 m 52 po 156 no a 40
+143_17: 8 m u 54 es ro pe gi 7 33 { 23 so re 7 ra pa 7 2^f- ge 30 sa r
+144_01: 76 40 32 o pa po o et re 98 pe 140^f- 47 20 et nu po r yo u
+144_02: go 7 2^f- 23 si 46 so 7 23 ga y ot pe go 7 3^f- ee 60 56 x d gi
+144_03: lo o ya la u go 7 la r ro 7 60 23 se re a pi { / 200^f- 47 [interlineado encima de «la r ro 7 60 23 se re a pi»: 8- Λ 8 Λ 8 Λ 8- Λ 8 Λ? 8-]
+144_04: 20 ee 60 56 o lu 7 ra so a go 7 la r ro r 60 23 se re a pi {
+144_05: 40 32 o 36- ga D pe et ra 177? 20- 39 m o ga 7 no r ra r
+144_06: pe 160 8- go 60,, f 53 ya se ne yo a g sa' ec 67,, 36 m
+144_07: o go 7 46 u na pe se 7 60 ri m si a no a 57 h so m' oc et-?
+144_08: pon no d sa u ee ga' as 38 a pi la pe gi r 33. { 52 60 56
+144_09: no a re a ra sa a no a 97,, r 57 a ga 187 60 yi pe a 8- .

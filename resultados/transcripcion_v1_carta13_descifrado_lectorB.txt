@@ -1,0 +1,30 @@
+# Carta 13 (Londres, 25-XI-1650), descifrado de la época. Imagen 078 (renglones 01-25). Lector B (subagente Claude, lector nuevo para las cartas apartadas), 2026-12-28, protocolo v1. No se corrige.
+# Una sola hoja, de otra mano (cursiva del secretario), sin fecha ni firma. Empieza sin encabezamiento.
+# 078_17: «Ꝺ» = signo de millar tras la cifra («400Ꝺ.», «100Ꝺ»), desarrollado [mil] con duda.
+# 078_25: renglón cortado por el borde inferior de la foto, debajo del final de 078_24; solo se ve parte.
+# 078_10: nombre propio de lectura insegura («ciarso Vermuel»), copiado como se ve.
+078_01: Hase recivido comunm[en]te el aviso[?] de una expresa rotura
+078_02: de la paz con Portugueses y sin embargo de esto
+078_03: viene a Londres segun dizen un D[on] Manuel Pereira Coutino
+078_04: que estava en la Haya el qual no se lo que negociara por
+078_05: que como yo me hallo sin acceso al Parlamento ni comercio
+078_06: con ningun ministro suyo no me queda medio alguno para
+078_07: atravesar su negociacion que nos fuera de esta conveniencia[?]
+078_08: desbaneçerla y que se continuasse la ostilidad de este
+078_09: verano, tambien Francia dizen aprieta por acomodarse
+078_10: con el Parlamento y ciarso[?] Vermuel[?] que lo consiga ayu-
+078_11: dandolo los amagos que a hecho para impedir las ge[nte]s[?] («nes» volado)
+078_12: que contra aquella Corona tratava de tomar este estado
+078_13: Para que no le han faltado medios por apretada que
+078_14: a estado alla la mat[eri]a[?] de hazienda
+078_15: Estos[?] dias han encomençado aqui una negociacion los catolicos
+078_16: p[ar]a conseguir livertad de conciencia por la qual offrecen un millon
+078_17: y 400 [mil][?]. ducados pagados en siete años a 100 [mil][?] cada año.
+078_18: y dizenme que personas de mucha autoridad con el Cons[ej]o
+078_19: de estado han movido la platica a algunos Catolicos
+078_20: de los mas principales y que la cantidad que pidieron es la
+078_21: misma que les offreci, quiera Dios se encamine esta obra
+078_22: pues sera medio para que todo el Reyno se redujesse
+078_23: a n[uest]ra Religion.
+078_24: De Escocia ni de Irlanda no corre esta semana cosa partic[ula]r q[ue] dezir a V[uestra] E[xcelencia]
+078_25: a[ño]s[?] … de Dios[?] [cortado]

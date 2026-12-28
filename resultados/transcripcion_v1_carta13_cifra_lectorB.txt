@@ -1,0 +1,54 @@
+# Carta 13 (Londres, 25-XI-1650), cifra. Imágenes 075 (renglón 01, que comparte línea con el claro), 076 (01-22) y 077 (01-10). Lector B (subagente Claude, lector nuevo para las cartas apartadas), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (075): acuse de la carta de V.E. del 29 de octubre; el Parlamento ha publicado a son de trompetas un acto que da por buenas
+# las presas hechas y por hacer a los portugueses, repartidas en seis partes (tres al Estado para la Armada, una a los marineros, dos a los mercaderes
+# cuyos bienes se secuestraron en Lisboa), por los agravios «de aquel tirano». La cifra empieza en el mismo renglón final de 075. Despedida en claro en 077_10:
+# V.E., Londres 25 de 9 [noviembre] 1650, firma Don Alonso de Cárdenas.
+# Notación (la de los demás lectores de este sistema): «8-» = 8 cruzado por una raya; «8» = 8 sin raya; «7» = «)» o «ɔ» suelto (y dentro de un número,
+# «5)» = 57, «4)» = 47); «{» = llave suelta; «÷» = raya con punto encima y debajo; «D» = letra grande en forma de D; «x» = x con lazo (forma «ꝺ/δ»).
+# Signos o marcas que no están en el protocolo:
+# - «Ial{»: grupo «Ial» cuya l baja en una cola como llave o «z» (075_01, 077_06, 077_07, 077_10). Va siempre junto a «8-». Puede ser «Ial» + «{».
+# - «Λ»: ángulo como v invertida, suelto (076_17, 077_07, 077_10), siempre tras «8-» o «Ial{».
+# - «O_»: óvalo «O» grande con raya debajo (076_08, con punto; 077_02). Distinto de la «D» de 076_07. Quizá es lo que otros lectores anotan D.
+# - «P_,,»: P grande con raya debajo y dos comas (076_14).
+# - «tt-»: dos astas con lazo («ℓt») cruzadas por una raya larga (076_05, 076_20); en 076_19 y 077_02 una forma parecida («Hn») cruzada: «tt-?».
+# - «ft?»: f alta unida a t por el travesaño, sin raya aparte (076_09).
+# - «^f-»: f pequeña cruzada, volada encima del signo (076_21 sobre 400, 076_22 sobre 7 y sobre 200).
+# - «^v»: v volada encima (076_13 «go^v»). «^o»: o volada (077_01 «169^o»).
+# - «'»: marca como coma o acento encima, a la derecha (m', ri', gi', pi'…). El punto de la i no se anota.
+# - «40»: el 4 de esta mano tiene lazo cerrado arriba y otro abajo, distinto del 2 abierto («ꝛ») de 23, 25, 26, 28, 200 (comparado en 076_21-22: «400» frente a «200»).
+# - «4-?» (076_03, primer signo): 4 con trazo cruzado más grueso, al principio del renglón.
+# - «p d? {,,» (077_03): p seguida de un lazo como «∂» de asta alta que baja en llave, con dos comas. Lectura insegura del conjunto.
+# - En la cabecera de 075 se ve el texto de 076_01-05 calcado (no en espejo, por contacto de la hoja vecina): no se copia.
+075_01: [claro: …los agravios q[ue] han recivido de aquel tirano.] Ial{ 8- .
+076_01: 40 56 se m' 92? po no 49? a 141 et re { 3 ro' yo u 8 so
+076_02: m 26 23 se 55 so ru sa pe ga 168 no a 16t? et. g 57 a
+076_03: 4-? e 30 u lo? pe 7 ro 8 p m si { 133 56 lu. a pi ne a
+076_04: uc po a 45 54 es ye se g sa nu ri 53 60 et ra 30 ec
+076_05: ga 40 fa 8- es tt- 53 56 go 60 144,, sa yo u 60 g-
+076_06: fo 46 40 f go 57 a { 3 ne 58 as ya u ga 141 52 no 46
+076_07: u m' D no a 52 a lu. a 143 59 fo 53 46 60 pa 142
+076_08: O_. pon { as sa 31 55 u 57 145 60 53 7 39 m sa pe
+076_09: 40 u ra ft? es pe 7 30 si ne u ga g 60 56 no a ri 54
+076_10: { 56 ga 43 7 ri' gi' pa g pe et re 8 m sa 57 8-
+076_11: 196 fan pi' ne a { 23 si m' ra yo u { no 28 pa u 56
+076_12: no a es ya u ga 141 g et 40 u ro 8 m= si' 57 47 f-
+076_13: 60 go no a 57 la' { fu pa a po go^v 7 { 47 lo? 2 60 40-?
+076_14: 36- pon p e ye pi' u ga u ru { et 60 no a 25 sa P_,,
+076_15: no so 50? bil,, 30 pe ro 45 u et re 98 pun 53 ge 40 a
+076_16: 35 f ra po 142 7 yo u { 23 se ra pa 60 40 98 { 3-
+076_17: ga 45 re si { pe . 33- 8- Λ .
+076_18: 8- et ro 7 pi' at 40 a no 46 a y { po? { 60÷ 8 so?
+076_19: 145 go 7 tt-? 7 pon no a 56 lu p u gi 31 u ra g pe?
+076_20: no a m' ec m' { yo u ga tt- x n se ne a uc
+076_21: 47 f-? go a g 400^f- 47 f pu na po 7 ya la po 7 ec
+076_22: 7^f- . { 57' 7 { 200^f- 47 f na pa 8 53 8- g pi ne a 46
+077_01: 60 169^o 7 pe 49 xa { 7 ro si pa g. ec es to-? pe 98 40
+077_02: a 48 8 p po ga 23 ga ri na { O_ 7 tt-? 7 pe go 7 45 7?
+077_03: p d? {,, ge 7 g 60 ga na a ri' pa g 60 yi pi m so a
+077_04: et ga 47 7 45 60 56 ge 7 x n se ne 8- 60÷ m sa si
+077_05: 56 ec na es? si et ra x d sa yu et 56 si { 142 pun
+077_06: 142 es 174? 56 se pu ce 56 { 54 et 25 sa 55 a ra Ial{
+077_07: 8- Ial{ Λ. 8- .
+077_08: pe et no m' { 52 pe p u ga a pa 53 ri? x g po et
+077_09: ra 56 45 50? no 55 ya u ri' nu ga u 60 pe ni' u {
+077_10: 8- Ial{ Λ [claro: V. E. a[ño]s[?] de Dios g[uard]e muchos buenos[?] años. de Londres 25 de 9[bre] 1650 · firma: Don Alonso de Cardenas]

@@ -1,0 +1,34 @@
+# Carta 26 (Londres, 22-VIII-1653), descifrado de la época. Imágenes 145 (renglones 01-23) y 146 (01-06). Lector B (subagente Claude, lector nuevo para las cartas apartadas), 2026-12-28, protocolo v1. No se corrige.
+# Mano cursiva muy suelta, con mucha tinta transparentada en espejo de la otra cara (sobre todo en la parte alta de 145 y en la mitad inferior de 146):
+# se ha copiado solo la tinta de esta cara. La lectura de 145_04-08, 145_11, 145_14-15 y 145_20-21 es insegura en varias palabras ([?]).
+# 145_20 y 145_22: cifras subrayadas («140», «1000») seguidas del signo de millar «Ꝺ», desarrollado [mil] con duda. 145_22 tiene dos palabras tachadas, ilegibles.
+# Termina en 146_06 con «que piden &c.» y una rúbrica grande; sin fecha ni firma.
+145_01: Lo que de aqui puedo dezir a V[uestra] E[xcelencia] es que parece
+145_02: se a cumplido a los amigos de estas dos
+145_03: Republicas en este ultimo combate el desseo
+145_04: de que vengan en entrambas[?] que en la Haya
+145_05: mediacion[?] el Comisario Brun l[e] an dado[?] de gr-[?]
+145_06: a la[?] Corona graves[?] [?] car[?] despues[?] se a señalado
+145_07: da a darlas tambien por buen sucesso
+145_08: sucedieron[?] lo cierto es que el daño a sido
+145_09: grande en ambas partes y no menos
+145_10: el destroço de navios en la una y otra[?] con-
+145_11: supuesta[?] la buelta de los Comisarios de Olanda
+145_12: que an quedado aqui haviendo los otros dos la
+145_13: semana passada partido a dar quenta a los Stados
+145_14: con[?] a dar q[uen]ta de la colicion[?] que se les a puesto
+145_15: vendria la a f[?]arse la guerra obstinadam[en]te
+145_16: con duracion haga Dios su santa voluntad
+145_17: el Portugues no acava de salir del embarazo de
+145_18: los Sacerdotes y aora le a sobrevenido otro con
+145_19: haver buelto de Lisboa protestadas dos letras
+145_20: que havia dado a este estado de 140 [mil][?] y [?] pesos
+145_21: dos primeros plaços de los [?] que se obligo a
+145_22: pagarlos [tachado: dos palabras] 1000 [mil][?] que se assentaron
+145_23: los gastos que pretendia havia hecho la Armada
+146_01: de esta Rep[ubli]ca quando fue a la costa de Portu-
+146_02: gal lo qual me parece pondra en buena fee[?]
+146_03: a los mercaderes que tienen consignaciones
+146_04: para cobrar en la alfondiga de Lisboa no
+146_05: que se continuaran con ellas sin las satisfaciones
+146_06: que piden &c.
