@@ -154,6 +154,50 @@ sellada: no se escribió antes cuánto tenía que salir.
 - cerrar la clave de 1650, sellarla y leer la carta 13;
 - empezar aparte la clave de 1653, con la carta 26 como apartada.
 
+## Pruebas
+
+### Prueba 1 · La clave de 1650 lee cartas que no se usaron para sacarla (2026-12-28)
+
+- **Scripts:** `analisis/prueba_cotejo.py`, `analisis/clave_1650_v2.py` (congelada) y `analisis/clave_trabajo_v1.py` (para el control).
+- **Semilla:** 20370001.
+- **Orden:**
+  1. calibración (commit `8bba2c0`);
+  2. predicción sellada (`af057e8`);
+  3. transcripción y lectura a ciegas de las cartas 3-5 (`fa0db79`);
+  4. descifrados y comprobación (`3781349`).
+- **Resultados:** `resultados/prueba01_calibracion.json` y `resultados/prueba01_resultado.json`.
+- **Predicción sellada:** commit local `af057e8`.
+
+**Antes de mirar:**
+- **Medida:** el parecido (proporción de letras en común, con la ortografía normalizada) entre la lectura de la cifra con la clave y el
+  descifrado de la época.
+- **Controles:**
+  - positivo: la carta 1 leída con la clave sacada solo de la carta 2 dio 0,893;
+  - negativos: cartas cruzadas, 0,197 y 0,185; clave barajada, 0,482 como mucho.
+- **Umbral:** 0,688.
+- **Predicción:** las cartas 3, 4 y 5 lo superan las tres.
+- **Refutación:** que dos o más queden por debajo.
+
+**Resultado:** **confirmada.** La carta 3 da 0,891, la 4 da 0,886 y la 5 da 0,898.
+
+**Límite:**
+- **Un solo lector, que conocía la clave:** transcribí yo cifra y descifrado, y la carta 5 sobre la imagen entera.
+- **Descifrado de la carta 4:** tiene trozos del claro copiados por el descifrador; se pusieron entre corchetes y no cuentan.
+- **Control independiente, que no es una prueba sellada:** las cartas 6, 7 y 9 copiadas por el lector B, que no vio la clave, dan
+  0,82, 0,81 y 0,88 con la misma clave.
+
+## Hallazgo: la tabla cambió en noviembre de 1650 (2026-12-28)
+
+Las cartas 12 (18-XI-1650) y 16 (16-XII-1650), copiadas por el lector B, no se leen con la clave de 1650: dan 0,08 y 0,06 de parecido.
+Usan las mismas sílabas que la carta 23, de 1653 (`pe`, `ga`, `yo`, `pa`, 56, 60, 8).
+
+**Inferido:**
+- **Dos tablas:**
+  - la **tabla A**, de septiembre a principios de noviembre de 1650 (cartas 1-9; falta mirar la 10 y la 11);
+  - la **tabla B**, desde mediados de noviembre de 1650 hasta 1653.
+- **Cartas apartadas:** las dos, la 13 (25-XI-1650) y la 26 (22-VIII-1653), serán probablemente de la tabla B. La tabla A ya está
+  probada por la prueba 1.
+
 ## Qué se puede hacer con esto
 
 Como cada cifra tiene su descifrado, aquí no se trata de leer un texto desconocido, sino de **reconstruir la tabla de la embajada** y
