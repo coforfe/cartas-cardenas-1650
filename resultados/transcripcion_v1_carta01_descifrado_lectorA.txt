@@ -1,0 +1,39 @@
+# Carta 1 (1650), descifrado de la época, otra mano. Imágenes 005 y 006. Lector A (Claude), 2026-12-28, protocolo v1.
+# Leído DESPUÉS de escribir y guardar la lectura a ciegas (commit local 48bf4a9). Lectura de corrido; lo dudoso, [?].
+005_01: Los Ingleses lo desean vivamente por el interes
+005_02: que se les sigue de asegurar el comercio de Levante
+005_03: que tanto disturbaban los piratas franceses
+005_04: que con la comodidad de aquel puerto infestavan
+005_05: los mares de Italia.
+005_06: De la guerra de Escocia no se ofrece esta semana
+005_07: novedad de importancia que decir a V[uestra] E[xcelencia]; parece
+005_08: que aquello va mas de espacio de lo que se pensava,
+005_09: porque los escoceses, conociendo la esterilidad de su tierra
+005_10: y la condicion de los Ingleses, tratan de alargar la
+005_11: guerra y no venir con ellos a jornada sin grandes ven-
+005_12: tajas, y asi se han fortificado mucho, pareciendoles que
+005_13: el tiempo esta tan adelante que no puede tardar en
+005_14: romperse ni en retirarse Cromuel, cuyo exercito se sustenta
+005_15: de los viveres que le van por mar, que en ymbierno no es cosa
+005_16: segura.
+005_17: Los independientes comienzan a desconfiar mucho de los
+005_18: presviterianos que ay dentro del Parlamento y Consejo
+005_19: de Estado, donde por politica los toleravan, y aunque
+005_20: hasta aora no se ha visto accion publica en que se
+005_21: manifieste esta desconfianza y unos y otros caminan
+005_22: como hasta aqui, es cierto que procuran el
+006_01: remedio, y que para ponerle en esto tratan
+006_02: de unirse los independientes y levelers, que
+006_03: antes estavan muy opuestos, y a la verdad
+006_04: no estaria bien a los presviterianos que-
+006_05: darse de todo punto sin mano en el govierno, pues
+006_06: ellos son los que atraviesan las resoluciones
+006_07: que el Parlamento huviera tomado contra
+006_08: Francia y Portugal. La accion de haver
+006_09: quitado la cabeza a la estatua del Rey Carlos
+006_10: que estava en la lonja de esta ciudad fue tan generalmente
+006_11: abominada de todos, y tanto el concurso de
+006_12: gente que acudia a verla, que se vieron obligados
+006_13: a quitarla de noche, arrepentidos de haver hecho
+006_14: resolucion tan barbara. Dios g[uard]e a V[uestra] E[xcelencia].
+# Nota del mismo lector al cotejar (no se cambia la línea): 005_03 dice «que tanto disturbo causaban», no «disturbaban»; la lectura a ciegas daba «disturbo causaban».

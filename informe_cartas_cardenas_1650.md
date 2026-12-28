@@ -120,6 +120,40 @@ transcripción o del secretario:
 - cerrarla y sellarla;
 - solo entonces, leer las cartas 13 y 26.
 
+## Cartas 1 y 23: la clave de la carta 2 en otras cartas (2026-12-28)
+
+Las dos cartas se leyeron a ciegas con la clave de trabajo sacada solo de la carta 2 (versión `014a6e74…`), antes de mirar su
+descifrado. Las lecturas se guardaron en commits locales: `914ee6c` para la carta 23 y `48bf4a9` para la carta 1. No es una prueba
+sellada: no se escribió antes cuánto tenía que salir.
+
+**Carta 1 (1650): la clave funciona fuera de la carta de la que salió** (comprobado).
+- 705 de 744 signos tienen valor (95 %).
+- La lectura sale en castellano seguido y coincide con el descifrado de la época casi renglón a renglón (ver
+  `resultados/lectura_ciega_v1_carta01_con_clave_carta02.txt` frente a `resultados/transcripcion_v1_carta01_descifrado_lectorA.txt`).
+  Un ejemplo: «los escoceses… tratan de alargar la guerra y no venir con ellos a jornada sin grandes ventajas».
+- La lectura a ciegas dio además «disturbo causaban» donde yo había leído mal el descifrado («disturbaban»).
+- **Errores de los signos con valor,** contados a ojo: unos 15 de 705. Los principales:
+  - `D` vale «ingleses», no «embajador» (dos veces);
+  - lo que transcribí como `g` vale p en «presbiterianos» y «procuran», así que quizá confundo dos signos, g y q (hay que volver
+    a mirar las fotos);
+  - `po`, `lo` y `f` fallan en un sitio cada uno.
+
+**Carta 23 (1653): la clave de 1650 no lee nada** (comprobado). Inferido: en 1653 Cárdenas usa otra tabla, con sílabas como `pa`,
+`pe`, `ga`, `ge`, `sa` y `ye` y números como 56, 60 y 8. Las cartas 19 a 37 necesitan su propia clave.
+
+**Clave de trabajo ampliada** después del cotejo (versión `4e9167d8…`):
+- 22 signos nuevos: `fol` franceses, `fil` Francia, `van` rey, `tos` trata, 124 ellos, 144 mucho, 192 resolución, 135 hecho, `ten`
+  tiempo…;
+- `D` cambia a «ingleses».
+- Con ella, la carta 1 queda en un 98 % de signos con valor y la carta 2 en un 99 %. Las dos se han usado ya para sacarla, así que
+  esas cifras no prueban nada.
+
+**Siguiente:**
+- revisar en las fotos la diferencia entre g y q;
+- transcribir una tercera carta de 1650 y leerla a ciegas, esta vez con una predicción sellada;
+- cerrar la clave de 1650, sellarla y leer la carta 13;
+- empezar aparte la clave de 1653, con la carta 26 como apartada.
+
 ## Qué se puede hacer con esto
 
 Como cada cifra tiene su descifrado, aquí no se trata de leer un texto desconocido, sino de **reconstruir la tabla de la embajada** y

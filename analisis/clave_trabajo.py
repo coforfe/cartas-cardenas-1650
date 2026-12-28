@@ -36,6 +36,10 @@ SUELTOS = {
     "m4": "lla",
     # figuras
     "4*": "", "/": "",
+    # añadidos al cotejar la carta 1 con su descifrado (2026-12-28, después de la lectura a ciegas)
+    "D": "ingles", "fol": "frances", "fil": "francia", "pol": "portugal", "van": "rey", "gu": "guerra", "gus": "guerra",
+    "tos": "trata", "124": "ellos", "144": "mucho", "ten": "tiempo", "t-": "aquello", "mol": "medio", "70": "bien",
+    "98": "lo", "go": "ciudad", "135": "hecho", "192": "resolucion", "19": "m", "t": "c", "po": "yo", "fe": "che",
 }
 
 
