@@ -1,0 +1,65 @@
+# Carta 3 (1650), descifrado de la época, otra mano. Imágenes 017, 018 y 019. Lector A (Claude), 2026-12-28, protocolo v1.
+# Leído DESPUÉS de guardar la lectura a ciegas (commit fa0db79). Lectura de corrido sobre la imagen entera; dudas [?].
+017_01: Los del Parlamento, no contentos con aberme
+017_02: abierto los pliegos aquella posta que avise a V[uestra] E[xcelencia], hi-
+017_03: cieron lo mismo con la siguiente, tomando las cartas
+017_04: de los sacerdotes y embiandome las mias sin abrir.
+017_05: Y a la queja que di de que me violaban los previ-
+017_06: legios de embaxador, dixo el secretario de estado que el
+017_07: Consejo, como no me reconocia por tal, no pensaba
+017_08: que podia alegar ningun previlegio. Generalmente
+017_09: se cree que para dar a entender esto abrieron los
+017_10: pliegos y tomaron las cartas de los religiosos que
+017_11: venian en ellos, donde no allaron cosa alguna
+017_12: que tocase al estado de sus cosas, sino es a la co-
+017_13: branza de algun dinero para los estudiantes del
+017_14: seminario de Santomer, y como por las leyes que
+017_15: se hicieron en tiempo de la Reina Elisabeth se pro-
+017_16: hibe que ningun subdito desta corona vaia a
+017_17: estudiar a los seminarios que fuera del [tachado] [reino]
+017_18: hay fundados para ingleses, han publicado que
+017_19: las cartas destos Padres contenian cosas contra
+017_20: el estado. Pero lo cierto es que no abia en ellas
+017_21: cosa alguna que tocase al presente,
+017_22: y esto se conoce en que esta semana me an embia-
+017_23: do los pliegos sin abrir y sin llegar a ninguno de
+017_24: los religiosos.
+017_25: De Escocia abisan que se an ajustado las diferen-
+017_26: cias que avia entre el Rey, aquel Parlamento y
+017_27: los predicantes, y que se an unido todos con haber
+017_28: el Rey firmado una declaracion que le presen-
+018_01: taron detestando los procedimientos de su Padre y la
+018_02: idolatria de la Madre, y mostrando arrepen-
+018_03: timiento de aber seguido los mismos consejos. Ademas
+018_04: de haberlo firmado le hicieron que en una Iglesia
+018_05: lo publicase el mismo sentado en una silla que llaman
+018_06: de penitencia, donde protesto que se humillaba a Dios
+018_07: y al gobierno de aquella Iglesia y se obligo a defendello
+018_08: en quanto pudiese, que es cosa tan estrabagante[?] y que aqui
+018_09: se a estrañado mucho. Pero yo no me maravillo
+018_10: dello, porque el dia que se resolvio a entrar en
+018_11: Escocia era necesario que viniese en todas estas indigni-
+018_12: dades y estrabagancias. Estase esperando cada dia
+018_13: abiso de que ayan peleado, porque los ingleses exer-
+018_14: citos se allan [?] y el de escoceses fuera ya de las
+018_15: fortificaciones reforzado con buen golpe de gente que
+018_16: le avia llegado de las Islas de Escocia, y de aqui se
+018_17: embian quatro mill caballos y seis mill infantes
+018_18: en refuerzo del exercito de Cromuel, a cargo del
+018_19: Baron de Grei.
+018_20: De Irlanda se tienen muy ruines nuevas para los Irlande-
+018_21: ses, porque estos dias se an dado gracias publicas por
+018_22: la toma de Banforen[?] y fuerte de Duncanan y otras
+018_23: placas, y particularmente por la de Charlemon en
+018_24: Ultonia, con que aquello va cada dia de mal
+018_25: en peor.
+018_26: De Portugal a buelto aqui un navio ingles que fue
+018_27: quatro meses ha a Lisboa cargado de mercancias,
+019_01: porque la Armada del Parlamento no le dexo en-
+019_02: trar en aquel puerto[?]; refiere que llegaran a Londres dentro
+019_03: de dos dias nueve baxeles de presa que los ingle-
+019_04: ses an tomado de los que venian a Lisboa del
+019_05: Brasil, con que se abra estrechado mucho aquella
+019_06: plaza, pero no se si bastara a romper la guerra de
+019_07: todo punto, no permitiendo esta resolucion los em-
+019_08: barazos en que se allan unos y otros. G[uarde] Dios a V[uestra] E[xcelencia].

@@ -1,0 +1,11 @@
+{
+ "prueba": 1,
+ "parecido": {
+  "3": 0.891,
+  "4": 0.886,
+  "5": 0.898
+ },
+ "umbral": 0.688,
+ "pasan": 3,
+ "veredicto": "confirmada"
+}

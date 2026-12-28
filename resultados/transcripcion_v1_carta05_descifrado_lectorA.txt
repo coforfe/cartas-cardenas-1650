@@ -1,0 +1,53 @@
+# Carta 5 (1650), descifrado de la época, otra mano. Imágenes 029, 030 y 031. Lector A (Claude), 2026-12-28, protocolo v1.
+# Leído DESPUÉS de guardar la lectura a ciegas (commit fa0db79). Lectura de corrido; dudas [?].
+029_01: A lo que V[uestra] E[xcelencia] me a mandado le diga de la
+029_02: impresion que a hecho en esta gente la muerte
+029_03: violenta de su Ministro, puedo decir a V[uestra] E[xcelencia] que
+029_04: aunque les a sido muy sensible, lo es mas que en
+029_05: España no se les de satisfacion con el castigo de los
+029_06: culpados en ella, y pasan [tachado: apenetrar] a amenaçar
+029_07: que si no se les da se la tomaran ellos como pudieren,
+029_08: y ponderan que un delito de tanta enormidad
+029_09: cometido en una persona publica y admitida
+029_10: por tal en la R[ea]l proteccion de su Mag[esta]d no debiera
+029_11: de goçar de ninguna inmunidad, mayormente
+029_12: allandose informados por algunos del mismo
+029_13: Parlamento y mercaderes de aqui que an estado en
+029_14: España que por homicidios casuales sucedidos en
+029_15: M[adri]d y en Sevilla an sido diversas veces los delin-
+029_16: quentes sacados de la Iglesia y ahorcados; y asi
+029_17: tengo por sin duda que si no se les da satisfacion
+029_18: en este punto perderemos la aficion de los In-
+029_19: gleses y la amistad a que con gran trabajo
+029_20: se avian ido reduciendo.
+029_21: De Escocia dicen que Cromuel se encaminaba aca
+029_22: a Esterlin con intento de ocupar aquel puesto,
+029_23: que es de mucha importancia. De aqui le
+029_24: an embiado estos dias socorro de gente
+030_01: para reforçar el exercito, pero el tiempo esta tan
+030_02: adelantado que dificilmente podra campear muchos
+030_03: dias en aquel pais, por la esterilidad del y el
+030_04: rigor del tiempo.
+030_05: Poco despues de haber llegado a la Isla de Vuiet el
+030_06: Duque de Gloster y la princesa Isabel, hijos del
+030_07: Rey difunto que avia en este Reino, murio la
+030_08: Princesa, y al Duque dicen le embiaran al
+030_09: Conde Palatino, no teniendo por seguro se crie
+030_10: en este Reino y se concilie el amor de los Ingleses.
+030_11: Aqui se a publicado que navios de Francia pelearon
+030_12: sobre Malaga con tres navios de ingleses que ve-
+030_13: nian de Esmirna con carga de mucho valor,
+030_14: y que tomaron a los dos y el otro echaron a pique,
+030_15: nueva que a picado mucho a los del Parlamento, y los
+030_16: interesados levantan el grito solicitando al
+030_17: Consejo de Estado para que tome resolucion con
+030_18: franceses y aseguren el comercio, pues de otra ma-
+030_19: nera se seguira la ruina entera del. Pero mien-
+030_20: tras no acabaren con los de Escocia dudo que
+030_21: pasen a rotura abierta con aquella corona.
+030_22: De Portugal no se tiene aviso ninguno. De Irlan-
+030_23: da se ay[?] de que la peste anda tan viva en
+030_24: aquel Reino que en Dublin a mas[?]
+031_01: muerto en una semana novecientos hombres,
+031_02: con que quedara reducido a miserable estado.
+031_03: D[io]s g[uard]e a V[uestra] E[xcelencia].

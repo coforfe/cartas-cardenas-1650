@@ -1,0 +1,41 @@
+# Carta 4 (1650), descifrado de la época, otra mano. Imágenes 024 y 025. Lector A (Claude), 2026-12-28, protocolo v1.
+# Leído DESPUÉS de guardar la lectura a ciegas (commit fa0db79). Lectura de corrido; dudas [?].
+# El descifrador copia también trozos del claro de la carta para dar contexto (hay una nota «Claro» al margen de 024).
+# Esos trozos van entre corchetes [claro copiado: …] porque no son descifrado; la medida de la prueba 1 no los cuenta.
+024_01: [claro copiado: Juntamente con el aviso de los buenos efectos que nos
+024_02: puede prometer havra producido] la carta que el S[eño]r Ar-
+024_03: chiduque escrivio al Duque de Orleans, combidandole
+024_04: a la paz, de que ya se hallara informado V[uestra] E[xcelencia],
+024_05: pues segun los avisos que aqui se tienen
+024_06: de Paris habia sido muy bien recivida del
+024_07: Duque y aplaudida de aquel Parlamento
+024_08: y del pueblo; pero aqui ha dado gran cuydado
+024_09: a estos señores, recelando que podria encami-
+024_10: narse la paz que tanto temen, aunque los
+024_11: tenga muy contentos y assegurados el buen
+024_12: [claro copiado: suceso &c.]
+024_13: Que ha sido suceso espantoso y que solo podia
+024_14: encaminar la fatal desdicha del Rey
+024_15: y la buena fortuna de esta gente.
+024_16: [claro copiado: Este aviso llego sabado 17 de este mes con
+024_17: correo expresso, y otros que despues han ydo llegando
+024_18: confirman la nueva, y añaden que
+024_19: Cromuel se hallava ya dentro de Edemburgo,
+024_20: corte de Escocia, y tomado a Leyth, plaza
+024_21: a la mar importante y fuerte, donde
+024_22: hallaron 44 piecas de cañon.] Pienssase
+025_01: que este accidente obligara al Rey a salir
+025_02: de Escocia, no pudiendo estar alli
+025_03: por seguro, pues se cree que esta batalla
+025_04: habra facilitado al Parlamento la conquis-
+025_05: ta que desseaba hacer de aquel Reyno.
+025_06: Estos dias han traydo aqui los navios del
+025_07: Parlamento siete de franceses que venian
+025_08: de Tierra Nova con carga de bacallao,
+025_09: en que se vee quan biva anda entre
+025_10: estas dos naciones la hostilidad por la
+025_11: mar; y quanto se continuan los buenos
+025_12: sucessos de este nuevo govierno, con
+025_13: que parece se affirmara de manera
+025_14: que difficilmente podra esperarse
+025_15: mutaciones. D[io]s guarde [a V. E.]
