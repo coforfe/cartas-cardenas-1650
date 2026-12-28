@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).**
+**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1650).**
 
 > **Estado:**
 > - **Dos claves reconstruidas y probadas**, cada una con su predicción sellada antes de mirar:
@@ -12,7 +12,7 @@
 > - No hemos encontrado ninguna lectura anterior de estas claves. Avisado en Cyphersolver (<!-- aviso -->[aviso 4794](https://github.com/dbourdeau/cyphersolver/issues/4794); antes, reservada en el [aviso 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
 >   **Falta** que lo revise una persona experta.
 
-**Ir a:** [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
 [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) ·
 [Reproducirlo](#cómo-reproducirlo)
 
@@ -50,21 +50,36 @@ recortado.*
 - Si el descifrador de la época se equivocó u omitió algo: no lo hemos comparado letra a letra.
 - Si estas tablas son parientes de las de Londres de 1624 y 1687, de la misma serie: no lo hemos medido.
 
+<!-- contexto -->
 ## Contexto histórico y personajes
 
-- **[Alonso de Cárdenas](https://es.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(embajador))** (h. 1592-1664) escribe las cartas. Era el
-  embajador de Felipe IV en Inglaterra y siguió en Londres después de la ejecución de Carlos I, cuando el reino se convirtió en la
-  **[Mancomunidad de Inglaterra](https://es.wikipedia.org/wiki/Mancomunidad_de_Inglaterra)**.
-- **El [duque del Infantado](https://es.wikipedia.org/wiki/Ducado_del_Infantado)**, Rodrigo de Sandoval y Mendoza, las recibe: en 1650,
-  como embajador en Roma; en 1653, en Palermo y en Mesina (inferido por las cubiertas).
-- **[Oliver Cromwell](https://es.wikipedia.org/wiki/Oliver_Cromwell)** sale en casi todas: la campaña de Escocia de 1650 tras la
-  [batalla de Dunbar](https://es.wikipedia.org/wiki/Batalla_de_Dunbar_(1650)), el Cuerpo Representativo de 1653 y la disolución de
-  diciembre.
-- **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Inglaterra)**, rey en Escocia, entre las facciones escocesas.
-- **[Anthony Ascham](https://es.wikipedia.org/wiki/Anthony_Ascham)**, el residente inglés muerto en Madrid en 1650. Su muerte, sin
-  castigo, pesa en todo el trato.
-- **[Felipe IV](https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a)**; el «tirano de Portugal», Juan IV de Braganza; y la
-  **[primera guerra angloholandesa](https://es.wikipedia.org/wiki/Primera_guerra_angloneerlandesa)**, que llena las cartas de 1653.
+**Por qué se escribió.** Tras la ejecución de Carlos I, Inglaterra era una república, y España fue de las primeras potencias en tratar con ella. Cárdenas informa al duque del Infantado, embajador en Roma y luego virrey de Sicilia, de la guerra de Escocia, de los tratos con Portugal y Francia y, en 1653, de la guerra con Holanda.
+
+**Qué preocupaba.** Que Londres reconociera al «tirano de Portugal» y se arreglara con Francia mientras España perdía la ocasión. Al principio el Parlamento ni siquiera admitía a Cárdenas como embajador: le abría el correo. Y la muerte en Madrid del residente inglés, sin castigo, lo enturbiaba todo.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Retrato de Felipe IV"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_IV_de_Espa%C3%B1a">Felipe IV</a></b><br>rey; Cárdenas es su embajador</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Alonso de Cárdenas](https://es.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_%28embajador%29)** (h. 1592-1664), embajador de Felipe IV en Londres, donde siguió después de la ejecución de Carlos I.
+- *Recibe:* el **[duque del Infantado](https://es.wikipedia.org/wiki/Ducado_del_Infantado)** (el título), Rodrigo de Sandoval y Mendoza: en 1650, como embajador en Roma; en 1653, en Palermo y Mesina (inferido por las cubiertas).
+- *Se menciona a:* **[Oliver Cromwell](https://es.wikipedia.org/wiki/Oliver_Cromwell)**, de la campaña de Escocia de 1650 a la disolución del Parlamento en 1653; **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Inglaterra)**, rey en Escocia; **[Anthony Ascham](https://es.wikipedia.org/wiki/Anthony_Ascham)**, el residente inglés muerto en Madrid en 1650; el «tirano de Portugal», Juan IV de Braganza; Mazarino; los diputados de Holanda; los enviados de Portugal.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Felipe IV:** Diego Velázquez, 1644; Frick Collection. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_%28Vel%C3%A1zquez%29.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dicen, en español y en inglés
 
@@ -237,3 +252,4 @@ python3 -I analisis/clave_en_readme.py .
 - **Este trabajo:** el código va con licencia MIT ([LICENSE](LICENSE)); textos, figuras y resultados, con CC BY 4.0
   ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Transcripción, tablas y lectura hechas con Claude Code (Claude, de Anthropic), dirigido por el autor.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).

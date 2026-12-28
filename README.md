@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas).**
+**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas#carta-1650).**
 
 > **Status:**
 > - **Two keys rebuilt and tested**, each with its prediction sealed before looking:
@@ -12,7 +12,7 @@
 > - We have found no earlier reading of these keys. Reported on Cyphersolver (<!-- aviso -->[notice 4794](https://github.com/dbourdeau/cyphersolver/issues/4794); reserved earlier in [notice 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
 >   It **still needs** review by an expert.
 
-**Go to:** [What they say](#what-they-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) ·
+**Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-they-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) ·
 [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [Limits](#limits) ·
 [Reproduce it](#how-to-reproduce-it)
 
@@ -50,21 +50,36 @@ decipherment (view 66). Ministerio de Cultura. Archivo Histórico de la Nobleza,
 - Whether the period decipherer made mistakes or left things out: we have not compared it letter by letter.
 - Whether these tables are related to those of London 1624 and 1687, in the same series: we have not measured it.
 
+<!-- contexto -->
 ## Historical context and people
 
-- **[Alonso de Cárdenas](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_(ambassador))** (c. 1592-1664) writes the letters. He was
-  Philip IV's ambassador to England and stayed in London after the execution of Charles I, when the kingdom became the
-  **[Commonwealth of England](https://en.wikipedia.org/wiki/Commonwealth_of_England)**.
-- **The [Duke of the Infantado](https://en.wikipedia.org/wiki/Duke_of_the_Infantado)**, Rodrigo de Sandoval y Mendoza, receives them: in
-  1650 as ambassador in Rome; in 1653 in Palermo and Messina (inferred from the covers).
-- **[Oliver Cromwell](https://en.wikipedia.org/wiki/Oliver_Cromwell)** appears in almost all of them: the Scottish campaign of 1650 after
-  the [Battle of Dunbar](https://en.wikipedia.org/wiki/Battle_of_Dunbar_(1650)), the Representative Body of 1653
-  ([Barebone's Parliament](https://en.wikipedia.org/wiki/Barebone%27s_Parliament)) and its dissolution in December.
-- **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_England)**, king in Scotland, among the Scottish factions.
-- **[Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham)**, the English resident killed in Madrid in 1650. His death, unpunished,
-  weighs on every dealing.
-- **[Philip IV](https://en.wikipedia.org/wiki/Philip_IV_of_Spain)**; the «tyrant of Portugal», John IV of Braganza; and the
-  **[First Anglo-Dutch War](https://en.wikipedia.org/wiki/First_Anglo-Dutch_War)**, which fills the letters of 1653.
+**Why it was written.** After the execution of Charles I, England was a republic, and Spain was among the first powers to deal with it. Cárdenas reports to the Duke of the Infantado, ambassador in Rome and later Viceroy of Sicily, on the Scottish war, on the dealings with Portugal and France and, in 1653, on the war with Holland.
+
+**What was worrying them.** That London would recognise the “tyrant of Portugal” and settle with France while Spain let the chance slip. At first Parliament would not even admit Cárdenas as ambassador: it opened his post. And the unpunished killing of the English resident in Madrid clouded everything.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_(Vel%C3%A1zquez).jpg"><img src="docs/img/retratos/1629_felipe_iv.jpg" width="110" alt="Portrait of Philip IV"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_IV_of_Spain">Philip IV</a></b><br>king; Cárdenas is his ambassador</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Alonso de Cárdenas](https://en.wikipedia.org/wiki/Alonso_de_C%C3%A1rdenas_%28ambassador%29)** (c. 1592-1664), Philip IV's ambassador in London, where he stayed on after the execution of Charles I.
+- *Recipient:* the **[Duke of the Infantado](https://en.wikipedia.org/wiki/Duke_of_the_Infantado)** (the title), Rodrigo de Sandoval y Mendoza: in 1650 as ambassador in Rome; in 1653 in Palermo and Messina (inferred from the covers).
+- *Mentioned:* **[Oliver Cromwell](https://en.wikipedia.org/wiki/Oliver_Cromwell)**, from the Scottish campaign of 1650 to the dissolution of Parliament in 1653; **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_England)**, king in Scotland; **[Anthony Ascham](https://en.wikipedia.org/wiki/Anthony_Ascham)**, the English resident killed in Madrid in 1650; the “tyrant of Portugal”, John IV of Braganza; Mazarin; the Dutch deputies; the Portuguese envoys.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Philip IV:** Diego Velázquez, 1644; Frick Collection. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Retrato_de_Felipe_IV_en_Fraga_durante_la_Guerra_de_Catalu%C3%B1a_%28Vel%C3%A1zquez%29.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What they say, in Spanish and English
 
@@ -238,3 +253,4 @@ python3 -I analisis/clave_en_readme.py .
 - **This work:** the code is under the MIT licence ([LICENSE](LICENSE)); texts, figures and results under CC BY 4.0
   ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Transcription, tables and reading made with Claude Code (Claude, by Anthropic), directed by the author.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).
