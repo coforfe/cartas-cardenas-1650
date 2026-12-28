@@ -1,0 +1,25 @@
+{
+  "fecha": "2026-12-28",
+  "proposito": "Parte apartada antes de transcribir nada: no se abre a tamaño completo, ni se transcribe, ni se usa para construir la tabla hasta que la tabla esté cerrada y sellada. Después sirve para comprobarla.",
+  "cartas_apartadas": [
+    {
+      "carta": 13,
+      "fecha": "1650-11-25",
+      "cubierta_img": 74,
+      "cifra_imgs": [75, 76, 77],
+      "claro_imgs": [78],
+      "archivos": ["datos/raw/pares_3939367/075.jpg", "datos/raw/pares_3939367/076.jpg", "datos/raw/pares_3939367/077.jpg", "datos/raw/pares_3939367/078.jpg"]
+    },
+    {
+      "carta": 26,
+      "fecha": "1653-08-22",
+      "cubierta_img": 142,
+      "cifra_imgs": [143, 144],
+      "claro_imgs": [145, 146],
+      "archivos": ["datos/raw/pares_3939367/143.jpg", "datos/raw/pares_3939367/144.jpg", "datos/raw/pares_3939367/145.jpg", "datos/raw/pares_3939367/146.jpg"]
+    }
+  ],
+  "por_que_estas": "Una de cada tanda (1650 y 1653), para comprobar la tabla en las dos; de longitud media (2-3 páginas de cifra); con su descifrado detrás según el inventario del visor; ninguna es excepcional (no son la carta mixta 10 ni la 36, en claro).",
+  "lo_ya_visto": "Estas imágenes solo se han visto como miniaturas de unos 165 px de ancho en el inventario del visor (2026-12-28), a un tamaño en el que no se leen los signos. Las cubiertas (74 y 142) sí se leyeron, pero solo traen fecha y lugar.",
+  "regla": "No abrir estos ocho archivos hasta que exista una tabla sellada con sellar_prediccion.py. Si por error se abren antes, se dice y se eligen otras dos cartas."
+}
