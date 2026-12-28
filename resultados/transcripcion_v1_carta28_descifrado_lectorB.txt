@@ -1,0 +1,24 @@
+# Carta 28 (1653), descifrado de la época. Imagen 155 (renglones 01-22), una sola cara, otra mano (letra grande). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Ortografía original; abreviaturas desarrolladas entre corchetes; [?] = duda. El final (155_22) es de lectura muy dudosa.
+155_01: En las decissiones se habla sordamente. Los del Parlam[en]to
+155_02: dizen que estan ya acomodadas. Los demas aunque no
+155_03: lo creen no se atreuen a dezir claro lo contrario. Y como
+155_04: es cossa que dessean hazen[?] mucho casso de aquellos principios.
+155_05: Los diputados de Olanda que quedaron aqui no negocian
+155_06: esperando la respuesta de los estados y bueltta de
+155_07: los compañeros, y entretanto dan estos S[eño]res mucha
+155_08: priesa a la reparacion de sus nauios y esta semana
+155_09: dizen podran salir 30 dellos a la mar, que es argum[en]to
+155_10: del gran daño que recivio su armada en el ultimo
+155_11: combate con olandeses.
+155_12: El embiado del tirano de Portugal tratan
+155_13: aqui por las calles descubiertos sus lacayos y cocheros
+155_14: por[?] la penuria a que las cossas se an reducido
+155_15: han llegado a despedirse los mas con que se cubrian[?]
+155_16: los que han quedado. He despachado a Juamo[?] y
+155_17: hasta[?] que llegue la respuesta y si no[?] hara aplicacion
+155_18: alg[un]a, alg[un]o[?] desengañado de que [¿?] da satisfacion
+155_19: a este estado de los 30 mill escudos y de Cadi[z]
+155_20: un millon a los mercaderes no tiene que esperar
+155_21: la conclussion de su negociado. En el de Olanda no se
+155_22: offrece nov[eda]d[?] y dura[?] lle[?] que[?]

@@ -1,0 +1,78 @@
+# Carta 9 (1650), cifra. Imágenes 050 (renglones 01-15), 051 (01-23) y 052 (01-21). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (050): mucho deseaba esta semana la venida de la posta, pero el viento contrario la ha embarazado y le dilata
+# el gusto de las buenas nuevas que esperaba de la salud de V.E. Al final (052_21), en claro: «Dios g[uard]e a V.E. muchos años» y,
+# en renglón aparte, «Como desseo. Londres 28 de Oct[ubr]e 1650», firma de don Alonso de Cárdenas; abajo a la izquierda, «S[eñor] Duque del Infantado».
+# Notas de lectura:
+# - q = signo como un 9 pequeño de bajada corta y recta; g = el de bajada larga con lazo; g? cuando no se distingue. El 9 dentro de
+#   un número («19», «29», «49») se anota como cifra.
+# - «÷» = raya con un punto encima y otro debajo, pegada a la derecha de «mil» (050_03, 051_02, 051_08, 051_16, 052_15, 052_19).
+#   No está en el protocolo.
+# - «^4» = un 4 pequeño escrito encima del signo (050_13 «no^4», 051_03 «de^4», 052_15 «q^4»). «^a» = «a» volada (051_23 «43^a»).
+#   No están en el protocolo.
+# - «4» suelto = un 4 grande anguloso, sin lazo, distinto del 4* (051_12, 051_19).
+# - «7t», «26t» = una t pegada a un número (050_07, 051_23); podría ser otra forma del 4 (NO VERIFICADO).
+# - «to-» = to con la t alta y cruzada arriba, distinta de la t normal (052_08, 052_15, 052_19); «t-» igual en 052_10.
+# - «L» = el ángulo «∠»; «L?» = una forma curva, como «ʓ» con lazo abajo (050_12, 051_10, 052_05), que podría ser otro signo.
+# - «Cep» = sílaba con C grande seguida de p (050_08, 051_17), siempre en la secuencia «et Cep ta q 3 47 43».
+# - OT?: 050_14 una G mayúscula con bajada larga; 051_18 un signo como «ʓ» con punto pegado a «pal»; 052_03 un lazo como «ρ» con un 4
+#   debajo; 052_07 un trazo largo como «)» al final del renglón; 052_09 un signo como «{».
+# - 052_08 empieza con un paréntesis «(» en el margen antes del 4*. El 4* final de 050_15 lleva detrás un trazo corto.
+050_01: 4* 38 55 ne 3 55,, lu x no ne mi m 3 vin el 55 xe er si e
+050_02: mi no 55 er fil re. ne re 3 144 3 61 n so m 35 n mi 26 46
+050_03: e mi al mo e el si la m 35 mil÷ q 55 lo m mol ne 18 34
+050_04: 3 m na re 18 38 n fa si 18= 41 7 y. re xa mo be? e g? 3
+050_05: no 35 g? 35 52 ma q ma' na re ta 40 da e q 7 6 x 41 e ma
+050_06: m so n. ne 18 3 35 171 55 3 55,, 35 xa ir L 48 nu mi no 4*
+050_07: q 7t 177 6 19 le mi m et 48 19 li ti er 53 re xa 7 3 37 no
+050_08: et Cep ta q? 3 47 43 ne 18 mol ne no 40 52 do n q le e
+050_09: ri. or el 4* q. ne 44 el L 45 la m si 43 ro 38 43 re xa
+050_10: e lo ni no 30 40 m d- n le 48 38 n 55 38 x 45 e el
+050_11: so. e tu q y 47 ol 7 6 er no 38 lo mo 55 36 n 77
+050_12: 6 7 3 ton 43 re xa lo m no mo e re L? 7 6 m 35 48
+050_13: 54 45 4* q 3 35 7 x m na u no e ne 33 di x m no^4 40
+050_14: e 144 n el nul f lo 37 30 m OT? n 177 er ma ti 40 m
+050_15: 38 55 re ne re 3 4*
+051_01: 4* ton et ne de m 30 e q 3 ro 37 mi so 144 er L 45 n
+051_02: er tos / no mo e el si la m 35 mil÷ q et x 19 di 3 no ru
+051_03: po 3 150. m4 ta no ar 53 42 f ne ro 7 ra ta q x no de^4 ne
+051_04: de ne mo m= x m mo e 144 / mo e 27 ar q 3 mo e et pal?
+051_05: lu el lo m ru 153 xa 7 x 42 no 3 55,, 34 at si 48 7^o x ir. xi
+051_06: 60 q. xe m ta 43 ne la m 35 mil / 47 ol 3 f y 46 me m
+051_07: 55 7 er u 45 3 138 et so 18 ta q x no 4* q 3 ur 55 po
+051_08: 43 si e. 33 3 t me ro at la m 35 mil÷ xa 33 180 lu x
+051_09: no 177 ta e si 41 m el so gos er mo e 27 ar q 3 q x 19
+051_10: da 45 q 3 m 38 n mi ri L? 42 ol ne 44 el L 48 n 123
+051_11: n 55 43 el lo mo re 34 e re xa m4 e 3 55,, ta 18 202 n
+051_12: ne 55 er 4 43 re g 48 me na at ma n 52 33 ne 38 n
+051_13: mu 18 la no n er 35 tu x m si ne ru 46 ri ne e si ne 55
+051_14: mo e 52 44 3 mil re 55 57 e x pe 3 58 45 e no et ne 37
+051_15: 55 q 35 ir 61 n 52 mi 3 ne 43 ma n 52 30 m 36 4*
+051_16: 4* ton xe er si e mi no 55 el si la m 35 mil÷ 52 x 41 43 52
+051_17: mi 3 ne 55 et Cep ta q 3 47 43 tos / 3 g 46 so na mil mo e
+051_18: et pal OT? 55 xa 30 55 35 n 169 n ne 150 48 19 la e 35 gui mo
+051_19: e 4 q 55 7 40. ne 35 n mo ra n 55 36 f y 46 me el. 55 35 fil
+051_20: 36 la 30 45 tin / n 35 n ne 7 na n 4* 38 mi x m 53 el
+051_21: 55 55,, er f lo re m da 46 35 n 3 t mi or el ne 18 ne f 45
+051_22: e 31 q 55 / e 7 42 no el so mo e fol el q pul el 46 mo
+051_23: 43 me 45 25 mi 18 mil 55 43^a n 52 x 41 li 33 26t mi or.
+052_01: 4* 3 55 18 36 30 e no re ru 3 19 di mi or ru ri si 46 n q et ne
+052_02: 38 n 55 52 x 41 me m ma ne ri el ne t? 46 x m xu 45 180 lu
+052_03: m^o x 46 177 48 19 le m 35 170 4* 38 n ne el si OT? 36 52 x 41
+052_04: e lo m 123 q re 55 43 ne 57 45 e li x u 45 lo m to 7 x m
+052_05: er 153 3 ne n L? 49 6 m 36 55 mo e el so ti' n tu y 45 re te? 38
+052_06: m' 60 171 55 lu x ne ra de m 38 q 3 pu na m 3 55 re er
+052_07: ma ti' 41. OT?
+052_08: ( 4* ne el mo mi^o 3 q to- 55 t 48 tu et 55 re xa m4 ne e L 48 ne
+052_09: x ne 19 du m 33 tos / da ne 35 x p lu OT? 40 mi^o or ne 18 ma
+052_10: n 52 18 38 ne t- / go 55 el tu q 29 x m si q re ta. e 52 x 41
+052_11: lo m 38 n el mo me re n q xa n so 3 ma da m mo e el so f
+052_12: lo 45 43 re li' er ra na. 45 35 du et so 3 138 4*
+052_13: 4* er ur 148 ne 3 19 du m 33 55 18 36 33 3 g 36 tu 3. 3? 6 43
+052_14: x 19 da m ma no ur li' 38 53 D 55 re xu po ne 37 n do 3 et 55 /
+052_15: 18 xa na no to- ne 55 q^4 148 n ne 18 la m 35 mil÷ le 36 3 48 e
+052_16: mo e 35 y 38 so ne 18 lo 45 ri 18 55 7 x 42 3 ne 18 47 f ne 31 41
+052_17: 48 q 55 35 xa di ar ne m= f so no 53 ba? e no f n 148 n q
+052_18: 135 / e no 3? li 55 163 n 4* q 3 ur 55 3 55,, mo m= x lo m mi'
+052_19: x m 53 el si to- 43 be? la 46 me' et 29 e na mil÷ so 18 55 lu
+052_20: x na 3 re 34 45 m 36 42 ne 57 m ne na m 36 3 vin mo e 35
+052_21: ma 37 na u 55 52 x 41^o? 4* [claro: Dios g[uard]e a V.E. muchos años]

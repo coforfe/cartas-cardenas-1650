@@ -1,0 +1,26 @@
+# Carta 25 (1653), cifra. Imagen 140 (renglones 01-14). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: el ordinario de esta semana no le ha traído carta de V.E. y lo siente, porque desea que en ninguna
+# le falten sus favores y las buenas nuevas de la salud de V.E.
+# Después, en claro: «Con esto por aora se me offreze dezir a V.E. cuya vida g[uard]e N[uestro] S[eñor] m[uchos] a[ños] como desseo.
+# Londres 15 de Ag[os]to 1653», firma «Don Alonso de Cárdenas»; al pie «S[eñor] Duque del Infantado».
+# Mucha tinta transparentada de la otra cara (letra grande en claro, muy pálida): no se copia. El margen derecho corta el final de
+# 01-03 y 09-10 (signo dudoso marcado).
+# Notación como en la carta 24 de este lector: «7» = figura «ɔ» suelta; «8-» = 8 con raya; «ʌ» = uve invertida que cierra;
+# «_» = raya debajo («C_», «D_»: letra grande subrayada); «÷» = raya con puntos tras 60; «{» = llave o gancho suelto;
+# «9-» = 9 con raya que cruza la cola; «22-» = dos 2 (como z) cruzados por una raya (140_12).
+# «38-» (140_10) = 38 cruzado por una raya: signo con raya o número tachado, no lo decido.
+# «[encima: 8]» = un 8 pequeño escrito sobre el renglón (en 03, 06, 11 y 13); en 07 «53» encima y «,,» debajo de «ye».
+140_01: 8 o 60 ÷ 53 o 9 156,, no 55 60 se lo m' co 7 no a es C_ 60 40 20 ge la pe?
+140_02: pe ga h sa a 8 p ro si { 60 ga D_ pe er ra 177 40 re 52 po no a s so
+140_03: ga pe oan yu et 20 ge la a o 40 [encima: 8] 150 7 pe 112 go 7 60 40 a o 23 se 55 pe?
+140_04: 60 45 po 9 36,, po o yi 60 8- 60 et no 55 ra a et s sa so' 9- 56 pe ca no a
+140_05: 53 pe sa u 8 p ee po ra a se ye ri pa ga 8 ee ra ca pe ya u re pe go 7
+140_06: 118 et pe nu fa n go ra 58 go 56 qi xa 46 53 7 2 150 r [encima: 8] 8- 66 56 yu m pe
+140_07: 3 se m u 60 53 et re lo 20 ye [encima: 53; debajo: ,,] 8 d gi la o go 7 oen et o 60 o 9 47 ra
+140_08: a ga 7 no a pi mi oc et 60 o 60 ÷ ge 7 40 a 23 so yu et ro 60 53 30 ca
+140_09: sa a pe 97 17? go 7 pe et re 113 8- go 7 pi yu ra po 7 pe oan 53 55 31 a 60?
+140_10: ya u ri po ro 45 u 38- et re 185 m e 30 sa yo po ga ru s? pe 33 ro?
+140_11: 3i u 56 194 7 2. 9 [encima: 8] o 53 ga 60 40 a ro 45 po 46 pi ne a et pe 9 u 2 [encima: 8]
+140_12: pe 9 7 r o pa u 22- pe 20 98 po 59 195 9 60 pa u et ye sa a po go 7 156
+140_13: 7 4 [encima: 8] go 7 oen? et 60 go 7 98 r 108 et ge 7 me 32 o se a san ga 53 ri
+140_14: mi { ic pi 32 pu as pe 20 ic re a ro pe 20 ya u ga 141) 8 ʌ [claro: C[on] esto]

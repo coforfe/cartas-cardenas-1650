@@ -1,0 +1,17 @@
+# Carta 29 (1653), cifra. Imagen 157 (renglones 01-10). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: el tiempo borrascoso de la semana retrasó la posta de Flandes; no hay lugar más que para besar a V.E. las manos y acusar recibo de su carta de 22 de julio, con las buenas nuevas de su salud. Tras la cifra, en claro, en el mismo renglón 157_10 y el siguiente: «V.E. cuya vida guarde nuestro Señor muchos años como deseo. Londres 19 de [Septiem]bre 1653»; firma de don Alonso de Cárdenas; «Duque del Infantado».
+# Notas del lector (mismas convenciones que en la carta 28):
+# - «8-»: el 8 cruzado por una raya horizontal; «8» = sin raya. «7»: el signo «ɔ» pegado al anterior, copiado aparte; «5ɔ» = 57, «4ɔ» = 47, «1ɔɔ» = 177.
+# - El trazo sobre la i de ri, si, mi, pi es el punto de la i: no se anota (ri nu, mi oc, mi at, pi 37).
+# - «x»: signo como «x» o «δ» con lazo (157_01, 157_07, 157_09). «L?»: ángulo pequeño como «ʌ» (157_09, 157_10). «b-?»: b o t con cruz (157_01). «g-»: g con la bajada cruzada (157_06). «44-»: 44 tachado con una raya (157_08). «÷»: raya con punto encima y debajo (157_09). «,,»: dos trazos verticales pequeños tras «til» (157_08).
+# - «ca», «cu»: sílaba con la letra como «(»; podría leerse «la», «lu». «pe-?» en 157_10: pe con un trazo encima, quizá tachado.
+157_01: 8- x 9 qi? 98 ec ga cu a ra pe no 47 55 si ot pe et re b-? 9 23 se 56 a ra
+157_02: po ge 7 go 7 o u ri nu go 7 pon ga se 53 8 2 mi oc pe ga 168 ec s se
+157_03: 180 9 et ra 177 ec no a 38 u 47 pa q pe go 60 56 o cu 7 ro' ec ga 7 no a
+157_04: 36 se a mi at 60 ru 8 m no a go 7 no 47 55 si ot pe 20 113 ya 55 po
+157_05: 8- 53 56' 53 yo q se 48 7 20 ge la u o ga no a 3 gu 57 oc 8 yo u 60
+157_06: et ro 7 190 et g- 111 54 m 30 58 a ra a pi 37 nu 20 ro 58 7 9 ra as?
+157_07: pe 56 x 58 7 pe o 8 ae? y o u 59 7 8 ec ra ca 7 60 40 7 ra o x sa 53 40 a
+157_08: o cu 7 ra po 52 a lu a til ,, po pe 44- 7 40 a ii? s so pu mi po go 7 143 r
+157_09: pe pol? 60 40 a 8 m 52 po 2 60 ÷ 8- L? ec go 7 pe 45 7 144 7 53 56 x?
+157_10: n se ne 53 8 m pa q 52 a lu so 60 pe-? miu 8 o L? [claro: V.E. cuya]

@@ -1,0 +1,43 @@
+# Carta 27 (1653), cifra. Imágenes 148 (renglones 01-18) y 149 (01-12). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: la carta de V.E. de 8 de julio le asegura de su buena salud y le deja muy contento; por ella y por los
+# papeles que V.E. ha servido remitirle ha entendido el suceso de Trapana. En medio (148_09), otro claro: «De las cosas de por acá lo
+# que puedo dezir a V.E. es que».
+# En 148, arriba, se transparenta la cifra de la otra cara (más pálida): no se copia.
+# Notación como en las cartas 24 y 25 de este lector: «7» = figura «ɔ» suelta; «8-» = 8 con raya; «ʌ» = uve invertida que cierra;
+# «b-+» = b con raya en el asta y cruz encima; «÷» = raya con puntos tras 60; «{» = llave o gancho suelto; «9-» = 9 con raya en la
+# cola; «77-» = dos figuras como ʒ cruzadas; «m'» = m con un rasgo o punto encima a la derecha; «20i» = «2o» seguido de i con punto.
+# «OT?» en 148_18: un gancho como «ʔ» tras la uve invertida final.
+148_01: [claro: Servido de remitirme he entendido el suceso de Trapana] 8- 66 46 se
+148_02: m' po pe 20 na yi ra a 118 o ue 60 8 d sa po yo u 8 ae s so e 23
+148_03: es 48 y 8 no a pe 7 o re a m' oc 66 pe 56 e 30 sa y { pa 8-
+148_04: 40 46 36- 20i 49 xa 46 u ne 9 ce ya u ri m' ya u 46 ra a ic pi 32 pu as 141
+148_05: ga 7 m' u nu a 7 ra a m' at pe 20 na 58 ce 60 20i 56 40 yo u ra po no a
+148_06: tal,, y [encima: 8] 23 su pe a mi { 60 52 a lu so pe ga 7 ya u re 7 yu m pe 7?
+148_07: 38 u 45 u 60 ca cu 7 ra pe 60 56 40 fa 45 20 ra po ce 23 se 8 m 52 u,
+148_08: es ga a y m 52 ee pa u 194,, ga yo 53 d s [encima: 8] ge son di n pe 56 lu p po
+148_09: [claro: De las cosas de por aca lo que puedo dezir a V.E. es que] 8-
+148_10: go 7 no 47 55 si ot pe oan 53 40 a 144,, po et ro 7 pi at no a es b-+ pe 98
+148_11: 52 56 yi ee 55 go 40 sa a 40 r ra re si u se 7 yu et ra pe go 7 98 7
+148_12: 108 et san ga se ga m' oc 60 ge 7 39 m so a { 77- go 7 no 47 55 si ot
+148_13: 60 ya u ri m so a o ga 40 fa 8- 49 xo et yo 60 et ro 7 190 et 53 ee re a
+148_14: 60 oen et ge 7 yo a la a o 23 ge 9 ro ga 8 p ro si { 60 nu 8 p m
+148_15: so a no a s sa 9 7 r 8- 9? pe 8 ee pe 56 u 45 7 pi xo 58 r ee no a 56
+148_16: lu p u ga 60 ee ye u 59 o pi u ga o et ro 7 yu m d go r. yo u 60
+148_17: 9- 53 o 45 a et re 113 pa a 45 7 3. se pi ro o ga 7 se? m 30 r 60 8 p m
+148_18: . si a pe oan 60 o ga 7 60 o. 60 ÷ 56 yu d' gi na a 8- ʌ OT?
+149_01: 8- es fen 53 o na 30 pe ee ra d ga u 59 145 52 pe re si u se 7 yu e?
+149_02: ra o go 7 ya ye ge r 60 40 pa po san 60 s sa 30 ca pe 53 xe 9.
+149_03: pe pi { ye so 40 r ra o 8 sa no a yo no n su ro 8- es 161 53 40
+149_04: 3 na 43? 53 pon gi d sa u 56 pe go 7 o 3 se qi po se 7 60 ri 7 ra a
+149_05: go u son pe 59 7 3 se pi ro r 8- 9 et re b-+ pe 98 pon re si u ga
+149_06: pe go 7 59 for no a 60 56 ge m e 30 sa y o ga no a 3 gu 53 oc
+149_07: pe 59 611?,, po 9 56 ge se ra u pa ga ya u re a mi { 60 ye a 58 40
+149_08: 8 m u fa 36- pon 60 40 32 o ye pi po 150 9 56 so' ga po 56 ge 8- 9
+149_09: 53 56 55 31 es m L p ro 60 re a 9 sa' 59 144,, po 8- o fe u pe mi ae 60
+149_10: don,, 30 ue 150 o gi 7 33 o p e 23 go sa a po es o 8 L p gi 8 pe
+149_11: 59 o 48 9 yi pi ee po 58 no u+ 8 pon yo pe u 55 gi u pe { 60 ÷
+149_12: po a pe 56 40 3 se pu ni' po o h sa a ye 54? si { 8 ʌ [claro: Dios g[uard]e]
+# Sigue en claro: «a V.E. muchos a[ños] como desseo. Londres 29 de Ag[os]to 1653», firma «Don Alonso de Cárdenas»; al pie
+# «S[eñor] Duque del Infantado». En la mitad inferior de 149 se transparenta la cifra de la otra cara (148): no se copia.
+# «611?,,» (149_07; también en la carta 24) = un signo como «6ll» o «ëll» con dos comas; no sé leerlo mejor.
+# «36-» (148_04, 149_08) = 36 cruzado por una raya: puede ser un signo con raya (como 8-) o un número tachado; no lo decido.

@@ -1,0 +1,89 @@
+# Carta 24 (1653), cifra. Imágenes 131 (renglones 01-05), 132 (01-26), 133 (01-25) y 134 (01-14). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (131): la carta de V.E. de junio confirma la salud de V.E.; Aníbal Arist[...] avisa de una nave inglesa
+# en el puerto de Mesina para asaltar los navíos holandeses que pasan por el Canal; no es posible dar orden sin saber qué navío es.
+# Mucha tinta transparentada de la otra cara (en 131 se ve la cifra de la vuelta, más pálida): no se copia.
+# Signos y marcas que no están en el protocolo v1:
+#   «7» = la figura «ɔ» suelta, muy frecuente tras go, ge, pe, ga, ra y tras algunos números (53 7); a veces casi pegada al número.
+#   «8» = un 8 de trazo abierto; «8-» = el mismo con raya horizontal (abre párrafos de cifra: 131_01, 132_03, 132_09...).
+#   «ʌ» = una uve invertida pequeña que cierra párrafo, siempre tras «8» (132_02, 132_08).
+#   «_» = raya debajo: «C_» (una C/E grande subrayada, quizá lo que el protocolo llama D) y «P_» (P grande subrayada).
+#   «b-» = una b con raya que cruza el asta (132_10, 132_22); en 132_22 lleva además una cruz encima («b-+»).
+#   «+» = crucecita encima del signo (132_25 «2+»).
+#   «77-» = dos figuras como ʒ o ɔ con cola, cruzadas por una raya (131_02 al principio; 132_22, 133_14 y 133_16, menos claras: algunas
+#   se parecen más a «22» cruzado, como el de la carta 25).
+#   «9» suelto: cifra con cola curva; no sé si es la letra g de lazo. «so» (s redonda) frente a «50» (5 de tapa plana): se distinguen por la tapa.
+#   «{» = una llave suelta (132_17).
+#   «38-», «20-» = número cruzado por una raya (132_21, 134_06): puede ser un signo con raya o un número tachado; no lo decido.
+#   Las sílabas cruzadas por una raya (133_01 «ga», 132_24 «sa») parecen tachaduras del escribano y van como [tachado: ...]. Reclamo «pa u 46» al pie de 131, repetido al comienzo de 132.
+131_01: [claro: y Francesses] 8- ge so 53 ee po glu 56 u 32 po yo gei? o
+131_02: 77- o q? 31 u ri u as na yi ra a pe 20 150 60 53 56 ge no a 56
+131_03: a ri sa 60 no a ri se m es 55 gi u pe 20 170 o ru u 30 u es
+131_04: no 46 u mi 8 9 53 8 3i pe mi ec po p e ye pi u ge ga 55 gi
+131_05: pa pe 20 170 8 53 se mi 32 u ge ee es o ga 34 es ra. 9 45 a [reclamo: pa u 46]
+132_01: pa u C_ pe 20 go pun fo ic 38 u 46 o go 7 pe et re 113 9
+132_02: ge 40 la na 7 ri la u 8 ʌ.
+132_03: 8- ee 49 9 45 20 98 53 7 pi ne a go 7 C_ 7 pe fan 60 pa 30 a
+132_04: ga 7 no 55 7 pe 34 u pe ot yu et o et ra 7 43 sa 7 yu m pe
+132_05: re 46 u 56 56 40 d sa se a pi po P_,, 8 p 20 ga. 9 et pe 56 a ri
+132_06: u 60 et ro 56 o 53 a nu 20 ya pe so pi m yo u go 60 no a et ro 56
+132_07: pe 7? ga sa ga 45 ga 38 u ru 50 o 60 56 po 8 m os si 34 pu
+132_08: 59 ye u pi pa 8 ʌ
+132_09: 8- ee ga 145 pe go 7 oen? et go 60 yu m po pe mi u o glu et 60
+132_10: go 7 pe et re b- ya se ne 60 40 a pi 7 ye a 55 po ee ga son 9 187
+132_11: 60 ae re ne pe a re 141 ge 7 ye pi ac. yo u 60 53 a 40 d ga u ec
+132_12: 8 53 52 ee 156 ge 7 ee s se la so a ue ya ye 20 es 8 p m u si
+132_13: 7 ya 55 po ee 60 58 a h sa a pe 7 ga 7 m L 23 se 53 oc et pe
+132_14: o 48 u 9 o 36 7 ro 60 40 ne a 9 23 so re r ra a re si u o ga 7
+132_15: 167 r 8 52 par 8- 9 o 53 ge 7 23 so yu 53 m so a 8 50 8 52
+132_16: oc et s se xi 53 45 60 20 ga 45 a no o gi mi oc 48 7 s sa
+132_17: a po pe 56 o u ic re u so u 56 ra a ic ri 45 141 60 pe { e 30 7 177?
+132_18: r 60 pe qi? xa 8 50 58 ga 9 8 50 58 ga as 45 9 7 gi si ru'
+132_19: ee o e 30 r o nu fo 7 59 d pi ro 7 56 ge 7 no a ne pa se mi 23
+132_20: so na 141 so ru sa ge y^o ee go 7 po 47 52 ot pe ga 156,, 8- go 7 pi
+132_21: yu ra n? [encima: 4] pe oan 38- se mi 32 po et re ya ye 20 pe go 7 no 47 55
+132_22: si ot pe 20 b-+ ro 45 so a 193 pon no a 53 pe sa u ge 9 77-?
+132_23: se 7 yu et ra o es 8- ga 60,, f pi m so a es gu si 7 pe et ra 56
+132_24: 45 so yo u et 3 si ro, pi mi ee po 56 ge 7 pe 7 ga [tachado: sa] 56 es 9-
+132_25: 56 ee re a pi o et ra no o gi mi oc, o 60 2+ pi at di ni 56 ge
+132_26: 55 ri 7 33 no ec ue ya ye 20 ga u lo 60 56 ge 7 ee s se lo'
+133_01: ae re 7 pe o fe u. 9 ee es pe 3 [tachado: ga] sa a 49 xa 7 pon p pa pe r
+133_02: ne u na pe ga 8 52 oc. pe o u 45 u 150 r 9 n go ra 7 9 60 es
+133_03: 54 46 so 60 56 o d+ ut ra se pe go 7 45 li 7 s sa 2 [encima: 8] pe ga 7 167 r
+133_04: pe oan 40 fa a pe o 53 r ri u ee 133 9 56 u 47 m e d son pe
+133_05: et re ya u ga 141) 9- so ru sa ge 7 pe et re 152. 9 156 7 tal r
+133_06: 118 et se 53 pa a ec ga 40 fa 9 56 ae pe go 7 45 li 7 s sa
+133_07: 2+ 9 o 56 e d ge at 108 et 9- go 7 47 r 48 7 oen? et 8 o fe u [encima: signo pequeño como s o g, ilegible]
+133_08: se 7 yo a pi m so a yo u et 3 si ro go 7 4+ pi yu sa 2 ge
+133_09: oan pa a po 49 xa 7 h sa m' at as ya u ga 141) yo u ga 9 7
+133_10: m' oc 60 48 7 s sa 30? a o go 7 98 r 108 et ee ga 8 52 oc 60
+133_11: ge 7 40 32 ae 23 so yu et ro ye so 60 40 3 a po 56 9 7 r 53 a
+133_12: 33 nu 20 ra 9 52 oen? et 9 53 ee po ga ic re a mi oc pe go 7 98
+133_13: r pi 36 se a re ee et re yu a ro ce 60 53 40 a ye a 55 po 40 r
+133_14: ra { 8 sa 9 8 m 52 po 58 go o 77-? ue o nu m u po 43 si r
+133_15: ro. 9 8 so cu 7 ra 9 m+ ya 3 pe 56 o 30 a 33 20 31 u 56 o
+133_16: pa u 77-? o 59 7 59 ye si 8 se r pe 20 185 pe 59 145 8- 9 o 53
+133_17: yi pi m so a gi ne a mi o. 9 23 si 8 o pa 141 56 60 ca a pe 60
+133_18: go 7 60 si ae ee la so' u no a et re 48 po pe et s se xe yo se a
+133_19: na o [encima de la o: 8-] 8 9 po 52 8 et ro yo u 56 u ic 23 sa 3 ri na d ge m
+133_20: 10? m L m 60 ÷ d ge 9- 59 ne pi 8 o go 7 et no ne 56 7 ee ga 8
+133_21: 52 oc 60 42 mi m so a no a 9 7 r yu et se 59 20 ro pe 20 ga ex
+133_22: 40 ne u 56 go 7 118 et pu m 53' 7 pe o 60 20 174? 8- ee et re 98
+133_23: so' pa et ra 145 8- 9 53 go 7 pe et re b-+ 8 p ec po 60 56 34 es 8 ee
+133_24: go 7 oen? et 53 56 se pu ne a as 48 po 8. u pi 50 si 8 pe 611?,, u
+133_25: no 55 60 56 ri m si yo u 49 9 pi 33 nu lo ro 55 60 pa sa 49 9
+134_01: so ro es 144 9 ga 112 o go 60 ya se ne 56 no a ri se o sa
+134_02: yo u ga u lo 193 9 53 no a 46 53 7 su pe y o 60 40 7 ra o 60 ÷ ʌ
+134_03: 8 es 161 re 52 o 59 611?,, po 49 9 ne u na pe no a 3 gu p u ge. ye
+134_04: so 40 3 56 3 ga 8 o po pe go 7 46 u na pe se 7 o 60 ÷ ee et 59 o 48
+134_05: pe 8 p { pe go 7 66 et 60 ge 7 no a 33 r no ne u na pe ue 47 20 go
+134_06: a pe et nu po r 8 pe 60 20- et re 8 20 52 o po 17 et od o 60 ÷
+134_07: 144' no a ga 7 ya u re 7 56 no a re a ra 56 a. no a o 53 h son'
+134_08: oc et ee ga as 38 a pi la pe gi 7 33 o - ye so 48 no a 53 pe sa po
+134_09: go 7 49 xo 7 9 [encima: 8] o 3 mi pe a re r 60 yu m pe a m e 30 sa yo u
+134_10: P_,, no d sa. a y { 53 ge 7 ya se ne pi ra 56 lu sa no a 60 ic
+134_11: 53 r ne a ee es b- pon 60 53 no a 3 gu fa a 168 no a es ri sa
+134_12: 55? 53 a 60 23 si 46 so 56 ge 7 pe son pe 59 7 7 9 [encima: 18] 3 re pi ro r
+134_13: 8 187 pe 9 7 r ee 193 8- 7 59 60 53 53 40 3 142 pon 59 ye sa u
+134_14: ga yo 9 si o se ra u pa u 59 don 8- ʌ [claro: Dios g[uard]e]
+# Sigue en claro: «a V.E. muchos años. Como deseo. Londres 8 de Ag[os]to 1653», y la firma «Don Alonso de Cárdenas» con rúbrica.
+# En 134, «60 ÷» = el 60 seguido de una raya con puntos (también en 133_20). «{» = la llave o gancho suelto.

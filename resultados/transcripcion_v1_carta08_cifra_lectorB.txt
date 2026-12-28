@@ -1,0 +1,40 @@
+# Carta 8 (1650), cifra. Imágenes 045 (renglones 01-11) y 046 (01-17). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (045): el ordinario le ha traído la de V.E. de 23 de septiembre con buenas nuevas de su salud; no hacía falta tan gran novedad como haber declarado Nepote Su Santidad para dar que hablar en esa corte.
+# Después de la cifra (046_17): «Dios g[uard]e a V.E. los muchos años que deseo. Londres 21 de Oct[ubr]e 1650»; firma «Don Alonso de Cárdenas»; abajo a la izquierda «Duque del Infantado».
+# Notas del lector B (mismas convenciones que en la carta 7 de este lector):
+# - «m^o»: m con rasgo pequeño arriba a la derecha en forma de «ˀ».
+# - «xo»: en 046_16 se ve claro como «xo»; confirma la lectura «xo?» de la carta 7.
+# - «OT?{»: figura como llave «{» (046_08, 046_10). «OT?p»: figura como «p» con lazo y rasgo de abreviatura (046_05, 046_12).
+# - «77?»: dos figuras como «ʒ»/«ɔ» que bajan de la línea (045_04, 045_05, 045_09, 046_07, 046_13, 046_16).
+# - «[encima: o con raya]»: o pequeña con raya, escrita sobre el renglón (045_02, 045_03).
+# - «mil.»: en 046_06 y 046_12 «mil» lleva dos puntos y raya (como «÷»).
+# - 045 lleva al pie un reclamo «ne», que no se cuenta como renglón.
+# - 046_08 repite casi igual el principio de 040_03 (carta 7): «ur OT?{ 45 e ne 30 36 or 55 7 x 42 3 ne 35 ir mi 3».
+045_01: 4* 144 el 55 35 207 3 no 40' f 37 ig li 3 43 xa pa 6
+045_02: ig le m^o no 35 [encima: o con raya] 192 ne 18 la ri 35 er si e m^o f. g ri 43
+045_03: 18= x 33 3 le 41 L 45 m 35 la 46 me tu fo ne n 7 3 6 [encima: o con raya]
+045_04: 77? 6' er 53 4* si e 33 lo m ri e nu na 55 43 n re 45 ne
+045_05: 94 55 xa pa mo e 55,, er nal / m 3 ri' lo m 35 n ma 77? na
+045_06: ne n ne 18 43 ig lo 45 no g re m ne ma ra 3 17? m^o or 3
+045_07: na 3 4* 74? lo m 55 181 43 38 29 x 45. 35 3 7 53 47 na u
+045_08: g ta 40' ne vin' da n so 47 ar 3 30 40 m 36 ta po m mil
+045_09: 43 25 18 so e no mol n 77? m^o n lo 41 m 38 4* .
+045_10: 4* ne 35 n mo ra n ne 3 55,, 43 7 x f el so re ta 40 mo ra 7?
+045_11: 136 55 ne m^o m 3 vin lo m 55 er el mo mi 3 et ten o? ig li
+046_01: 35 n f le 45 mi or el ne 35 ma ig la 40'. g 3 ri tos / da e
+046_02: ne lo 41 m 35 gos er 38 n u' 39 30 46 n g lu el 53 n
+046_03: 55 38 n D el xa e 30 40 no. g m^o me re 55 t 48 tu et
+046_04: na 45 g 46 n 53 35 du et so 3 138 4*
+046_05: ne OT?p 43 3 g 44 x da n 4*? g 3 ur 55 35 re ta 40 la ra
+046_06: na m^o 58 3 vin 74 et gun ne 35 ilt? ne 18 la m 35 mil.
+046_07: 55 el so 206 77? n do 3 el t 47 di f 55 xa di 3 135 / no 3 li
+046_08: 55 ur OT?{ 45 e ne 30 36 or 55 7 x 42 3 ne 35 ir mi 3 . 114 3
+046_09: ma f q? 33 xa lo 35 m mo e nu na ne 55 29 x re 30 36 or
+046_10: ne 35 ir mi 3 ri 43 163 OT?{ 45 e 148 55 7 x 42 3 ne 18 lo
+046_11: 45 ri 18 4* le 48 el so re ta 40 xa 53 ta no 7 40 y 45 30
+046_12: so ne 18 la m 35 mil. 163 148 ne OT?p 55 g da ne 150 3
+046_13: 77? n do 3 mo e ta ne 45 mo m na 58 q' 163 / n mo ra n
+046_14: nul / n 177 35 25 lo 47 ma g 3 g 46 n 53 ne 148 n et 55 /
+046_15: 18 re L 49? 60 3 el si 47 f . 4* er 55 re mo 43 me 55 / e
+046_16: 7 6 [encima: +?] 7 3 ar na 35 xo n 52 77? na u ne el so 40 m^o or
+046_17: mo e pur? el 4* [claro: Dios g[uard]e a V.E. los muchos años que deseo Londres 21 de Oct[ubr]e 1650]

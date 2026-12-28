@@ -1,0 +1,38 @@
+# Carta 27 (1653), descifrado de la época. Imágenes 150 (renglones 01-23) y 151 (01-11). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Arriba de 150, una cruz o rúbrica suelta. Abajo a la izquierda, nota de archivo posterior «Cartas Leg. 13, nº 1 27» y sello AHN OSUNA (no se copian).
+# Letra cursiva rápida, con tinta transparentada de la otra cara en el tercio superior de 150.
+150_01: Bien merecido es el castigo[?] del capitan Ingles aunque lo [h]a[?] [?] [?]
+150_02: [?] Bantromp[?] el moço con de [?] sevieron[?] a [?]
+150_03: desembarazado. a mi pecho V[uestra] E[xcelencia] mucha m[erce]d
+150_04: en participarme tan individualm[en]te las circunstancias
+150_05: del cas[tig]o[?] en que V[uestra] E[xcelencia] se a portado con tanta pondera[ci]on
+150_06: que ninguna de las partes puede formar queja justa
+150_07: ni[?] [?] se aya faltado en prevenir el remediar
+150_08: toda la possible satisfacion despues de seguido
+150_09: de las cossas de por aca lo que puedo dezir a V[uestra] E[xcelencia] es q[ue] los
+150_10: comisarios de Olanda no an negociado estos dias
+150_11: con el C[onsej]o de estado ni se pienssa lo haran hasta tener
+150_12: respuesta de los Estados Gen[erale]s sobre la relacion que les
+150_13: fueron a hacer los comisarios que partieron a la Haya
+150_14: Muchos lo que estos [?] sintiero[n][?] que Olandeses les pongan
+150_15: a pleito la Vittoria que tuvieron contra ellos y de vende-
+150_16: der mas di[?]gorios[?] en conseguirla q[ue] en persuadirla a
+150_17: estos pueblos porque como no aman este Gov[ier]no danme[?]
+150_18: credito a las nuevas que venian de Olanda que a las
+150_19: que aqui se publican.
+150_20: el Franzes no acava de entablar su negociacion ni de
+150_21: tener respuesta a los papeles que a dado y que
+150_22: trava sa[?] de noche y de dia pero hasta aora con
+150_23: poco fruto el Portugues no halla camino
+151_01: para librarse de los acreedores que insistan[?]
+151_02: por satisfacion de sus creditos y este C[onsej]o d[e] Estado
+151_03: para cobranza[?] de los suyos con que se le embaraza
+151_04: la conclusion de su tratado y se le retarda
+151_05: la cobranza que pensso haver y ahecho[?] las[?]
+151_06: havia pedido navio y señaladoselo y aunque se save[?]
+151_07: el exito que tendra su negociado. ayer dezian
+151_08: que se despachava un navio a Lisboa a in-
+151_09: formarle[?] el aviso[?] de Ramo[?] y pidiendo
+151_10: socorro p[ar]a poder salir de aqui donde se halla
+151_11: reduzido a gran penuria &c.
+# 151 lleva solo 11 renglones (no 12); el resto de la media hoja, en blanco con tinta transparentada.

@@ -1,0 +1,29 @@
+# Carta 19 (1653), descifrado de la época. Imágenes 110 (renglones 01-23) y 111 (01-03). Lector B (subagente Claude), 2026-12-28, protocolo v1.
+# Mano cursiva gruesa y difícil; muchas lecturas dudosas, marcadas [?]. Ortografía original; abreviaturas desarrolladas entre corchetes.
+# En 110_21 una mancha de tinta sobre «La negociacion». En 111, debajo de los tres renglones, tinta transparentada de 110 (no se copia).
+110_01: El Dip[uta]do[?] de Olanda que se adelanto a los demas
+110_02: tuvo Audiencia en el g[?]° el lunes passado 23
+110_03: de Junio y a la buelta della [?] que havian
+110_04: llegado sus tres compañeros y todos quatro el
+110_05: tuvieron miercoles [vein]te[?] dos de este mes cuya
+110_06: venida solo se reduce a pedir la paz a este estado
+110_07: y hasta aora no se les ha dado li[cenci]a[?] para ablase[?]
+110_08: Variamente en el pronostico que se puede haver
+110_09: del exito de este tratado y los que juzgan por el
+110_10: deseo que se reconoce en ambas partes el acomo
+110_11: damiento no dudan dello otros piensan que se d[?]lan
+110_12: de remitir en comprender en esta paz a los
+110_13: Reyes de Fran[ci]a y Dinamarca se dificultara mucho.
+110_14: Rumor[?] los passos que va dando y declaravan[?] para ella[?]
+110_15: de la Armada naval de esta Rep[úbli]ca no se tiene
+110_16: noticia sino que desean encontrar con las naos de la
+110_17: India que se esperan en Olanda en todo este mes de donde
+110_18: han salido diversas embarcaciones pequeñas a dalle
+110_19: el aviso del peligro que corren a fin de que se recujan[?]
+110_20: en costandose[?] por la noruega
+110_21: La negociacion del embiado de Fran[ci]a esta parada y
+110_22: la del Portugues cerca de concluirse porque
+110_23: la d[?]merad[?] que lo embarazava
+111_01: Hera que no se restituyesen[?] a los Ingleses los
+111_02: derechos de la alfondiga en Lisboa
+111_03: y q[ue] en m[?] esta cerca de acomodarse[?]

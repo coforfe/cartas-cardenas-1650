@@ -1,0 +1,53 @@
+# Carta 22 (1653), cifra. Imágenes 123 (renglones 01-17) y 124 (01-22). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (123, 3 renglones): llega la carta del duque de 3 de junio con las buenas nuevas de su salud, que desea siempre;
+# le da muchas veces las gracias por el favor que le ha hecho en dárselas. Al final (124_22): «8- a V. E.» y en claro «cuya vida g[uard]e
+# N[uestro] S[eño]r muchos a[ño]s como desseo Londres 25 de Julio 1653»; firma. Encima de la parte en claro de 123 hay mucha tinta transparentada
+# de la cara de detrás (renglones de cifra al revés): no son signos y no se copian.
+# Anotación añadida por este lector (no está en el protocolo v1), la misma que en las cartas 19-21: «^+» marquita volada en cruz o «f»
+# pequeña encima del signo; «^v» raya encima con v pequeña; «^{8}» = un 8 escrito encima, entre renglones; «^o» o volada; «x» = 8 con trazo
+# oblicuo (ꝸ); «8-» = 8 cruzado por raya horizontal; «Λ» = ángulo abierto hacia abajo; «V» = la misma figura abierta hacia arriba (123_16,
+# tras 8-, cierra un bloque); «//» = dos trazos oblicuos cortos tras un número o sílaba; «/» = un solo trazo largo («141 /» en 124);
+# «÷» = signo de división; «b-» = b con el asta cruzada (ƀ); «g-» = g con la bajada cruzada; «36-», «37-» = números cruzados por una raya
+# (¿tachados?); «C_» = C subrayada, seguida de «//» (124_22); «-» suelto en 123_12 = trazo corto horizontal entre signos.
+# 123_15: el primer signo es como un «20» cuyo primer trazo está cruzado («ƚ0»); lo anoto «20-?». 124_17: tras «ru» hay un rasgo curvo
+# grande, como un 2 o una s tumbada: «2?». 124_11: el «2» grande es la figura en forma de gancho (como en 118_10 «y 2»).
+# 123_16 termina a media línea con «8- V.»; 123_17 empieza con 8-. 124_20 termina con «Λ»; 124_21 empieza con 8-.
+123_01: 8- 4i 48 7 9^{8} o lu 7 ra po o 60 ÷ es n ge ra 141 // pe 6^+ n sa la ra r
+123_02: pe 112 yo u 193 pe 6^+ 46 56 r pon o 8 141 // u ga D pe 180 60 56
+123_03: 23 se 8 p m si' ec 55 a 56 30 7 ri' ac pon es 58 no u^v x pe 34 u pe ot
+123_04: 8- 9 go 7 46 u na pe se 7 no a 60 ÷ ec 56 40 til // po pe 20 n ge re
+123_05: 40 a se m' 32 po fa 24^+ 43 20 et nu po r yo u ga ya la pe 2^+ 46
+123_06: 56 r 60 56 ge 40 a pa po ae ri' m' ya po r 8 9 x d gi la po 46 fo
+123_07: o ga son pe go 7 156 7 4^+ 60 46 7 yo u 46 r 56 40 a pe 9 u la^{8}?
+123_08: ya la a po ec 55 a 56 30 7 ri' ac 8- 40 a 56 8 ec m' po h sa a. pe
+123_09: r 39 et pon 60 es b- pe 98 8 p 52 m 56 ec pa u don 56 3 se ro
+123_10: g- go 40 pa po o go 7 dan 7 46 u na pe se 7 pon es o 23 se r 20
+123_11: pe et ra r n sa la ra r 57 a m e 30 u lo pe ga 7 60 la 7 60 40
+123_12: yu d gi na po 9 36 r 60 40 36- es se 57 pe a re pe fan pon - p. e
+123_13: ye pi' u go 8- et ra sa a gi' 7 ra r pon go 7 8^+ pe o lo r ro 9
+123_14: 20 ge 30 sa a 67 // na a' ri' pa 9 pe s si lo pon es 58 no u^v x. 60
+123_15: 20-? 20 ge lu m ra u pe 53 35 20 ra sa a 156 7 95 r ec 60 yu m pa a
+123_16: m e 23 ge o u 56 8- V.
+123_17: 8- ec es 144 pe ga 23 ga ra pe go 7 150 r pe o e 34 u lo 53 46.
+124_01: 40 a se 7 yo a pi' po o ue as 142 60 23 so yu 56 pe o cu 7 ra
+124_02: 43 ec ro 8- et nu 55 a po 56 no a pe m' u 60 53 56 til // pe 144 pen
+124_03: 57 53 58 go pe o 56 a ra u 59 113 60 g- o 32 56 o 201 no 46 a
+124_04: y x ga cu a ra h sa a pe pe 120^+ 169 r o go 7 14^+ pe 20 no u^v p
+124_05: ec re 8-? 9 go 23 si' 46 so 60 56 se 58 20 32 x 39 m 60 dan // lu a
+124_06: ra 56 3 45 56 ya u ga 141 / 60 40 57 po at ru m^o pe 20 108 3 so
+124_07: 49 es es 60 // f 53 yu pi' m sa et no ce u o 59 48 po 194 7 go r
+124_08: 43 m e d so 7 pe ga cu a ra g- go 40 36- 57 yu d gi' na sa ae re
+124_09: r 60 56 si' o ya u ga 141 / 8- ye so no a pe m^o u 60 m sa me m
+124_10: u yo se 23 se 56 a ra ri' 8 x ec 60 g- no 55 54 m 30 53 40 32 o
+124_11: 48 po 2 56 a ra po. pon et no ce u ga 7 169 r 60 es 60 si' o ge
+124_12: 39 m 45 7 35 m' 20 ie' s so pu m' u et ra 54 m 30 38 u 45 60
+124_13: go 39 m sa as re sa u ga et ra d ge m' pa pon no a 8 x na
+124_14: u ya u ga 141 / 8- no a 60 es 3 so 49 es. pe 45 7 pe no a 56 lu.
+124_15: p u ga m ge 3 m^o oc pe ga 7 169 r 60 pe. 56 o 30 yo 9 sa a
+124_16: 46 60 u o 8 ro si' y o pa 7 no a 53 e d se pe ya u ga 141 // si'
+124_17: ot 37- ga 7 ru 2? et 60 es 60 ÷ 57 m se o 57 pon 60 56 ge o 23 su
+124_18: m si? 194 go 60 40 36- g- pon ec na 43 so u go 7 37 si' r 60 o ue 53
+124_19: 40 pe 7 nu 32 m u ro yo u 142= pe ya u ga 141 / nu fo 57 e d se
+124_20: et as 7 23 ga 8 57 d ge o go 7 yu m d go 7 60 156' 52 a lu 53 Λ
+124_21: 8- ec ga 145 pe go 7 pi' yu ra po r pe dan 52 ec ga 7 pe 20 fen
+124_22: 9 162 53 56 x n se ne 53 8 m pa 9 pe 60 C_ // u 8- [claro: a V. E.]

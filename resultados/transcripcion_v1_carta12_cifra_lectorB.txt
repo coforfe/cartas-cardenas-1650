@@ -1,0 +1,54 @@
+# Carta 12 (1650), cifra. Imágenes 069 (renglones 01-11), 070 (01-12) y 071 (01-10). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (069): gusto por las nuevas de la salud de V.E. y por la enhorabuena de los buenos sucesos (rendición de Mouson,
+# armas de S.M. en Cataluña, el último el del ¿socorro? de Miravet); «comparto el alborozo, doy a V.E. la enhorabuena». En 070, en claro: la presa
+# de los navíos del Brasil hecha por los del Parlamento; tres llegados al río con azúcar; daño a los portugueses, «los ha puesto en tanto aprieto» → cifra.
+# Termina en 071 con «V.E.» y la despedida en claro: Londres, 18 de 9 [noviembre] de 1650, firma Don Alonso de Cárdenas.
+# Notas de lectura:
+# - Los dos renglones pálidos de la cabecera de 069 son tinta transparentada (en espejo) de los dos primeros renglones de 070: no se copian en 069.
+# - «4*» = la figura como «8» con una raya horizontal que la cruza arriba (a veces prolongada hasta el margen). «8» sin raya se anota 8 (070_02, 070_09, 071_09).
+# - «3» = la figura grande como «ʒ» o «{», con cola que baja del renglón (muy frecuente). El «3» pequeño con forma de cifra, suelto, aparece en
+#   069_09 (final), 070_09 (inicio) y 071_05 («35 3 m'»): se anota también 3, pero se avisa aquí de que su forma es distinta.
+# - Signos que no están en el protocolo: «ff» = doble f con una barra horizontal (069_03, 069_08); «w?» = u seguida de un rasgo en lazo a final de renglón
+#   (069_02, 070_01), quizá u + rasgo de relleno; «13?» = forma como «(B», que puede ser 13 enlazado o una B (069_08, 071_04); «Cll?» = C grande con «ll»,
+#   subrayado (070_07), ¿forma de la D grande subrayada?; «Ja?» = signo como «Ja» (070_06), seguido de un rasgo largo que sube y baja enroscándose, que parece la figura 3 (anotado 3?); la misma serie «Ja 3 L 4*» cierra la cifra de la carta 14 (081_04); «h» = h suelta;
+#   «m^u» = m con una u volada encima (069_02); «b?» = signo como b o «lo» con lazo (069_10).
+# - «OT?» en 069_08 (final) = una raya corta con un punto encima y otro debajo, como «÷», tras el 60.
+# - «m'» = m con un rasgo o punto encima; puede ser «mi». «m'», «m» y «ni» delante de «oc» pueden ser el mismo signo; se copia como se ve.
+# - «D» en 071_07 = óvalo (como 0) subrayado.
+# - 069_11: debajo del final, en el margen inferior derecho, «180/» (¿reclamo o número?), no copiado como cifra.
+# - 070_07 empieza con una C grande de adorno (calderón) que cruza la raya del 4*; no se cuenta como signo.
+# - 071_01: hay un 4* volado encima del renglón, entre «ga» e «iii» (inserción). El 40 de 071_01 lleva un punto encima y otro debajo.
+# - 071_06 y 071_07: una «v» pequeña bajo «x» del final de 071_06 / sobre «60» de 071_07 (¿llamada?). En 069_01 hay otra «v» encima, entre 31 y 48, que parece del claro de arriba.
+069_01: 4* x 3 ue 60 53 7 pe 31 48 7 43 f la u pe ga 49
+069_02: m^u,, re pe f 157 yo pe 48 7 no a 58 ga u 53 7 yo w?
+069_03: ga 7 ff 7 ra a no a 57 pe sa d ye 7 60 pe f ga.
+069_04: 56 57 lu ec as sen pe 180 ec 40 31 u 35 f ra po uc.
+069_05: 142 3 54 et as so 7 96 7 yo u po a pe 56 yo pi 3
+069_06: re 46'? u ga ru' u 30 m' oc pe ga 168 pe oan 57 ec po
+069_07: es et yi' si' ru pe et re pu 3 ec re sa 141 fen x es 60
+069_08: 13? so re li' 3 ga 7 ff 7 pe f ri' sa 53 pe 160 x 60 OT?
+069_09: ec 45 a re si 3 194,, 7 ga 7 167 7 ec 59 153 x pi 3
+069_10: ra 46 si 7 39 m sa pe ga pe oan 4* b? sa a pi 3
+069_11: 40 52 po et re pon et ro 7 190 et pe f ya u ga
+070_01: yu et no 53 m' ec po go 97 7 ge [tachado: 22] a yo w?
+070_02: 8 53 pe go 7 pe 59 45 fo u 36 gi ni' pa 16 4*
+070_03: [claro: puesto entanto apresso] 4* 60 56 yi ec 55 60 no a 58.
+070_04: go no a ri' 54 3 u ec et 25 se xa u ge 7 go 7
+070_05: yu m u ro 7 53 56 sa yo 57 d ge 60 yu m pa.
+070_06: a 59 d 57 7 ri' u 4* Ja? 3? L.
+070_07: 4* pe et no ni 3 Cll? a 60 ga 45 fo u ya u re
+070_08: pe go 7 23 se pi' na a re 7.? til,, 30 no a es 108
+070_09: 3 so 49 es. pe 3 lu 7 ra 47 ec ro 8 x 60 ga
+070_10: m 26 yu h so m' oc pe f na 7 ri' f go pe m pe e
+070_11: 34 u h. 55 gi 3 45 7 pi' 37 nu f ro 55 pe go 60
+070_12: 56 ye a 55 30 53 [tachado: 38] [tachado: 36] m 36 ro ga 7 47 so 7
+071_01: x 40 f ga a po 56 ga iii lu 3 u 52 m' oc 13 d
+071_02: 7 ri so pi' 57 45 ec pe 36 a pe u ge 4* no a 60 56.
+071_03: si' 3 46 si 7 re u 3 lu 3 u pa u 56 la 7 ra 56 ga
+071_04: 13? so 32 ac pa 60 ri m si' pe a 25 so 4* 40 d
+071_05: ga 56 pe 60 go 7 ya u ri' po 7 x 35 3 m' oc et
+071_06: 60 3 f gi' 3 x. til,, 30 a pe 3 lu 7 ra u 56. x
+071_07: D 7. 3 so' pe a 60' go et ra 30 a fa' x 60 si' ac
+071_08: no so 50? u as 173 ec et re u gi' a h. 4* ye so
+071_09: 194 56 se 37 m se no a ra a ra 8 3 si m pa 16
+071_10: 60 so pa yu m po 3 56 lu sa u 3 4* L [claro: V.E.]

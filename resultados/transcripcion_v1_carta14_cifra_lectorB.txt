@@ -1,0 +1,46 @@
+# Carta 14 (1650), cifra. Imágenes 080 (renglones 01-14) y 081 (01-13). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (080): «Con faltarnos esta semana las cartas de Flandes nos hallamos sin noticias del mundo y yo sin las de la salud
+# de V.E. que son las que más deseo siempre» → cifra. En 081, entre dos bloques de cifra, en claro: el almirante del Parlamento Black sigue sobre Lisboa;
+# le envían de refuerzo 10 navíos de guerra y dos mercantes con bastimentos; ha tomado otro navío portugués de 500 toneladas y 40 piezas, «con muerte
+# de los más que había en él» → cifra. Termina en claro: «Dios guarde a V.E. muchos años como deseo. Londres 2 de diciembre 1650», firma Don Alonso de Cárdenas.
+# Notas de lectura (mismas convenciones que en la carta 12, lector B):
+# - Los tres o cuatro renglones pálidos de la cabecera de 080 son tinta transparentada (en espejo) de 081: no se copian.
+# - «4*» = la figura como «8» cruzada por una raya; «8» sin raya se anota 8.
+# - «3» = la figura grande como «ʒ» o «{», con cola. El 3 pequeño con forma de cifra, suelto, en 080_07 («pe 3 ga»), 080_14 (con f encima) y 081_01 («60 3 so»).
+# - «m'» = m con un rasgo o punto encima; en algunos sitios puede ser «mi» (punto de i). Igual en 080_03 «m' m».
+# - «2^f», «3^f» (080_13, 080_14): una f pequeña con raya escrita encima del 2 y del 3. Marca que no está en el protocolo.
+# - «lo.?» (080_11, 081_02): signo como «lo» o «6o» seguido de punto, en la misma serie «34 u lo.» las dos veces.
+# - «50?» (080_06, 080_14): «So» con la S grande, que puede ser 50 o so.
+# - «g-» (081_02): g con una raya larga que cruza la bajada.
+# - «Pll?» (081_09): figura como P o D grande con «ll», subrayada; parecida a la «Cll?» de 070_07 (carta 12). ¿Es la D grande subrayada?
+# - «Ja?» (081_04): signo como «Ja»; cierra la cifra con «3 L 4*» como en 070_06.
+# - «OT?» en 080_02 = raya con un punto encima y otro debajo («÷») pegada al 60, como en 069_08; en 081_11 = un paréntesis grande «)» tras 131.
+# - 080_09: el 194 está subrayado. 081_10: una «v» pequeña encima del 3 (¿llamada?).
+# - 081: mancha o agujero de tinta arriba, junto al «8» de 081_01, que no tapa signos.
+080_01: [claro: salud de V.E. que son las que mas deseo siempre] 4*
+080_02: ga 7 60 3 60 OT? re si' 48 7 pe et no ni' 3 58 a 49
+080_03: x ic m' m u ra 7. yo u 60 56 yu d gi na a no
+080_04: a pu pa [tachado: 20] yo na 7 8 m' ne 7 ga yo si a ec
+080_05: go 60 ge 7 et 35 33 sa d ge 4* 8 53 7 pi ne a
+080_06: 60. 8 50? ya u re pe ga 7 25 so ya 7 pe go 7 23
+080_07: se pi na a re 7 56 40 32 3 pe 3 ga sa po yo
+080_08: u et re 113 4* ye so 156 7 go 52 m la a pi ni ec po
+080_09: 60 194 7 go 7 et no ne 56 7 56 40 32 ac no a 38
+080_10: u 45 po ec 3 57 7 ri u as 173 4* 60 ga 7 47 so 7 pe
+080_11: f na 7 ri f go ne m pe e 34 u lo.? 56 no a ri 54 3
+080_12: 30 a x ga 102 pe f yu m u ro pe gi 25 g. ec 60
+080_13: 25 sa 30 ca a 2^f 47 f [tachado: 30] 7 no a 37 a pe [tachado: 37] 8
+080_14: 50? y ga na se as x yo si u ec 97,, 3^f 47 f. pe lu
+081_01: 3 u 52 m' oc pon ec na 8 60 3 so 49 es. 3 30 a po si
+081_02: 3 m pe e 34 u lo.? g- 56 yi ec 55 go 40 sa 57 53 yu
+081_03: m pe no a 56 lu pa? u ga m L yu h so m oc pe f
+081_04: na 7 ri f go Ja? 3 L 4*.
+081_05: 4* po a 45 54 es ye se x sa 60 56 pe m'. 3 8 ec q si 3
+081_06: pe ga 40 fa 3 til,, u pe 3 nu m' u po no a et re 113
+081_07: 53 40 ya se m' po 3 ue. 52 ra e yo no uc 42 lo pe ue
+081_08: 23. se' 57 pe a re pe f ya u ga 141 / pe 34 u pe ot 60
+081_09: no a 23 se re L. ro pe 60 Pll? m' 8 pa g ge m e
+081_10: 32 3 144. 7 no a et re 98 3? pun es 173 [tachado: m,,] 57 48.
+081_11: ge 40 pa po 131 OT? 56 yi ec 55 8 p m si 3 til,, u 196 pe.
+081_12: 3. nu m u po no a fan po a pe 56 pi ne ge pe 56 ac
+081_13: 49 xo din pe ga 49 m u re pe f 157 4* [claro: Dios g[uard]e a V.E.]

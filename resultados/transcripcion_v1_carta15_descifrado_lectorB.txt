@@ -1,0 +1,43 @@
+# Carta 15 (1650), descifrado de la época. Imágenes 087 (renglones 01-20) y 088 (01-17). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Mano del descifrador (la misma que en las cartas 12 y 14). El descifrado empieza con el claro que precede a la cifra («Ayer con la llegada de la
+# Posta de Francia…») e intercala el claro de 086 («De aqui se offrece poco que decir a V.E. esta semana reduciendose todo…», 087_20-088_01), sin
+# marca «Claro» al margen. Abajo a la izquierda de 087, sello «AHN OSUNA» y «Cartas Leg. 13, nº 1 15»; no se copian.
+# La t se escribe a veces como b («Rebel», «Almiranbe»): se copia t cuando la palabra es clara; «Retel» (087_05) se deja como se lee.
+# Hay muchas manchas de tinta pequeñas (y tinta transparentada de la otra cara) que no tapan letras, salvo en 088_13.
+087_01: Ayer con la llegada de la Posta de Francia se
+087_02: ha publicado que el Card[ena]l Mazarino ha salido
+087_03: a primero de este mes de Paris hacia la
+087_04: Champaña para procurar la Recuperacion
+087_05: de Retel[?] y que aquel Consejo havia
+087_06: resuelto se tratase del acuerdo con este
+087_07: [tachado: Parlamento] Gouierno (encima) y de reconocerle por Republica, res
+087_08: tituyendose de parte a parte lo que estubiere
+087_09: en ser para lo qual venia aqui un
+087_10: abogado que se llama Brazo de Hierro.
+087_11: Con que estos Mercaderes que dessean
+087_12: siempre Paz muestran estar muy contentos
+087_13: pero primero que esto se efectue passará
+087_14: algun tiempo, si ya no les pica a
+087_15: franceses la boz que aqui se esparcio
+087_16: estos dias de que Su Mag[esta]d me havia em
+087_17: biado la Creencia para el Parlamento
+087_18: Pero hasta aora, ni aun noticia tengo
+087_19: de que en España hayan resuelto embiarmela
+087_20: De aqui se offrece poco que decir a V[uestra] E[xcelencia] esta
+088_01: semana reduciendose todo lo de Escocia
+088_02: a proseguir la expugnacion del Castillo
+088_03: de Edemburgo, y en el Quartel de los
+088_04: Ingleses y en los del Rey hay tratados
+088_05: para acordar los partidos que Escoceses
+088_06: tienen entre si, que parece se aprieta
+088_07: mucho el ajustamiento y aqui hablan
+088_08: como si estubiera hecho.
+088_09: De Irlanda publican los del Parlamento
+088_10: que sus tropas han deshecho las que
+088_11: mandava el Conde de Clanricard. en
+088_12: que habia 4500 hombres, escapando
+088_13: se los [tachado: ¿?] [mancha] trecientos de ser muertos
+088_14: o prisioneros, y piensase que el haver
+088_15: juntado estas tropas, era el ultimo
+088_16: esfuerzo que los Irlandeses podian hacer
+088_17: Guarde D[ios][?] [a V.E.?]

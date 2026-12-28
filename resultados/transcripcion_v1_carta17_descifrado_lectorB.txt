@@ -1,0 +1,49 @@
+# Carta 17 (1650), descifrado de la época (texto en claro de otra mano, hojas aparte). Imágenes 099 (renglones 01-21), 100 (01-23) y 101 (01-02).
+# Lector B (subagente Claude), 2026-12-28, protocolo v1. Leído después de guardar la cifra. Ortografía original; abreviaturas desarrolladas entre corchetes; dudas [?].
+# La imagen 101 es solo una tira con dos renglones (final del texto). Sin números sueltos ni notas al margen (en 099 la signatura moderna y el sello AHN, que no se copian).
+099_01: Aqui hierue la negociacion de los Mercaderes
+099_02: que trataran en Portugal y en francia para
+099_03: acomodar las differencias que este Estado tiene
+099_04: con ambas naciones y negociar la Recepcion
+099_05: de un Embiado del Tyrano que biene en cali=
+099_06: dad de Embasador y se llama Juan Suarez
+099_07: de Guimarayns. Y como franceses se hallan
+099_08: aqui con gran faccion, hauiendo ellos y los
+099_09: Portugueses hecho muchos amigos, y por
+099_10: nuestra parte esto esta como abandonado
+099_11: y yo sin accesso al Parlamento, ni comercio
+099_12: con ningun ministro suyo de palabra ni
+099_13: por escrito, me tiene con gran passion de
+099_14: animo el berme de esta manera y que
+099_15: se malogra en serv[ici]o del Rey tan grande
+099_16: conbeniencia como seria mantener esta Corte[?]
+099_17: en la desunion que tienen con franceses y Por=
+099_18: tugueses, y lo peor es que quando se quiera
+099_19: remediar habra passado la occasion y las orde=
+099_20: nes y los medios llegaran [tachado: ilegible, ¿con desaylados?] tarde
+099_21: y la costa sera mayor, y el util mucho men[or]
+100_01: del que hubiera podido encaminar, pues di=
+100_02: ficultosam[en]te se suelen hacer los amigos
+100_03: al mismo tiempo que son menester. Pero
+100_04: hauiendo yo cumplido con representarlo
+100_05: solo me queda el padecerlo [tachado: con] a quien
+100_06: Dios sea con merito ya que es con tanta
+100_07: descombeniencia del serv[ici]o de S[u] M[agesta]d que es
+100_08: lo q[ue] mas siento. Yo quedo trattando de
+100_09: despachar a España en diligencia al se=
+100_10: cretario de lenguas de esta Embasada
+100_11: para solicitar la ultima Resolucion
+100_12: de su M[agesta]d sobre estas matherias, y esto
+100_13: ha sido con fin de prevenir el lance
+100_14: de que me manden salir como al Emb[axad]or
+100_15: de olanda; pues con hauer pedido un
+100_16: passaporte para esta Persona y con=
+100_17: seguidole, aunque con mucha dificul=
+100_18: tad, parece se assegura que hasta su
+100_19: buelta no hagan nobedad conmigo.
+100_20: De Escocia demas de la continuacion del
+100_21: sitio del castillo de Edemburgo ha llegado
+100_22: auiso que los Ingleses tubieron un
+100_23: rencuentro con los de Escocia y la
+101_01: bentaja en el, de que se esperan los parti=
+101_02: cularidades. [¿?] D[io]s Guarde

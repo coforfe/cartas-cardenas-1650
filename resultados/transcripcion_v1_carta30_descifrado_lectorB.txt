@@ -1,0 +1,15 @@
+# Carta 30 (1653), descifrado de la época. Imagen 161 (renglones 01-13), una sola cara, otra mano (letra grande, tinta clara). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Ortografía original; abreviaturas desarrolladas entre corchetes; [?] = duda; [¿?] = palabra no leída.
+161_01: En las cossas de por aca no veo nouedad q[ue] decir
+161_02: a V.E., ni en el neg[oci]o de los olandeses,
+161_03: por no hauerles venido la respuesta de los
+161_04: Estados, p[er]o[?] ni en el del Portug[a]l por faltarle
+161_05: ord[e]n[?] que espera de Lisboa. El embiado
+161_06: de Francia [¿?] continua[?] en solicitar la resp[uest]a
+161_07: de un papel que dio y apresurar el tratado
+161_08: por hauer poco casso del q[ue] juntam[en]te se tiene[?]
+161_09: desconfianza de que aquella Corona no s[e] aprouade[?]
+161_10: [¿?] con esta repp[úbli]ca, confirmandole
+161_11: en esta opinion los auisos q[ue] tiene de Paris q[ue]
+161_12: esta repp[úbli]ca ha nombrado embax[ad]or a la Reyna
+161_13: de Suecia y dicen partira breuem[en]te. Q[ue] Dios &c.

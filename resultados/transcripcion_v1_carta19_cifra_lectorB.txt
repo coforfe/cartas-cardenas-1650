@@ -1,0 +1,40 @@
+# Carta 19 (1653), cifra. Imágenes 108 (renglones 01-17) y 109 (01-08). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (108, 5 renglones): acusa recibo de la carta del duque de 13 de mayo con buenas nuevas de su salud y agradece
+# el favor de avisarle; «lo que hay se ofrece» da paso a la cifra. Después de la cifra (109): «Dios g[uard]e a V. E. muchos a[ño]s ... Londres 4 de Julio 1653» y firma.
+# Signos nuevos o anotación añadida por este lector (no están en el protocolo v1):
+#   «^+» = marquita volada en forma de cruz o de «f» pequeña encima del signo (108_02 dudosa, 108_03, 108_04, 108_05).
+#   «^2» = signo volado en forma de «2» o de interrogación encima (108_08, 108_10, 109_01). «^v» = raya encima con una pequeña v (109_02).
+#   «_» = signo subrayado («F_» 108_02, «C_» 108_14 y 109_02). La «D» subrayada se anota D, como dice el encargo.
+#   «Λ» = figura en forma de ángulo abierto hacia abajo, al final de un bloque (108_14, 109_08).
+#   «x» = signo como un 8 con un trazo oblicuo añadido (ꝸ); se distingue del 8 llano y del «8-» (8 cruzado por una raya horizontal arriba).
+#   «7» = la figura «ɔ» o «>» suelta, muy frecuente tras sílabas; cuando va pegada a cifras (173, 177, 79) se lee como parte del número.
+#   «//» en 108_08: dos trazos oblicuos cortos tras «tu^2», con una raya alta que sube (igual que «tu //» de la carta 21, 118_17). «b-?» en 108_02: una b (o «ƀ») cruzada por raya.
+#   «h-» en 109_02: h con un trazo largo que la cruza.
+# 108_14 termina a media línea; hay un espacio mayor antes de 108_15 (¿párrafo?). En 109_04, en el margen izquierdo, una marca «~» antes del 8-.
+# En 109_07 hay un «8-» escrito encima (entre renglones) del primer signo; se anota «^{8-}» (signos escritos encima del signo anterior). En 109_03 una mancha de tinta tapa parte de «ge?».
+# La parte alta de 108 tiene tinta transparentada de la otra cara (no son signos).
+108_01: 8- es pi yu ra po pe dan 60 56 o pe ga a ro o go 7 pe 45 r
+108_02: ru 8 x F_ ec es b-? es gu si 7 ya 55 po 30^+? pe lu 52 x. 9 o ga
+108_03: 34 es ra pe 3 40 20 go 60 40 32 ae 20 ge la po 59 7 3^+ no e ya
+108_04: si' so 7 9. 194 7 8^+ ga ru 8 p m so a 43 m u no ge 7 53 lu
+108_05: p ec re 2^+ pe et re 46 r 8- nu fa 8 m 52 pa 58 go 56 se pu ne
+108_06: o ye pi' u ga 168 o et re 98 8- 9 40 7 ra o x sa 53 56 ge r 40
+108_07: pa po se 7. yu et ra 8 40 d ga 56 8 o si' o 141. ec es 23? so
+108_08: 53 7 ri no 60 56 yu m pe 43? pe 20 m L p ro pe' et re tu^2 // po
+108_09: 9 go 7 60 lu y la a yo u es pe 56 x 60 56 se no 53 ne ec o e
+108_10: 30 7 ya u re. r pe 20 2^2 g- pa 43 ec ro 53 pu pa a pe 20 8-? 156 7
+108_11: yi ec 55 a 60 57 den et ic'? 57 r re a ec no e 23 se 4i? a pe u
+108_12: ec et ra 168 o go 7 173 et pe fan 9 75 56 pi 77 nu 20 ru? sa'
+108_13: 49 xo 8 8 m se 48 7 go 7 ya 58 7 60 8 2 pa a po 7 pe
+108_14: 20 go 7 C_ u? se o 201 8- Λ
+108_15: 8- pe ga D so 8 as pe et ra 177 53 56 ri m si 53 ri m 2
+108_16: 57 53 60 pe 56 ac ec ino? a s sa u no a ga 7 so ot pe ga ic?
+108_17: pi 2 60 56 et ye sa a ec dan ec 194 et re 46 r, pe po a pe
+109_01: 40 a 55 gi po pi 8 m u 55 7 me 30 u na m' oc et- ye 60 so^2 7
+109_02: pon pa u ge 7 es C_ pe 20 ye gi h- so 60 no u^v ec o 37? a
+109_03: pe 60 ge? et nu 56 a et lo? 20 33 a po 56 yo u ga 53 su m la
+109_04: [margen: ~] 8- ga 145 pe 20 m e 32 o po pe fan et ra ya sa pa. 3? ga
+109_05: pe 20 161 ne u na pe no a 3 gu 9 u 56 8- yo u 60 ga 79
+109_06: 60 go me 30 sa y 2 30 m sa san 60 53 56 3 se mi m 56 a
+109_07: g?^{8-} o go 7 118. et go 7 pe se xo 7 pe ga as 38 a pi la ec
+109_08: gi 7 33 2 9 pi ne a 46 et ra ne u na. pe o g pa u 56 Λ.

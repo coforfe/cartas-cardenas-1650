@@ -1,0 +1,34 @@
+# Carta 18 (1650), descifrado de la época. Imagen 106 (renglones 01-23), de otra mano, letra difícil; y la nota al margen de 105 (105_m01-m05).
+# Lector B (subagente Claude), 2026-12-28, protocolo v1. Leído después de guardar la cifra. Ortografía original; abreviaturas desarrolladas entre corchetes; dudas [?].
+# Trozos raros: (1) la imagen 105 no es descifrado sino una posdata en claro de la carta con tres renglones de cifra (ver cabecera del archivo de cifra);
+#  en su margen izquierdo, de otra mano y en letra pequeña, va la nota que pone en claro esa cifra: se copia abajo como 105_m01-m05.
+#  (2) Al pie de 106, a la izquierda, dos palabras sueltas de otra mano: «Claro.» y debajo, tapada en parte por el sello de PARES, otra que parece
+#  «Cifra[?]» u «Orig[ina]l[?]». (3) El último renglón (106_23) acaba con «30» y una abreviatura que no leo. En 106 hay a la izquierda la signatura moderna y el sello AHN.
+105_m01: en que a venido la car=
+105_m02: ta de creehencia para
+105_m03: este parlam[en]to en la for=
+105_m04: ma que el la desea=
+105_m05: ba
+106_01: Ya tenemos en Inglaterra al Embiado del
+106_02: Duque de Berganza, luego que llego embio
+106_03: a pedir lic[enci]a y salvo conducto para desembarcar
+106_04: y venir a Londres y haviendose disputado tres
+106_05: dias en el Parlamento su pretension se redujo el
+106_06: negocio a votos y por solo uno obtuvo el salvo conducto
+106_07: con que brevemente se piensa[?] tendra audiencia y se
+106_08: entrara en tratado con el. Ha sido grande el sentim[ien]to de
+106_09: los afficionados a España que tenemos en el Parlam[en]to
+106_10: que por falta de hallarme yo sin creencia de admitia[?]
+106_11: a este portugues no dudando de asegurar que si la
+106_12: tuuiera se huviera no solo impedido pero que el año
+106_13: que viene pusieran a Portugal en estado que de si mismo
+106_14: se boluiera a la obediencia de su Mag[esta]d. Con que vengo
+106_15: a temer que la creencia se remitira quando se aya
+106_16: passado la ocasion y no se pueda sacar ningun fruto
+106_17: del reconocimiento a lo menos de tanta conueni[enci]a
+106_18: como la que se a perdido.
+106_19: Las nuevas de Escocia que han venido esta semana con=
+106_20: firman el auiso de la derrota de algunas tropas de
+106_21: escoceses y segun se refiere es mayor de la que se pensaua[?]
+106_22: porque el num[er]o de los muertos presos y heridos llegan a
+106_23: 30 [¿?]

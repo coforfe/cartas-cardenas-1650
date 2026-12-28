@@ -1,0 +1,15 @@
+# Carta 29 (1653), descifrado de la época. Imagen 158 (renglones 01-13), una sola cara, otra mano (letra grande, tinta clara). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Ortografía original; abreviaturas desarrolladas entre corchetes; [?] = duda. En 158_10 una mancha de tinta tapa una palabra. 158_08 es de lectura muy dudosa.
+158_01: Ya he estado en la Junta de Comissarios
+158_02: deste g[obiern]o y presentadoles los Articulos para
+158_03: la renobacion de la paz entre S[u] Mag[esta]d
+158_04: y esta rep[úbli]ca en conformidad de lo que se ajusto
+158_05: en las conferencias que tuue con los Comissarios
+158_06: del gouierno passado. No se si podremos llegar
+158_07: a la conclusion porq[ue] estos S[eño]res comiençan[?]
+158_08: nueua[?] [¿?] frutos[?] y grandes effectos
+158_09: de avanzar sus ventajas, que hasta agora no an
+158_10: ajustado ninguno [mancha] tratado de quantos
+158_11: han introducido los ministros de Brem[en][?] q[ue] han
+158_12: venido aqui. En los demas negocios no se offre[ce][?]
+158_13: nouedad ning[un]a q[ue] dezir a V.E. Cuya &c.

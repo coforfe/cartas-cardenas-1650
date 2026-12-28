@@ -1,0 +1,45 @@
+# Carta 21 (1653), cifra. Imágenes 118 (renglones 01-17) y 119 (01-17). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (118, 4 renglones): ha recibido la carta del duque de 27 de mayo y se alegra de saber que goza de entera salud,
+# noticia que estima mucho. Al final (119_17): «8- Λ» y en claro «Dios g[uard]e a V. E. muchos a[ño]s como desseo Londres 18 de Julio 1653»; firma.
+# Anotación añadida por este lector (no está en el protocolo v1), la misma que en las cartas 19 y 20: «^+» marquita volada en cruz o «f»
+# pequeña encima del signo; «^v» raya encima con una v pequeña; «^{8}» = un 8 escrito encima, entre renglones (118_08, sobre «39»);
+# «x» = 8 con trazo oblicuo (ꝸ); «8-» = 8 cruzado por raya horizontal; «Λ» = ángulo abierto hacia abajo; «//» = dos trazos oblicuos cortos
+# tras un signo («60 //», «156 //», «144 //», «tu //»); «÷» = signo de división (118_02, 119_01); «O_» = óvalo «O» subrayado (119_06, 119_07),
+# siempre seguido de «//»; «f» suelta = una s larga o f grande suelta (118_03 y 119_06, en «60 // f no a»).
+# 118_13 termina a media línea con «8- Λ»; 118_14 empieza con 8-. 119_05: «(o)» = una o entre dos trazos como paréntesis (el primero
+# podría ser un 1). 119_12: «36-» = 36 cruzado por raya. En 118_08 la marca tras «m» parece un circulito («m°»); la anoto «m'» como en las
+# otras cartas. Tinta de la otra cara transparentada en la parte alta de 118 (no son signos).
+118_01: 8- es gu si 7 ya 55 po 14^+ 56 lu a ro es nu m u yo se 23 se
+118_02: 56 a ra ri 8 x 60 2 60 ÷ 40 a et ra d ge m' po pon es 113
+118_03: pe et re po 43 52 x 8- es 60 // f no a 7 ra pe 125^+ 169 r 8- 120^+
+118_04: m sa a ga 7 53 e d sa pa r 8- ye so ec 56 a ra a po 56 ga
+118_05: 23 si' 46 sa no 55 60 42 m' m. so a 39 m o so' pi' u 156 // 7
+118_06: s^+ pon 60 ic re u 8 p 52 m 56 a no a ga 7 pe 45 r 8- 8 so pe
+118_07: ga 7 60 // ge r 39 m es 108 3 so 49 es 60 8 55 a po pe ga 48 pe
+118_08: sa m' oc o no 7 ru e d sa pa 56 40 32 o 60 pa po ue 39^{8} m sa
+118_09: 9 ga 7 156 // 7 4^+ 58 a 59 7 pe ye a pi' ec re r no 53 m' po r
+118_10: 60 yo u, 56 u go 53 go 7 53 e d so' 8- 9 g- yo u 39 m u y 2
+118_11: ge 7 40 a x d gi la po o 60 re a lu a 8 x y ec es na yi
+118_12: ru go 8- pe 60 201 yo 9 sa ic 36 si u es o u ri' 37 m' 8 no a
+118_13: 60 56 na 43 so 8- Λ
+118_14: 8- go 7 pi' yu ra po 7 pe dan 56 40 3 a no a yo na son pe 59
+118_15: 144 // po 9 o ga 60 4i ec re a pi po 53 ya se ne ri m si a
+118_16: sa y oc pe et ra u go yo u 60 pe 56 ae po 93 r 8 m 52 u
+118_17: o ga 7 p 46 pi' o ra r. 9 ec s sa u ec es tu // po pe ca a po
+119_01: go 7 23 se gi 43 so se r, 53 60 ÷ m se et re b-? no 46 a yo
+119_02: u ge 57 a o 56 a ra u 23 si' 46 so po 7 yu a ro r es 8 53
+119_03: 60 go 7 98 7 108 et 40 fa a pe ya la u ge 7 4^+ 43 20 go si 7
+119_04: pe et nu po r yo u go 7 la r ro r pe ga 112 1ec? 60 56 yi ec 55
+119_05: do ca sa a as (o)? 8- es 156 et 60 56 ge 7 pe 196 187? pe 60 53
+119_06: ic re a ra sa a no a s sa et ra 177 no 55 O_ // ga 60 // f no a
+119_07: 57 r ri sa' ec pa u ge 7 O_ // r 23 ga y at ec dan x ne ga
+119_08: a pa 9 60 53 yu m pa a o u 45 u 57 53 40 r ra m' m u ro
+119_09: 54 46 so pe 150 r 8 no a 60 go 7 pe ga 35? 43 gi' o pe. et ro 7
+119_10: den et 56 pe ca a pe m' u 60 57 53 56 o nu m u pa a 23 se 7
+119_11: ro 56 54? 20 8 m. sa a, 9 60 56 ec na u la sa a pe go 7 ic re
+119_12: se 56 7 pe 20 173 na u go r 8- 60 57 93 r go 44 32 m sa a 36-
+119_13: ae re r ru 8 p m sa a 59 r no 55 7 pi 36 se a re 98 yu et ra a
+119_14: 35 m' ro 141 yu pi' m sa a 40 8 m u 58 no u^v p po o et no mi 2
+119_15: 9 p u ga a pa 9 pa po ec 60 ec re a pe u o et ro 7 190 et ec
+119_16: 59 na 55 pe 45 si' sa 60 53 56 o no u pa 56 a pe ga 7 o le so r
+119_17: 8- Λ [claro: Dios g[uard]e a V[uestra] E[xcelencia] muchos a[ño]s como desseo Londres 18 de Julio 1653]

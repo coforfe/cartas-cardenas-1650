@@ -1,0 +1,46 @@
+# Carta 11 (1650), cifra. Imágenes 063 (renglones 01-05), 064 (01-21) y 065 (01-02). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (063): muy buenas nuevas le da V.E. de su salud en las cartas de 8 y 15 de octubre, llegadas con las dos
+# postas de esta semana; le da la enhorabuena por la recuperación de «Alixo» y su castillo, de gran reputación para las armas de Su
+# Majestad y para Cataluña; de Francia avisan que «M.o ex.to» se habrá puesto sobre Tortosa; si se toma y en Flandes se consigue la
+# rendición de Mouson, no habrá sido mala la cosecha de esta campaña.
+# Al final (065_02), en claro: «Dios g[uard]e a V.E. muchos años como desseo Londres 11 de 9bre 1650», firma de don Alonso de Cárdenas.
+# AVISO: la cifra de esta carta tiene otro aspecto que la de las cartas 9 y 10: muchas sílabas con p y g (pe, pi, po, go, ga, ge, gi),
+# letras sueltas que el protocolo no recoge (r, h, w, u) y muchas marcas voladas. Se ha anotado con la misma notación.
+# Notas de lectura:
+# - L? = signo curvo como «ʓ», con lazo abajo; muy frecuente aquí. No se sabe si es variante del L «∠» o del 3.
+# - OT? = signo como «ℓ» grande con lazo, subrayado (063_03, 064_13).
+# - «8-» = 8 cruzado por una raya en la parte de arriba; también «3-» (064_06) y «37-» (064_02, quizá tachado).
+# - «÷» = raya con punto encima y debajo, a la derecha de «60» (063_01, 064_12, 065_02). No está en el protocolo.
+# - Marcas voladas que el protocolo no recoge: «^v» = una v con raya encima del signo (064_06, 064_07, 064_11, 064_13, 065_01; 063_05
+#   sobre la p final, dudosa); «^8» = un 8 pequeño encima (064_01 sobre «13», 064_16 «xi^8», 064_19 «ri^8», 065_02 «re^8»);
+#   «^5?» = un signo como 5 o f pequeño con raya, encima (064_04, 064_14, 064_15, 064_20); «^o» = o o punto volado.
+# - «Ja» = J o S mayúscula con a, al principio de la cifra (063_01) y al final (065_02), en la misma secuencia «Ja L? 8-».
+# - «16t» = t pegada a un número (064_18).
+063_01: Ja L? 8- pe L? 60÷ go 60 56 13 n se ne pe ni u L? 202
+063_02: et 60 es 173 53 40 55 gi po pe et no ni L? 56 lu a go r
+063_03: us? ri 48 r OT? r 8- 57 66 pe oc go r 60,, w re ge r
+063_04: pe go n 23 se pi' na a re r 8- es 108 3 so 49 es. no a
+063_05: ri 54 L? ga' m 26 yu h so ni oc pe ro na r ri' ro p^v?
+064_01: 13^8 pe. m pe e 34 u h. mo^o? a et ye sa a na pe se a
+064_02: pi u ge. q pe 37- 45 fo se 7 23 so h se 58 r ec L?
+064_03: 60 ro 174. go u go. pi 8 p pi po r 60 et ra a ec es
+064_04: go' r et no ne 56 r ec q^5? 35 3 mi oc et 8- 8 53 r
+064_05: 57 Lu ec es ya u ri po 60 pe co' es ma L? pe 48 a 25
+064_06: u^v ot. q no a et re 56 lu a ra es 60 3- 45 a pe go
+064_07: r na 30' ro^v m so r 8- es re u ne so 38 u 45 a go
+064_08: r 23 se pi na. a re r 8- q es 60,, u ro es ma L? pe L?
+064_09: u Lu u' 8. no a 60 ya se ne 147 60 L? 60 ro 174 56
+064_10: L? u^v 8 q si 8-
+064_11: 8- ga 149 pe ga pe r 41 xa pe ga n go ra pe ro u^v
+064_12: p 13 pe le si so 40 a et ra e ya po L? 60÷ 60 56
+064_13: no a 37 u 45. q 60 ri m si a. OT? pe 60 ro^v m 30
+064_14: so a L? na pi 27 7^5? 150 r pe go r 60 ro 45 so a ec 60
+064_15: 40 32 L? 5^5? 47 ro na ca r pe L? nu na u 8- q et ro
+064_16: r pi at 40 55 xi^8 gi po 13 u pe a pun 56 no a 37
+064_17: r 60 a 194 r go r 66 et 60 44 32 m se ec et re
+064_18: 174 ye u re si ni ec re, r L? 16t et. q 56 40 ne a'
+064_19: 49. xa r 76 r pon pe ri^8 nu d si u go r, pen 141
+064_20: go u ga ya u re pe go r ie re se 55 2^5? ec go
+064_21: r 66 et 60 ec gi r 33 L? 56 no a 37 r na so a
+065_01: L? 118^o et 8- ye so 53 46 ya se ne 40 ro^v L?
+065_02: sa a 59 pe r re^8 60÷ re 8- Ja L? 8- [claro: Dios g[uard]e a V.E. muchos años como desseo Londres 11 de 9bre 1650]

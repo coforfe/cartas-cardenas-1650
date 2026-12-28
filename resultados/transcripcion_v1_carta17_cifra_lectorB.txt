@@ -1,0 +1,49 @@
+# Carta 17 (1650), cifra. Imágenes 097 (renglones 01-18) y 098 (01-20). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (097): esta semana se halla sin carta del duque, con la soledad que le causa faltarle nuevas de su salud, que son las
+# que más desea y estima. Tras la cifra (098), en claro: «Dios g[uard]e a V. E. muchos años como deseo. Londres 23 de X[bre] 1650» y la firma.
+# Misma mano y mismos signos que la carta 16; misma notación propia (ver cabecera de transcripcion_v1_carta16_cifra_lectorB.txt):
+#  «{» llave suelta; «7» = «)»; «13?» = signo «ꝛʒ/ʋs»; «3i?» = «ʒi»; «÷» raya con dos puntos tras «60»; «/» barra; «^8» 8 volado encima;
+#  «8-» 8 cruzado por raya; dos formas de 8 no distinguidas; «^v» v pequeña encima; «q-» q con barra; «3=» 3 con raya encima.
+# Signos nuevos o raros en esta carta: «r» suelta (097_07, 097_08, 097_16, 097_17, 098_02, 098_06); «ft?» = ligadura como «ꝭ/ft» (097_13, 098_06);
+#  «∧» = ángulo o acento circunflejo grande suelto (098_15, 098_20, al final del renglón tras un 8); «9?» suelto (098_15); «oo?» = signo como «∞» (098_19);
+#  «L?» (098_18) = L con raya debajo; «37-» y «38-» = cifras cruzadas por una raya (098_01, 098_03), no parecen tachaduras.
+#  097_12: «45 si sa» están subrayados con un trazo grueso. 098_19-20: una raya larga entre los dos renglones, bajo «ec 13? so».
+#  097_14 y 092_04: «iii» = tres trazos con punto. «ec» y «ee» se confunden: se anota lo que parece.
+097_01: 8 { 60 ÷ 42 m u 8 m ga 145 pe go 7 46 u na pe se 7
+097_02: 60 bl,, a ec 160 x ec fan pon { q- pa u ga 7 pi' 36 se a
+097_03: m^o at 60 et re 98 ri' a si' no a { e 30 7 so m^o oc et x 144',,
+097_04: u ga se ne 13? m^o oc pe uc m e 32 { po pe ro ri sa 53
+097_05: 60 8 p m si' ec na gi^o ga q pe 85 x 56 ro^v { 45 cu ac 59 {
+097_06: se y pe lu p 45 sa ic 7 8- x q- fen et 56 40 3= a { 60 ÷
+097_07: no a h sa a 35? 3 m^o oc 38 97 r g? go r 162 et 36 44 xo r
+097_08: { 47 lo r x yo u 54 et 13? sa ya u si et ro et ra q- {
+097_09: 8 ac po so po x fo 57 a { 3 ne 58 as ya u ga 141 42 no
+097_10: 46 u m^o 8 no a 52 a lu a 147 59 fo pe ya ga d sa 52 yo
+097_11: u et 3 si ro 46 ri' a si no a h sa a ya 57 oc pe { 52 48
+097_12: es 8 m u 46 pe et ra 45 si' sa x 60 56 45 go h sa es sen 7
+097_13: pe ro 173 x ra a h sa a ft? q- 56. si { 45 a re si u et ra
+097_14: iii? ec ga pe 7 8 52 oc 60 ri' m si' no a fan x 160 8- x go
+097_15: ye 8 u et 60 [tachado: 20?] 56. 60 ÷ m sa se 142,, u 40 d sa ya 55 po
+097_16: ga oin? x go r oon? et g go 7 142 7 ro^v m la sa a ra. u pe
+097_17: x ga no 7 ra 56 sa 45 fo u x es 8 ri^o ro 44 xo 46 53 r
+097_18: pe ro 60 56 44 32 m sa yo pi^o po ec na 47 son. yu et-
+098_01: pi^o 37 nu. ro ro 55 mi^8 141 56 59 m ge a 37- go 7 { 47
+098_02: lo 7 as 47 r 48 193 60 58 a 46 si' 7 re' u 8- ye. so
+098_03: 38- fo nu e 13? gi po no a se 13? se 56 a ra u go
+098_04: 58 go 46 60 ga es ya pe ne u go q- go et ro x 37 /
+098_05: 8- 60 ÷ m sa 3i? 56 { no a 46 si' ro fa 60 et no a ra
+098_06: a. ra pe 7 ft? pe ro sen pe 180 60 et go 60 45 r 57 ec
+098_07: ro 8. fo 60 po bl,, a po pe^v 7 ya xa u { 83 ee 36
+098_08: as 191 pe ge a lu at. pe et ra 86 pon 58 gi' m^o ra u
+098_09: ga. 13? ri' 45 ral? { pe 180 san et ra 7 45 re si' at. x
+098_10: 58 go 40 57 po no a 37 a pe 13? se 8 m 52 u es ga
+098_11: 22 ne pe 60 46 45 a pe a 55 go^o u q- as 85 pe oan?
+098_12: yu et no a 40 3i? u ye pi' po ue ya 55 yo u re pon
+098_13: et ra 169 x no a 56 lu q po ge { ue 60 no a 44 xa
+098_14: 79? ya se ne 56 { 56 lu sa. 60 40 7 ra? 59 34 m ro ra.
+098_15: 53 40 la a 53 3i? pa q no a 47 lo 8 ∧ 9?
+098_16: 8- pe et no mi { pe 45 7 pe ga no a ri' 54 { m^o oc pe ro
+098_17: 57 ri' 8 pe ro na 7 ri' ro go pe m pe e 34 u lo. xa ro^v
+098_18: m la po L? 60 go 7 118 et ru 32 m so 22 uc se a nu
+098_19: ec 13? so no a go 7 ye? et no mi { oo? ga 8 ec ra la?
+098_20: ee es pe 60 56 et ye sa 22 ga 7 pen p pa pe 7 8 ∧

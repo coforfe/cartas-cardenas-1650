@@ -1,0 +1,18 @@
+# Carta 30 (1653), cifra. Imagen 160 (renglones 01-12). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: esta semana no hay carta de V.E. porque faltó la posta de Flandes por el mal tiempo; deseo de buenas nuevas de su salud. Tras la cifra, en claro, en el mismo renglón 160_12 y el siguiente: «vida guarde a N[uestro] S[eñor][?] muchos años como deseo. Londres 26 de Sett[iembr]e 1653»; firma de don Alonso de Cárdenas; «Duque del Infantado».
+# Notas del lector (mismas convenciones que en la carta 28): «8-» = 8 cruzado por raya horizontal; «8» = sin raya; «7» = «ɔ» pegado al signo anterior, copiado aparte; «5ɔ» = 57, «3ɔ» = 37, «1ɔɔ» = 177. El trazo sobre la i es su punto (no se anota).
+# - El renglón 160_10 («ya si r 8-») es corto y le sigue un renglón en blanco; la cifra sigue en 160_11 con «8-».
+# - Signos nuevos: «P_?» en 160_07 = figura como «♀» o «P» con raya debajo, seguida de dos trazos verticales (,,); «C_?» en 160_09 = figura como «C» o «E» grande con raya debajo (¿variante de D?). «x» = signo como «x» o «δ» con lazo. «d'» = d con tilde.
+# - Al final de 160_01 «20 i?» y de 160_03 «20 ra o» podrían ser otra cosa («roi», «rao»). En 160_12 «r?» va pegado al claro «vida».
+160_01: 8- ec ga 7 no 55 7 pe yo u o na 57 8 m x 53 8 m pa q 60 pe miu o 20 i?
+160_02: 8- 52 ec es 144 pe go 7 oen et yo u 53 40 8 m u ge 7 8 m 52 po ga
+160_03: se 7 yu et ra pe go 7 98 r 108 et 8- 52 ec es pe 20 161 yo u 55 20 ra o
+160_04: pe pi si so 60 et ye sa pe gi 7 33 2 8- 58 go es me 32 o po pe fan
+160_05: 56 ec s se rim si ec 58 gi mi ra u ga se 7 yu et ra pe ue ya ye 20
+160_06: 60 pi 7 san o 23 se 59 sa u 59 til ,, po ye so 40 ne 56 yo no na 58
+160_07: pe 20 9 cu a ra 141 56 rim si pe 7 no a 37 ae y 2 pe 60 P_? ,,
+160_08: no so so 53 23 so ne pe no a 57 a ne si pa q no a et ra 177 no
+160_09: a 37 u 45 a po ge 7 ec et ra x ye 52 oc go 7 C_? r 60 rim si ac pe
+160_10: ya si r 8-
+160_11: 8- et ra 177 40 53 e d' sa po 85 o ga 174 ,, pe 59 m mi 2 . 9 pi
+160_12: ne a ya u ri sa d' se 8 m 141 8 r? [claro: vida guarde a N. S. muchos años]

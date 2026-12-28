@@ -1,0 +1,46 @@
+# Carta 34 (1653), cifra. Imágenes 175 (renglones 01-16) y 176 (01-15). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: esta semana no ha recibido carta de V.E. ni nuevas de su salud, por el desorden de las dos postas pasadas
+# con la prohibición de que «no salga navío ni otra ninguna embarcación». La cifra se interrumpe en 175 con un pasaje en claro: «me pongo
+# a escrivir por no faltar de b[esar] a V.E. l[as] m[anos] y dezirle el estado de las cosas de por acá». Al final (176_15): «Dios guarde
+# a V.E. muchos años como deseo. Londres 14 de 9bre 1653».
+# En lo alto de 175, sobre el claro, hay cifra desvaída que se transparenta o se ha calcado de otra hoja: no se copia.
+# Signos que no están en el protocolo (mismas convenciones que en la carta 33 del lector B):
+#  - «8-»: 8 con raya que le cruza la parte alta (en 176_01 la raya sale hacia la izquierda, «–8»). «f-»: f larga cruzada.
+#  - «x»: x con lazo («ꭗ»). «7»: el «)» suelto. «3»: la «ʒ» grande suelta (a veces casi «{»).
+#  - «60÷»: 60 con rayita y puntos (175_11, 175_13). «60,,»: 60 con dos trazos verticales a la derecha (176_07).
+#  - «=» se usa para una marquita «∇» encima del signo (176_08 u=, 176_14 60=).
+#  - «OT?» de tres clases: (a) «4t» cruzado (176_02, 176_04; el mismo de la carta 33); (b) «F» grande subrayada (176_01, 176_09);
+#    (c) «9» grande de trazo largo al final de la cifra de 175 (175_16), quizá una marca de cierre como el 4*.
+#  - En 175_12 hay un 8 volado encima de «ee»; en 176_03, «8 r 8-» escrito encima del final del renglón (entre 176_02 y 176_03).
+#  - 175_05: tras el claro «cosas de por acá» hay un signo como «)» o «7»; no se sabe si es cifra.
+175_01: [claro: salga navío ni otra ninguna embarcación] 8 nu fo 57 a 56 yi ee 55 40 57 po
+175_02: pun 53 56 re a la 53 ri m 3 pe ro 98 ee 60 56 40 3 59 D 40 r ra
+175_03: 60 40 fa 55 gi po o ga 45 u. g o ue 60 re a lo yo na 93 pe 60 56
+175_04: ye u 43 ra ya 56 es x u pi so si x pe et ra 56 45 so [claro: me pongo a]
+175_05: [claro: cosas de por acá] 7?
+175_06: 8- ga 145 pe go 7 oen? et ae pa 49 g. 8 p 8 3 g o ue 60 ne u na
+175_07: pe 57 56 no a 3 gu g sa o g 8 3 si m pa g pe x yi 52 x si r at
+175_08: 45 7 no 49 a et 60 56 no a' ne u ra sa a yo u 60 et ro 7 pi yu ra
+175_09: po 7 pe go 7 98 r 53 58 go m l ne pe a pe ga no. 43 57 oc 60 53 r
+175_10: pi ne a s sa fa a 57 53 60 56 8 ae no a 38 u 45 a po no a iga? go
+175_11: 60 o 60÷ ge 7 yi pe a 57 66 56 yi ee 55 60 ee et ro o g d sa
+175_12: e ya g 60 ee [encima: 8] es io re a ro et 57 es o lu 7 ra 43 ee ro. f-
+175_13: yu pi m se a. g 57 ga 7 156 r? 7 167? r 55 60÷ 57 m se a 8 m
+175_14: 52 u ee es ga pe oan? 58 gu ge o g 43 ri sa 8 no a 60
+175_15: 57 et ro 59 ne pi m so? 56 si 3 na 8 55 pe es fo se r
+175_16: 53 8 m pa or? 8 8- r? 7- OT?
+176_01: 8- es gu si 7 ya 55 po ru 8 m OT? ee et re x po a pe
+176_02: o ro se re OT? yu pe es yu a ro pe ga gi si sa ni oc
+176_03: pe ga n sa la ra 55 a ra o so pe nu fo 185 pe nu fo [encima: 8 r 8-]
+176_04: pi OT? o loi? ee 43 ae re ne pe a re g re a lo 93 pe 55 gi u
+176_05: a' se 8 m 141 pe et re m e 30 sa y x ee 8 p 52 ee po ga
+176_06: se ga ni oc 60 san es 36? 40 ne a go 7 na yi ra si 7 60
+176_07: ga o 23 se 55 so a ga 60,, f 56 me 32 x o ye pi u o 60
+176_08: lo 43 r 48 pi 3 no a no u= m x m L ro se 58 8- 8 so 23 sa
+176_09: ae re 7 60 39 m 56 o ga OT? ro ge lo pe 23 ge 49 o yo u ga
+176_10: yo 7 ra ue le ro ri ro 30 fen 3 si o po pe ro po 3 pe ti'
+176_11: 60 s sa m o 59 na u lo ga 23 ga ra g 53 7 55 no pe f-
+176_12: ee 60 53 7 re 52 o ga 53 ri m o pe 60. 40 32 ae ro ge 30 po
+176_13: ga n sa la ra o p u ga a pa no a o 56 lu sa u 53 7 bi'?
+176_14: 60 pi x ga 34 es ra o 23 ge 49 o g 60= pa 30 ee o 60 ro
+176_15: 170 8- [claro: Dios guarde a V.E. muchos años como deseo]

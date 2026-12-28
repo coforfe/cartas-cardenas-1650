@@ -1,0 +1,29 @@
+# Carta 10 (1650), descifrado de la época. Imágenes 060 (renglones 01-21) y 061 (01-04). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Otra mano, todo en claro, con manchas y gotas de tinta. Folio numerado 5 arriba a la derecha (060).
+# 060_14 lleva en el margen izquierdo la palabra «Claro» y luego «La nueva de la deshecha &»: remite al pasaje en claro de la carta
+# (058, «La nueva de la deshecha de la flota de Portugueses…»), que no se vuelve a copiar.
+060_01: Esta semana ha corrido voz de que tratando
+060_02: los eclesiasticos de Escocia de assegurarse
+060_03: de la persona de su Rey, el secretamente
+060_04: se salio de sus quarteles abandonando
+060_05: aquel partido, y se fue a una villa
+060_06: fuerte apartada y comoda para embar-
+060_07: carse, si la necessidad le obligase a
+060_08: ello. Muchos dicen que se embarco para
+060_09: las Islas Orcades con intento de
+060_10: passar a Dinamarca, que es el exito q[ue]
+060_11: se le pronostico tendria quando resolvio
+060_12: fiarse de los escoceses, de cuya perfidia
+060_13: tenia tantas experiencias.
+060_14: [margen: Claro] La nueva de la deshecha &
+060_15: El embajador de olanda partio de esta
+060_16: Corte en execucion de la orden del parla-
+060_17: mento el martes passado primero deste
+060_18: mes. y haviendo pedido por escrito
+060_19: prorogacion del termino de 30 dias que
+060_20: se le señalo, no hubo quien se atrebiese
+060_21: a leer su papel en el parlamento
+061_01: Hale hecho buen tiempo despues que se
+061_02: embarco y aun puede haver llegado a
+061_03: Zelanda, donde le encaminava.
+061_04: Guarde V[uestra] E[xcelencia][?]

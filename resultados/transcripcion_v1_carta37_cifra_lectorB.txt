@@ -1,0 +1,86 @@
+# Carta 37 (1653), cifra. Imágenes 191 (renglones 01-17), 192 (01-22), 193 (01-22) y 194 (01-09). Lector B (subagente Claude),
+# 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: «Toda esta semana en que ha llegado [carta] de V.E. de 28 de Ot[ubr]e, con que se ha servido de favorecerme»
+# y empieza la cifra en el mismo renglón. Al final (194_09): «Dios g[uard]e a V.E. muchos años como desseo. Londres a 26 de Diz[iembr]e 1653».
+# La cifra es seguida, sin trozos en claro intermedios. En lo alto de 191 hay cifra desvaída transparentada o calcada: no se copia.
+# En 193 y 194 el borde derecho de la foto corta el final de algunos renglones; el último signo de esos renglones va con ? (o XX).
+# Signos que no están en el protocolo (mismas convenciones que en las cartas 33-35 del lector B):
+#  - «8-» (8 con raya), «x» (x con lazo; aquí a veces cruzada, «ꭗ» o «ꝭ»), «7» (el «)» suelto), «3» (la «ʒ» grande suelta),
+#    «60÷», «,,» (dos trazos verticales tras el signo), «=» para la marquita «∇» encima (191_02 ro=, 192_04 go=, 193_17 ra=, 194_05 no=).
+#  - «OT?» de cuatro clases: (a) «4t»/«3t» cruzado (191_09, 191_11, 193_10 en forma de «ff» cruzada); (b) «O» subrayada con dos trazos
+#    (191_13, 192_19, anotada OT?,,); (c) «P» subrayada (192_04); (d) en 192_01, un signo tachado con «ai» escrito encima.
+#  - «5-?»: un 5 (o b) cruzado por una raya (192_09, 192_12, 192_16). «g-»: g larga cruzada (192_21, 194_05). «f-»: f cruzada (192_13).
+#  - «y-»: y con un trazo que le cruza la bajada (193_07). «2?»: figura como 2 o z con gancho, con un 8 volado (192_07).
+#  - «so» frente a «50»: en esta carta se distinguen mal; «so» cuando empieza con s larga, «50» cuando el 5 lleva bandera.
+#  - «104?», «109?»: un número cuyo primer trazo parece una L con lazo (191_04, 191_05, 191_09).
+#  - Volados encima (8 pequeño, f, «no», «u», «o», «ue», «m 56»): anotados [encima: …] tras el signo sobre el que están.
+191_01: [claro: con que se ha servido de favorecerme] 8- 40 57 po
+191_02: yo u o na 49 g ro= m 50 pe 57 8 m pa pe 7 pe h sa
+191_03: a no a 56 60 a ni 3 yo u 60 es gu si 7 ya 55 po ro [encima: 8-]
+191_04: pe oon pe ro 104? 3 so 49 es g pe ro h pe 98 g pe ro
+191_05: pe 109? 56 pi 58 ro 32 x es ya u ga 141 8- nu fa 35
+191_06: 3 ni' oc x 31 pe ni x gu m lo 55 gi ee po 56 pe ga na
+191_07: 55 no a es 23 se 57 pe a re 60 3 60÷ ro ga 45 a et
+191_08: ye 60 u 8- ye so go 7 o 50 30? 23 ri r ra 7 60 56 si
+191_09: ae ne u na pe so 109? [encima: 8] 7 OT?. yo no na 58 pe et re oon
+191_10: 56 60 pa so a g bi,,? so a pe 53 e d sa u 156 et ye
+191_11: 60 u pon OT? ee s se 97 r ya u ga 141 / 38 u 45 ro
+191_12: 8- ye so ae re 7 60 go m l m nu ra 56 a ro ge lo ue
+191_13: no so 51 ro,, [encima: no] a OT?,, 47 gi mi 3 g go 7 41 xo 39 m sa pe
+191_14: pa 55 ga g ne u [encima: tt?] x ga 7 170,, 7 pe ro ga 8- es 48 ri
+191_15: 8 x pe et ra ru? 3 40 57 go se no 53 ne u ga
+191_16: 39 m u y o 45 53 g o 8 ro si pa g 60 ga 35 3 mi'
+191_17: oc o 50 30 23 ri 7 ra g 30 no d sa a po ee et re
+192_01: 113 g ga x. yo 57 mi' oc 60 40 mi' 3 o [tachado: OT?] [encima: ai?] 23 so yo 52
+192_02: o es 108 8- as 60,, f ge ya se mi' x 53 et ye sa u oen?
+192_03: ee 60 m L ye si' 141,, u o 59 no r ra es yo pe u pe
+192_04: OT? r 56 3 ra si' ot 52 pi ga ra u es se 142 60 58 go=
+192_05: m sa pi 58 ro 8 m u es ya u ga 141,, g go 42? y t?
+192_06: 8- es 45 u re 7 57 lu p ee re 56 se' 58 ro. 32 x 60 56 m
+192_07: 2? [encima: 8] gi li' m 56 ue ru 3 108 ye u ye ru x pe go 7 3 [encima: f?]
+192_08: 174 r pe 117 et no mi' o g p u ga a pa es 60,, f lo
+192_09: 31 u so 56 lu a ro no a ue 54 m 33 5-? pe 98 60 no a
+192_10: 7 ra 56 pe 2t? [encima: 8] 169 r ga 7 60,, ye 7 99,, [encima: m 56] a no a 56 le
+192_11: so 7 ee 8 p pa 58 go na pa po 7 o 53^o 7 es gu 55? yu
+192_12: pi m 56 49 pa u r [encima: f] pe 3 60 ro 5-? g yo 51? u 156 r
+192_13: ee 59 gu la u f- es 47 m u no ge 7 57 lu p ee re
+192_14: 56 se 58 f 32 x 60 44 92 m 56 ri,, [encima: 8 ue] ya u ga 141, na
+192_15: pa 3 [encima: f] o 53' r es 60,, f 53 yu pi m 56 pu sa u 45 7
+192_16: pe 5-? [encima: f] 46 56 r g 60 go 7 47 m e d so 7 pe ro 39 m
+192_17: 56 a m ge li' po r yo u es yu m d go no a ga 47
+192_18: r 45 gi 31 u. ra g 60 56 40 mi' o ee 193 po go 7 173
+192_19: et. ye so no a OT?,, 7 gi 47 ra ni' oc et 60 o x sa 56 o
+192_20: so pe a 8- g 3 se m 56 60 yo a g sa as 108 3 so 49
+192_21: es ee 45 fo u h sa po pe o. 8 ro si pa g. 57 fa g- yu
+192_22: d gi na 141 56 pi ne 53 pe [encima: 8] ge pe 3 ga sa a 173. ee
+193_01: 60 o g 40 u ra o ya si ee mi' o 8 ee g sa et r?
+193_02: o ya sa u 8- yo,, [encima: u] 60 o fe u 56 pe 3 ga 50 ee 59
+193_03: 169 53 58 go 56 u gu 55? pe go 7 3 [encima: f?] 473? 53 r, 57 53 r?
+193_04: so re 3 ro u pe 97 r, 60 et 8 50 pi h 52 pa g
+193_05: na 57 y lu' as o ga se as g 7 g ge 40 a lu sa p?
+193_06: yo u ra ro 194 7 go 7 s si' 34 50 ge r pe lu
+193_07: 7 ri mi' 3 g pe et ra y- no a o 23 ga 8 no 49 XX?
+193_08: 56 lu a go m L re si x u 8- san 60 fo yo u 47?
+193_09: ya u re 3 se m. si 3 60 es se ou? mi' u 56 et r?
+193_10: o 113 48 so u xi no 56 51? o pe h sa a OT? 54 et s?
+193_11: 8- 196 go 56 sa pon go 7 oen et. o 60÷ ee et 56 a?
+193_12: 7 s sa 30 a 96? r 194 7 go 7 o 50? 30 23 ri 7 ra?
+193_13: g no a s sa si ot o 59 168 nu yo bi,,? po et sa y?
+193_14: u o x sa pon po yo u 53 re 51 u no a 60÷ ee 144?
+193_15: u. 8-
+193_16: 8 go 7 161 et 23 se 58 7 56 40 32 ae pe m L yo s?
+193_17: u o lu g mi' x et ra= u pe ee 56 57 ae et, yu d g?
+193_18: na 7. ye so pe co 56 pe [tachado: 77] yo u 40 8 m u 57 po
+193_19: 8- 45 po r go 7 lu m ne 7 pon,, [encima: o] 57 r ri u as lu
+193_20: sa 141, pe ro 54 m 33 23 so re 3 ro u no a 60 56
+193_21: 40 pi ga ra po 40 7 ra es gu? x [encima: 8] si 7 60 8 p m
+193_22: si 8- es po a ya a ra ge e? 40 32 o re 52 po
+194_01: 40 u ra pi xa ee 40 8 m u et na ya po pe g?
+194_02: na u ne ro es 45 u re 7 ya 55 po ye 50? es p?
+194_03: o 57 lu p ee re ge 33 ro 32 m 10? a o 23 se a p?
+194_04: u g ge yu 57 m 50 a ce ga 47 r 45 na u ne
+194_05: ro ee ue na ga 33 y x 49 g et s se doo? g- no= a
+194_06: 60 33 56 yi ee 55 40 46 lo sa po 59 na 8 55 56 lu
+194_07: a go 60 57 a ri' m 50 a 59 39 la g go 60 56
+194_08: 40 a 43 ro la po pe 60 33 ro 32 mi' 86 a o 23
+194_09: se a pe u ge 8- [claro: Dios g[uard]e a V.E. muchos años como desseo. Londres a 26 de Diz[iembr]e 1653]

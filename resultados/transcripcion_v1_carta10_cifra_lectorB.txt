@@ -1,0 +1,41 @@
+# Carta 10 (1650), cifra. Imágenes 057 (renglones 01-12), 058 (01) y 059 (01-08). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Carta mixta. Antes de la cifra, en claro (057): este año han sido tan frecuentes los vientos ponientes, contrarios para pasar las
+# cartas de Flandes, que pocas veces llegan a tiempo los correos; esta semana aún no han aparecido; pena de vivir en isla, que le
+# dilata el gusto de recibir nuevas de la salud de V.E.
+# Entre 057_12 y 058_01, en claro (058, 21 renglones, no se copian): la nueva de la deshecha de la flota de Portugueses, no confirmada,
+# se esfuerza con dos navíos llegados a Holanda cargados de azúcar que apresaron los holandeses; se esperan los navíos de la presa
+# que hicieron los del Parlamento, retrasados por dar caza a navíos del príncipe Roberto que no pudieron entrar en Lisboa; el coronel
+# «Popam», cabo de una escuadra del Parlamento, ha llegado para retirar este invierno el navío «el Príncipe»; encontró dos navíos
+# portugueses, echó uno a pique y trajo el otro, pero no da nueva de la deshecha de la flota.
+# Al final (059_08), en claro: «Dios g[uard]e a V.E. muchos años como desseo. Londres 4 de 9bre 1650», firma de don Alonso de Cárdenas.
+# Notas de lectura:
+# - q = signo como un 9 pequeño de bajada corta y recta; g = el de bajada larga con lazo; g? cuando no se distingue.
+# - x recoge dos formas sin distinguirlas: la x abierta y una cerrada como «∞» (057_02, 057_08, 057_10, 059_05-07). Podrían ser
+#   signos distintos (NO VERIFICADO).
+# - «÷» = raya con punto encima y debajo, pegada a «mil» (059_01, 059_06). No está en el protocolo.
+# - «^4» = un 4 pequeño escrito encima (057_07 sobre el 4*; 059_04 encima de «30», dudoso).
+# - 057_05: tras «3» hay un 7 y un signo repasado con tinta más negra (como una q), con un 4 encima: parece corrección; anotado «7? XX^4».
+# - 057_11: «3 181» subrayado con un trazo grueso de otra tinta, quizá de un lector posterior.
+# - 057_12: el primer signo queda bajo la marca de agua del archivo («no?»).
+# - 058_01: «D» = el óvalo con trazo horizontal.
+057_01: 4* el so re ta 40 xa mo m= 6 no 7 f q? ne 55 tos / e no
+057_02: 35 n x t 36 ri al 52 mo n ne el mo=? mi 3 ne q re. 34
+057_03: 45 m re ne 35 171 ne ru van et re t 46 so mil re ra 37 f
+057_04: ne ru n 55 / m si 36 x 3 da e no 40 e no 3 55 18 la m
+057_05: 52 no q re 29 x 3 7? XX^4 40 7 6. m4 3 la m so na 29 x
+057_06: m si q 74 na 177 x 19 da m ma m' re ri 35 41 me ri
+057_07: na u 36 f lo 37 30 re 3 124 4*^4 136 163 n mi me e 55
+057_08: re. x 19 da m mo 177 35 n 6 n 35 n xo m ma ne n
+057_09: mo e ir si e 57 ne la ra m 3 ni 40 ta m ma 55
+057_10: el et x p 6 53 55 re 36 g? 48 43 n 52 mo si e u 47
+057_11: 3 181 46 ro 18 di f 77 3. m re ne 38 n el mo me re n
+057_12: no? mu pa le m 77 mi 3 si 42 3 so e so n x p le 47 er mi al 4*
+058_01: 4* et D ne 150 la m 52 f ne el so mo m si er x p so
+059_01: mu mi or ne 18 153 ne 18 la m 35 mil÷ et ta m si n
+059_02: la ra no g 47 te 48 ne el si te n 4* q hac le mi no
+059_03: lo m el t 47 53 g 48 m= f 30 mi or ne 18 si m ti
+059_04: 43 ne 30^4? mi al 55 re 36 re 40' 38 43 xu do 55,, er re
+059_05: 3 L 46 di x re 3 36 x m ru la le 18 er et la
+059_06: m 35 mil÷ 4* xa 36 135 du er ten 144 55 re x 19
+059_07: da m mo q 3 ri lu x ne xa de m 18 36 30 no 3
+059_08: me 35 e na no e ne re er ma ti 40 da 4* [claro: Dios g[uard]e a V.E. muchos años como desseo Londres 4 de 9bre 1650]

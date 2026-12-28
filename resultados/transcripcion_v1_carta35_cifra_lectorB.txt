@@ -1,0 +1,36 @@
+# Carta 35 (1653), cifra. Imágenes 180 (renglones 01-16) y 181 (01-09). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: esta semana no ha llegado el ordinario de Flandes, y el de la pasada vino sin carta de V.E.; desea
+# recibirlas y tener en ellas buenas nuevas de su salud. Al final (181_09): «… g[uard]e a V.E. muchos años como deseo. Londres 21 de
+# 9bre 1653» (sin «Dios»: en su lugar van «8-» y un signo como «y»).
+# En lo alto de 180, sobre el claro, hay cifra desvaída que se transparenta o se ha calcado de otra hoja: no se copia.
+# Signos que no están en el protocolo (mismas convenciones que en las cartas 33 y 34 del lector B):
+#  - «8-», «x», «7» (el «)» suelto), «3» (la «ʒ» grande suelta), «60÷», «,,» (dos trazos verticales tras el signo: 180_04 93,,,
+#    181_07 60,,; en 180_14 lu,,), «=» para la marquita «∇» encima (180_12 pe= y u=, 181_02 u=), «^o» para la o volada.
+#  - «OT?» de tres clases: (a) «C» grande (180_01, sin subrayar); (b) «C» subrayada (180_02, 181_04); (c) «P» subrayada (181_05).
+#  - «D» subrayada en 180_16.
+#  - Volados encima de un signo, como un 8 pequeño o una f: 180_05 (sobre 3), 180_06 (entre g y po), 181_01 (sobre 150), 181_02 (sobre 4).
+180_01: 8- et ro 7 190 et 53 40 a ro 45 po ru OT? pe se 7 ri ru pu ga n sa la ra
+180_02: 55 a ra o so 8 ae pa 56 ee m 58 8- g pe 23 ge 49 o re a lo OT?
+180_03: 60 40 32 ae m l 3 43 so po o go 7 60 8 p m si a m e 30 u na po r
+180_04: ee 93,, . no a 60 40 7 ra 60 8 ee la a go 7 ya ye ge 7 53 ga ro 45 sa a.
+180_05: 8- 156 7 3 [encima: 8] 150 7 pe o e 34 u lo 40 a o 23 se 55 po ga 7 n sa la ra r
+180_06: pe et re ya u ga 141 / g ro ge 30 g [encima: 8] po go 7 o 23 ge 49 3 po a pe x? g
+180_07: 56 40 3 a 56 lu a et s si 8 ee pe o 3. g 60 s sa ee 49 xa 23 ga ra
+180_08: 8 g et no 55 66 o g 43 sa d ge 60 53 x d gi lu m o et na u 45 ee ro
+180_09: o go 7 60 55 na a ga 23 ga ra pe 83 57 a gi' ne a mi 3 es 8 m u
+180_10: go 60 o 60÷ et ra ya 55 a po no a ga 60 56 40 3 56 60 7 s sa pa
+180_11: ue o 53^o 40 8- ye so ga le a re mi^o ro ga go? ga 55 na et ra ro 60
+180_12: o s su m 60 pe= n sa 8 pa u o 180 pe 59 7 pe se xo 7 60 u= ac
+180_13: ye u pe 3 g 60 ga re a la ae re 7 es ru u no 8-.
+180_14: 8- ga lu,, mi^o oc pe 168 no a oen? et 56 no a ri 54 o no a 49 xo 56
+180_15: 3 se ro g 93 pe 59 no a 3 gu 57 oc 8- ye so 57 a m e 30 u lo' go 7
+180_16: pe et re 113 53 56 pe 7 nu g pa a ee 23 se 8 m 52 u 59 D 60
+181_01: pi^o ne a 55 ro g sa o ga 45 u ee 54 46 so pe 80 150 [encima: 8?] r pe a s
+181_02: so pe 4 [encima: 8?] pi^o at g ee s se tal go 7 130 r et ra a ne u= o po r
+181_03: 55 a pe ca u 55 gi u 52 a lu so m e 30 u na mi^o oc pon 60 go 7
+181_04: pe oan? 55 yu m pa a re si u OT? pe ro 98 g 39 m u y at pe ga
+181_05: n go ra pe et ra 177 8- go 7 pi^o yu ra po 7 pe OT? 7 98 r no 49 52
+181_06: na a no a ri 54 o 141 o ro m e 32 o po pe fan 194 go 60 ge 7 ya 55
+181_07: ee 59 145 ee ga 60,, f na 43 so a pe o nu m u po g pe no 49 a no a
+181_08: 56 a ni' 43 ee ro 8- g 58 48 7 49 g o 46 so y 3 po 7 8- ye so si san ige?
+181_09: 8- y? [claro: g[uard]e a V.E. muchos años como deseo. Londres 21 de 9bre 1653]

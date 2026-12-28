@@ -1,0 +1,18 @@
+# Carta 32 (1653), descifrado de la época. Imagen 168 (renglones 01-16), una sola cara, otra mano (letra grande). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Ortografía original; abreviaturas desarrolladas entre corchetes; [?] = duda. En 168_04 «ella» está añadido en el margen izquierdo y «buena» tachado.
+168_01: Aqui anda muy viua la practica del ajustamiento de la
+168_02: paz entre las dos Republicas, por que como la
+168_03: Prouincia de Olanda esta tan summam[en]te ynteressada en
+168_04: [margen: ella] [tachado: buena], no ay medio que no yntente para conseguirla[?]
+168_05: ni cosa que aqui pidan a que no se allane. Esperanse
+168_06: de buelta los dos Diputados de aquellas Prouincias q[ue] fue-
+168_07: ron a la Haya con la respuesta a las proposiciones
+168_08: q[ue] llevaron deste Parlamento tocante a la coalicion y
+168_09: con orden de continuar el tratado y de dar a Ingleses
+168_10: la satisfacion q[ue] fuere justa, sobre q[ue] se discurre
+168_11: mucho, y se piensa q[ue] unos y otros se ajustaran, por lo
+168_12: bien q[ue] les esta y el poco fruto q[ue] sacan de armadas
+168_13: tan numerossas como ponen en la mar, siendo
+168_14: el gasto excessiuo de la formacion dellas.
+168_15: En las negociaciones de los ministros de Francia y
+168_16: Portugal no se offrece cosa q[ue] decir a V.E., a q[uie]n g[uard]e[?] &c.

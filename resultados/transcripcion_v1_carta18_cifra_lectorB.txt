@@ -1,0 +1,46 @@
+# Carta 18 (1650), cifra. Imágenes 103 (renglones 01-07), 104 (01-19) y 105 (01-03, posdata). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# 105 NO es descifrado: es una posdata de la misma mano que la carta («Despues de cerrada esta me ha llegado por mar un correo ex[traordinari]o de España
+# con despachos de su Mag[esta]d de 2 y 3 de este mes.»), con tres renglones mezclados de claro y cifra (los «números sueltos»: 105_01-03), y sigue en claro:
+# «Pero no puedo decir por ahora a V. E. otra particularidad, no [¿?] aun se aven[?] descifrado estos despachos y estar para partir la posta, y assi remito a la que
+# viene el decir a V. E. lo demas que se me offreciere». En el margen izquierdo de 105, de otra mano, una nota que pone en claro esa cifra (copiada en el
+# archivo de descifrado como 105_m01-m05). En el borde izquierdo de 105 asoman letras sueltas («11», «e», «c», «2») de otra hoja o del cosido: no se copian.
+# Antes de la cifra, en claro (103): con mucha impaciencia se lleva el retraso del correo de Flandes, por hallarse sin cartas del duque y por esperar
+# noticia cierta del suceso de Retel, del que Francia escribe con tanta variedad que se duda que fuese tan lleno como se dijo; no se duda de la rendición
+# de Tortosa, de la que da la enhorabuena: su recuperación serían los mejores postres de campaña si no hubiera seguido el suceso de Retel.
+# Tras la cifra (104_19), en claro: «Dios g[uard]e a V. E. muchos años como deseo. Londres 30 de X[bre] 1650» y la firma.
+# Misma mano y mismos signos que las cartas 16 y 17; misma notación propia (ver cabecera de transcripcion_v1_carta16_cifra_lectorB.txt):
+#  «{» llave suelta; «7» = «)»; «13?» = signo «ꝛʒ/ʋs» (en 104_03 aparece un «13» claro, con 1 y 3 bien hechos); «3i?» = «ʒi»; «^8» 8 volado encima;
+#  «8-» 8 cruzado por raya; dos formas de 8 no distinguidas; «^v» v pequeña encima; «q-» q con barra; «ft?» ligadura como «ꝭ»; «r» suelta.
+# Signos raros en esta carta: «72?» (103_01, «)z» seguidos); «^+?» (103_02) = crucecita encima de «ro»; «OT?^8» (103_07) = signo grueso como «ɣ/Ȣ»
+#  con un 8 encima; «L?» (103_07, 104_15) = L o «£» (en 104_15 con raya debajo); «141 -» (104_01) = raya corta tras 141; «{x?» (104_12) = llave
+#  cuya parte baja acaba en x; «O^8» (104_14) = óvalo sin subrayar con un 8 encima; «D,,» (104_16) = óvalo subrayado con dos comas;
+#  «36-,,?» (104_15) = 36 cruzado, no se sabe si tachado. «·8» = punto delante del 8. «qi» y «4i» se confunden: se anota «qi» (q de palo recto + i).
+103_01: 8- fa re si 48. r ee 117 as m e 32 { po pe ro 72? pe si
+103_02: u la a y { 8- gu m lo 60 ro^+? m lo m e 32 8 { ye pi
+103_03: u gi ne a mi { g 55 ro 8 8 no a pu ro pon pe 56 e 30
+103_04: u na u g 8 m 52 u { go a q se 7. g [tachado: 38] 56 pi 7
+103_05: yu ra po 3^8- pi at ee es ya u ga 141 / 59 23 se re a 57 x?
+103_06: 56 se pu co es 144 { 8 8 ro 7 g yo u 58 go' ·8 53 8
+103_07: d nu 33 es 55 ro 33 no a pu. OT?^8 ro 8 no a 60 L?
+104_01: se 3i? 141 - 56 yi ee 55 re a q sa ft? g 56 ee 13? sa^v ee bl,,
+104_02: po no a es 8 40 57 po h sa 22 pe es 56 22 ri 47 ec ro.
+104_03: pa go 7 { 37 ni 13 so po r { 83 60 re si 48 7 ec es ya
+104_04: u. ga 141 60 yo u 35? ro ra pe 40 ro^v { u 46 fo 57 a 3 se
+104_05: qi a ni { 56 { q 47 ra { et re 161. 53 pu pa a po pe
+104_06: { 56 lu sa u 60 57 ga ru 32 m sa 56 44 32 m sa 53
+104_07: 58 go pe^8 p e ye. pi po ye so 60 es { 53 60 8 p m si
+104_08: yu 57 m sa a { 160 ec 98 60 pe 57. 47 r 48 56 33 ro 32
+104_09: m sa { ga. 8 3i? pi ec mi { pe 180 8- no a 60. 8 ee lo
+104_10: { re 46 u 60 ga 3 se qi 22 mi { 46^8 56 se 47 ri sa
+104_11: [tachado: 20] 40 fa ya 55 po ga oon g 53 56 yu m pa 55 na
+104_12: ic 52 a lu 22 n su ro pe ro se no 53 ni 47 ec ro {x? go
+104_13: 46 53 7 pe ra a ra ft? q- ga 60 56 40 ye u pi po^8-
+104_14: 8-. O^8 ga 7 54 m 30 7 pe et no mi { 60 40 a 8 m 52 po
+104_15: et ra 56 45 so no a 37 u 45 a es L? pe ga pe r 36-,,?
+104_16: pe D,, r 25? so ya 7 pe et no ne 56 7 g 56 lu a 56 se 37
+104_17: m se et 45 fo u pe ga 60 56 ye 22 52 30 yo u 60 es 54
+104_18: 46 so pe go 7 49. m u ro 7 23 se 58. r x qi si po r
+104_19: ge ro^v m la a { 3^8- 47 ro 8 [claro: Dios g[uard]e a V. E. muchos años]
+105_01: [claro: de 2 y 3 de este mes.] 8- ee 60 40 8 m 52 po? ga {?
+105_02: pe 3 se qi a mi o pon et re ya 6 ga 141 / ec ga
+105_03: ( 38 m 45 60 es ga pe 86 { 30 8- [claro: Pero no puedo]

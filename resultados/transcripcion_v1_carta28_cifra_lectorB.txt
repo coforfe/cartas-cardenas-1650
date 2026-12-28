@@ -1,0 +1,28 @@
+# Carta 28 (1653), cifra. Imágenes 153 (renglones 01-17) y 154 (01-03). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (153): han llegado las cartas de dos postas y la de V.E. de 17 de julio; alegría por su salud; «De la Corte de por acá no se offrece mucho que decir a V.E.». Tras la cifra (154): «V.E., cuya vida guarde nuestro Señor muchos años como deseo. Londres 12 de Sett[iembr]e 1653», firma de don Alonso de Cárdenas y «Duque del Infantado».
+# Notas del lector: las tres líneas tenues de arriba de 153 y todo lo tenue de 154 son tinta de la otra hoja (calco), no se copian.
+# - «8-»: el 8 cruzado por una raya horizontal larga (sale a menudo al principio o al final de renglón, también al final del renglón en claro 153_01); «8» = el 8 sin raya.
+# - «7»: el signo «ɔ», casi siempre pegado al signo anterior (go7, ga7, se7, 59ɔ): se copia como signo aparte; «5ɔ» se copia 57 y «4ɔ» 47.
+# - El trazo en forma de tilde sobre la i de pi, si, ri, mi, gi es el punto de la i: no se anota. «miu», «piu», «giu» = sílaba con una u detrás, sin espacio.
+# - Signos y marcas nuevos: «÷» (raya con punto encima y debajo, tras 60); «L?» = ángulo como «ʌ» (153_05, 153_07); «^+» = crucecita volada encima (pa^+, 60^+); «_» = raya debajo (9_ en 153_05); «b-?» = b o t cruzada (153_17); «g-» = g con la bajada cruzada; «6^8» = 8 volado sobre el 6; «100^5» = 5 volado sobre el 100.
+# - «20» podría ser «ro» o «lo» en algunos sitios (pe 20 ...): se copia 20. «ec» podría ser «ee» o «ce».
+153_01: [claro: De la Corte de por aca no se offrece mucho que decir a V.E.] 8-
+153_02: ec ga 7 pe et no mi 2 56 40 d ga 58 u pa 141 8- go . 7 pe 20 ya u ga
+153_03: 141 / pi ne a 60 et ra a fa o g- pa^+ r 8- go 7 pe 45 r o ue? 60 53 go
+153_04: 3 se ec 53 56 o s se 8 ec o pe miu? 3 ga so go no a s sa si 8-?
+153_05: 9 g- et no 55 60 pe 56 ac 40 ne a 47 xo 6^8 na 58 pe 9_ 7 po 2? ÷ ot L?
+153_06: 8- go 7 pi? yu ra po 7 pe oan 60^+ pa so a o 60 ÷ 53 144 ,, a et ye sa a
+153_07: L? 9 ec s se tal pe a et ro 7 190 et 49 xa 23 si m 55 o ga se pon 8- [debajo, al final: 44- 5?]
+153_08: mi oc pe 59 7 150 r 9 et ra 56 45 so pi ne a yo q sa a 55 giu? 30? 30
+153_09: pe 20 go 7 o ga 45 u , 60 et o u lu 141 / pe 20 h sa a pa 53' 60 se mi
+153_10: 32 x 59 D ec es u ri 48 no e 30 re no a oer? et . 8-
+153_11: 8- es me 32 o po pe 20 ri sa 53 pe 160 s sa fa o 60 ÷ yo u ga 7 na
+153_12: 20 ge 7 pe 7 nu 32 m u ro 7 59 7 ga na fo r 9 no xe so 7 8-
+153_13: ye so ga ye 54 si 2 o 60 ga 7 no 55 7 56 40 a se pu mi po
+153_14: 40 8? d gi la po o pe 7 ye piu? 56 go 7 45 7 . no a 60 56 mi d
+153_15: se a fa go 7 60 40 a 60 pa po 8- es 40 don ,, po o 59 2 48 . 9
+153_16: 40 7 ra 60 ge 8 ec la se 7 yu et ra pi ne a 53 40 sa o 23 gi na mi oc
+153_17: D ,, as b-? pe 56 a la so^o po pe 60 57 53 pa' son o et re 98 pe
+154_01: go 7 100^5 47 20 et nu por , 9 pe na 57 ue? 47 20 go a o go 7 96 u
+154_02: na pe se 7 53 rim si 60 et ye sa u ga no a 3 gu 57 oc pe 59 144 ,,
+154_03: po 8- ec? es? pe 20 fen 53 56 8 n se ne 53 8 m pa q 60 pe miu o

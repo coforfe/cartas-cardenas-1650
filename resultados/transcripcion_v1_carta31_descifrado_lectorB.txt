@@ -1,0 +1,13 @@
+# Carta 31 (1653), descifrado de la época. Imagen 164 (renglones 01-11), una sola cara, otra mano (letra grande). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Ortografía original; abreviaturas desarrolladas entre corchetes; [?] = duda; [¿?] = palabra no leída. Lectura insegura en 164_06, 164_08-09 y 164_11. En 164_10 una mancha de tinta tras «ning».
+164_01: Aca no hallo otra nouedad q[ue] participar a V.E.
+164_02: sino es la de hallarse estos pueblos tan descontentos
+164_03: del gou[ier]no presente que lo an mostrado en
+164_04: hauer aparecido estos dias mu[cho]s differentes
+164_05: carteles contra el por todas las calles y puestos
+164_06: publicos desta plaza, y [¿?]mente contra el S[eño]r Cromuel,
+164_07: acumulandole que el tiene la culpa por
+164_08: hauer puesto en el g[obiern]o gente poco platica, dexo[?]
+164_09: [¿?]mentada en negocios p[ar]a gouernarlo, [¿?]
+164_10: q[ue] siendo assi es ning[un]a la ayuda q[ue] tiene en ella
+164_11: q[ue] preuienen los aduertidos[?] y [¿?] diga[?] &c.

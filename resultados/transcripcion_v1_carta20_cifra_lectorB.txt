@@ -1,0 +1,50 @@
+# Carta 20 (1653), cifra. Imágenes 113 (renglones 01-15) y 114 (01-22). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (113, 6 renglones): acusa recibo de la carta del duque de [1]3 de mayo, se alegra de su buena salud y espera
+# que haya llegado a «Mesina» (?) con felicidad y que se celebre allí su llegada. Al final (114_22): «Dios g[uard]e a V. E. muchos años
+# como desseo Lon[dres] 11 de Julio 653», precedido de un 8- en cifra; firma de don Alonso de Cárdenas.
+# Anotación añadida por este lector (no está en el protocolo v1): «^+» marquita volada en cruz o «f» pequeña; «^2» signo volado como 2 o «?»;
+# «^v» raya encima con una v pequeña; «x» = 8 con trazo oblicuo (ꝸ); «8-» = 8 cruzado por raya horizontal arriba (abre y cierra párrafos);
+# «Λ» = figura en ángulo abierto hacia abajo; «//» = dos trazos oblicuos cortos tras un número («156 //» 113_06 y 113_09, «60 //» 114_13);
+# «÷» = signo como de división (punto, raya, punto) en 114_08; «^{...}» = signos escritos encima, entre renglones, sobre el signo anterior.
+# 114_01: encima de sus primeros signos hay una fila de signos pequeños, uno sobre cada signo («8 Λ 8 Λ 8 a 8 8») y un 8- sobre «m»; se
+#   anotan con ^{...}. No sé si son de la misma mano. 114_03: en el margen izquierdo una marca «~» antes del 8- (como en la carta 19, 109_04).
+# 113_07: «21-?» es un 2 seguido de un signo como 1 o 4, cruzados por una raya, y luego «//». 113_05: «33-» = 33 cruzado por raya (¿tachado?).
+# 114_09, 114_18 terminan a media línea con «8-.»; el renglón siguiente empieza con 8-. 114_13: mancha de tinta bajo «66».
+# Tinta de la otra cara transparentada en toda la 113 (no son signos).
+113_01: 8- 4i pe ca po pe 40 d ga u o 1201? et ra 7 us? ri 45 7 56 45 so r
+113_02: ec es 144 pe go 7 150 r 2 e 34 u lu m 56 r o u^v et ra po r
+113_03: no a 23 ga ra 9 pi 8 m u 55 7 46 u na a m' at 8- yo u
+113_04: 40 8 m u ic s so= pu m' po ue 142 pe' o g- pa 43 ec ro, x n.
+113_05: se m' ec po h- sa a ya u re pe et ra 33- yo u 60 53 7 33 20
+113_06: 32 m 56 a ga 156 // pon se ya u ri' u ga ec s se 180 9 go 7
+113_07: ic re se 55 po r 8- ye so o 21-? // 7 ic' 7 ra a m' at 4i^v? xo pe
+113_08: ya ga d sa 9 yo u et 7 si' ro 56 40 ne a 58 u po r 53 a
+113_09: 60 se u pa u 156 // se 7 yu et ra 60 ga pe 9 u o nu so' a
+113_10: po ga 23 ga ra pon 8 o ge u 56 pe 3- 8- no a 60 53? a
+113_11: pe m' u so pa 56 60 pa a no a 194 53? a 60 40 fa 30 7 ra
+113_12: po 76 44 45 so o 60 se ya se a ec 8 so 2 3 m' oc ra a
+113_13: pe 7 43 si 7 ra 9 pe tal me ye 53^2 8- ye so g- 93 r no 53
+113_14: ne a go yo no 60 ri m si a 60 re 46 u 53 7 x d sa a o 59
+113_15: 55 20 8 x no a ri 54 ae po ga 8 p x ge a m' o no a 60
+114_01: no^{8} a^{Λ} ri^{8} 54^{Λ} o^{8} so^{a} a^{8} o^{8} no 46 a y o so? a m^{8-} o m L m nu
+114_02: da u es pi 57 h- 52 x 60 42 y p m so a san et ra 133- Λ
+114_03: [margen: ~] 8- es gu si 7 60 8 p m si 14^+ pe et re 46 r no 46 a yo
+114_04: sa o lo 31 u so n es 54 m 33 nu m u yo se 23 se 56 a ra
+114_05: ri 8 x pe 120^+ 169 r 60 40 et no ai? po et re b-? pe 98
+114_06: x yo u 46 lo? u pe m' u es 108 3 so 49 es 8- 194 7 pi ne a
+114_07: 56 u pe ye a pi' ec re 7 59 fo r 9 169 7 pe ec re sa 183? no
+114_08: a 60 yo u 59 142 ec na 43 so sa' go 60 60 ÷ 53 m se 60 pa a
+114_09: po ec es 4- 36 7 ro pu m 53' pe 194 et ro 8-.
+114_10: 8- go 7 pi' yu ra po 7 pe dan 53 40 a re 52 po se 7 yu et ra
+114_11: o ue o go 7 ya' ye ge 7 60 40 a 23 se 56 a ra po 8- 93 r
+114_12: 40 a 48 7 s sa po ec go 60 pi' çe so a ec 8 x y 9 pe ca so a
+114_13: yo u et 3 si' ro tal 59 43 57 oc 60 49 et s sa a 66 60 // a
+114_14: h sa a pe et es o 23 si' m ro ec 60 56 pe 8 ec pe 40 3-? u 59 r
+114_15: as ri' yo re a m' at 8- ga 59 7 ye a 57 oc pe 2 u 45 r 60
+114_16: s sa fa a don pe ye pi' u 53 56 40 a o s se 8 p po o 23
+114_17: so yo si u ga o g? 31 u ri' 2^+ pe 59 7 o 43 lo r 60 53 ga no a
+114_18: 56 lu p sa a 8-.
+114_19: 8- es 161 8 2 o 23 se ra a po 59 145 yo u es 44 xo pe 56 x 60
+114_20: ri m si pe 33 20 8 m u 56 9 ec 8 so x r^+ cu? a ra 7 pi ne a ga
+114_21: no a 3 gu 9 sa' yo u 60 56 o 20 ga so o 194 ge? 60 ge yi pe a
+114_22: 8- [claro: Dios g[uard]e a V. E. muchos años como desseo Lon[dres] 11 de Julio 653]

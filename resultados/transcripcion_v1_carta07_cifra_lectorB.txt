@@ -1,0 +1,71 @@
+# Carta 7 (1650), cifra. Imágenes 038 (renglones 01-14), 039 (01-23) y 040 (01-20). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (038): ha llegado la de V.E. de 17 de septiembre, recibida con la estimación debida, y agradece las buenas nuevas de su salud.
+# Después de la cifra (040_20): «Dios g[uard]e a V.E. los muchos años que deseo. Londres 14 de Oct[ubr]e 1650»; firma «Don Alonso de Cárdenas»; abajo a la izquierda «Duque del Infantado».
+# Notas del lector B:
+# - En la parte alta de 038, por encima del claro, se ven varios renglones de cifra muy pálidos que no son de esta cara (transparencia o calco); no se copian.
+# - «m^o», «n^o», «6^o»: la letra lleva arriba a la derecha un rasgo pequeño en forma de «ˀ» u «o» abierta; muy frecuente. Se anota con ^o porque es lo más parecido del protocolo.
+# - «xo?»: figura como «ꝏ», una x de esta mano (dos curvas espalda con espalda) unida a una o (038_06, 039_06, 039_15, 040_01). Podría ser otra cosa.
+# - «6»: en 039 la figura del 6 suelto se parece a «ti»; donde lleva punto encima se ha anotado «ti?».
+# - «OT?{»: figura como llave «{» con bajada (039_09, 040_03, 040_06, 040_13). «OT?p»: figura como «p» con lazo y rasgo de abreviatura encima (040_01, 040_06; la misma que en carta 6, 034_08).
+# - «77?»: dos figuras como «ʒ» o «ɔ» que bajan de la línea; se leen como 7 según el protocolo, pero podrían ser 33 (038_10, 039_19, 040_12).
+# - «[encima: H]»: figura como H pequeña escrita sobre el renglón (038_08, 038_14, 040_05). «[encima: 3 con raya]» entre renglones en 038_10.
+# - «=»: raya doble encima en 039_16 («m=») y 040_01 («18=»).
+# - 039 lleva al pie, a la derecha, un reclamo «mo 4*?» que no se cuenta como renglón.
+# - «4*» = el 4 grande con lazo; «4» = el 4 corriente suelto (040_04, 040_14).
+038_01: 4* 38 55 ne 3 55,, lu x no ne m^o m 3 vin el 55 35 at 52
+038_02: 7 x g ne el 53 n 207 el xa t 46 m^o no ne ta 41? 45
+038_03: mo e et ru me ro ne el mo mi 3 55 39 x 33 mo te e
+038_04: g 3 48 e 3 lu lo 37 ma m 55 43 55 47 ar ru y 47 m 7?
+038_05: ta n 35 3 y 46 e so g 35 ri 62 47 3 55 38 n pon n 36
+038_06: n xa m^o ar er 55. 46 m si 41 m 3 55,, lo m 29 xo? m
+038_07: g 3. ru n mul n ri e t 46 xe e mi 3 177 el 52 el so no
+038_08: 4* g 3 n^o f g xa me 8 [encima: H] m^o al x ig di 3 48 e 3
+038_09: 43 52 17? ma m at o- ne 35 n 169 n ne 150 55 ne e L 48-
+038_10: ne 30 [encima: 3 con raya] ra 77? x re ne 18' ven x ig di ar no 36 61 e so
+038_11: mil ur la ra lo m si 178 38 lu m^o x re 136 mo e 200.
+038_12: 4* g el so re ta 40 la ra 3 fal et 46 n^o ne e si ne 18
+038_13: dal ne 2? [subrayado] 3 55,, er ton 43 52 27 ma 48 e ra 77? x re
+038_14: ne e L 48 ne 20 [encima: H] m^o al 4* q et 43 xa de m 135 mo e
+039_01: ta tin ta 116 el lo m el le 45 m te 7 er u 45 g.
+039_02: 46 n 53 35 ma m so ne sil er ti? t 46 xe e mi 3
+039_03: mo e et tos / ti? er 53 55 55,, x 46 e . er 193 ne 18 to
+039_04: 55 61 g 30 e xa lo 46 na no ne 38 n to 52 don lo m
+039_05: 55 43 3 u 6 52 x 48 e 35 163 / 4* le 48 er la ra e no
+039_06: et si n 6^o 43 lo mo ta n 3 te 43 n er 55 te lu xo? na 7?
+039_07: 7 x 42 m 124 n 38 m^o me e 70 t 35 48 55 xa 45 e
+039_08: mo e 6^o 33 38 6^o n to 4* g 3 ur 55 el ne xa m so
+039_09: ir m^o OT?{ 42 na u 55 lo m el si mol ne' 55,, x 45 e
+039_10: f lo 37 30 m 7 sil 3 55 46 mo 43 g ma ru vun?
+039_11: g 46 n t 47 7 6 er no 35 28 m ta er 55 xa e ne
+039_12: ven? m tos / no n . 35 nol ne mo e si e so m el so
+039_13: gor f lo 37 30 3 ru y 47 m 36 n ru n ne ta ri al
+039_14: ta po m mul 181 da e ma na m^o 3 [encima: o con raya] 27? m ta e no
+039_15: ta n ru 4*? g 3 t 46 me e so e no ru n 29 xo? m g
+039_16: al lo m ta m g 52 x m= 3 43 4^o ro 38 177 ta e
+039_17: si 41 m 36 ri 43 177 136 re si te m 4* ne tin xe
+039_18: na no pa 179 3 sil 178 re ri m da ne ta e na m
+039_19: re 43 te ig x 77? 192 206 el so 43 de na u lu el 35
+039_20: 94 ne el mu ra m et 35 g me ne 55 te xe fe? e no-
+039_21: 3 55,, f lo 37 30 3 55 ro 3 g 46 ru 46 4* .
+039_22: 4* ne el mo mi 3 43 re f pe mo ra 176 le 48 et ten el
+039_23: so^o e 3 ne 33? e si 55 pa la 46 me re lu x ne f lo 45? m lo
+040_01: 4* ne OT?p xa 18= xo? 30 no ur 3 y 45 30 so mo e to et
+040_02: la m 35 mil. ne 55 ru n 188 n xa di ar le 36 3 no mo e
+040_03: ur OT?{ 45 e ne 30 36 or 55 7 x 42 3 ne 35 ir mi 3 [encima: o con raya] 33? n do 3
+040_04: g 135 / no 36 3 li 55 4 m^o me re ton 55 re ne 26 e m^o f
+040_05: xa n so 55 na m 7 6 7 ol ro 38 12 [encima: H] he e? n 55 xa lo 45
+040_06: ri no 177 OT?p le m mi na 43 ro 38 OT?{ 45 e ne g re e ri
+040_07: lo 36 ri' 43 55 3 7 mil / 45 et x ig le 43' er L 46 3 55 18
+040_08: 52 45 43 g el si no 6^o 42 f g re 45 ta n m^o 27 mu 18 53
+040_09: ro et 3 mu x m no 4* .
+040_10: 4* el 53 n m^o al re xa lu lo 37 ma no ur 3 t 53 ne 18 la m
+040_11: 35 mil. er 55 46 do ma e 35 n 36 pe n le 40 36 n 55 re xi
+040_12: m^o x 48 e er ten ne 35 ven / x 77? ra de L. mo e L 45 38
+040_13: n 55 43 g da e 3 35 g OT?{ 36 ri 3.' 3 55,, el er el m- ta
+040_14: da e 46 mu ra e si n 4 g 3 ur 55 el 3 25 dom ne 38 n
+040_15: ir ne le e m^o er si n g ne ta n re t so 47 ol 55 43 ro e
+040_16: g 46 n di' si 47 3 43 n at ma e g 3 72? / la m si 3 38 n
+040_17: 79 n g lo u 47 3 25 mi 37 so m 35 46 nu m^o or ne 144 / n 171?
+040_18: n g el le 45 m re mo e el si pon,, f re la ra 45 3 35 ne
+040_19: 48 30 m^o or ne 35 n ne ta n 36 pe n 55 3 g mo e L 45 124'? n
+040_20: 4* [claro: Dios g[uard]e a V.E. los muchos años que deseo Londres 14 de Oct[ubr]e 1650]

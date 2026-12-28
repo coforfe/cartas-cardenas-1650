@@ -1,0 +1,32 @@
+# Carta 14 (1650), descifrado de la época. Imágenes 082 (renglones 01-21) y 083 (01-06). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Mano del descifrador (la misma que en la carta 12). En 082, margen izquierdo, «Claro» frente a 082_16: remite al trozo en claro de la carta
+# («El Almirante deste Parlamento…»). Abajo a la izquierda, sello «AHN OSUNA» y «Cartas Leg. 13, nº 1 14»; no se copian.
+# Hay manchas de tinta (o agujeros) arriba y abajo en 082 y arriba en 083, que no tapan letras salvo un poco en «Burdeos» (082_21) y «negocios» (083_01).
+# En 082 la t se escribe a veces como b («Almirante» → «Almiranbe»): se copia como t cuando la palabra es clara.
+082_01: Las que aqui tenemos de Escocia son muy incier
+082_02: tas, porque se publican con duda, quando otras[?]
+082_03: veces la ponian en lo que les es faborable, y
+082_04: nos dicen que una parte de las tropas de los Pre
+082_05: dicantes se habia declarado por este Parlam[en]to
+082_06: pero otros lo niegan diciendo que todos los
+082_07: Escoceses se habian conformado en assistir al
+082_08: Rey. que las minas del Castillo de Edemburgo
+082_09: se continuavan y la fortificacion del puerto de
+082_10: Lith[?] en que trabajan dos mil hombres
+082_11: con fin de hacer una Plaza Real y poner
+082_12: en ella tres mil de guarnicion para en caso
+082_13: que Cromuel abandone a Edemburgo como
+082_14: se piensa lo hara sino puede conseguir la
+082_15: expugnacion del Castillo.
+082_16: [margen: Claro] El Almirante deste Parlam[en]to [rasgo, ¿etc.?]
+082_17: Don Manuel Pereyra que se decia vendria
+082_18: de la Haya a tratar de acuerdo con este
+082_19: Parlamento no ha parecido aun, ni tampoco
+082_20: un hijo de un Presidente del Parlamento
+082_21: de Burdeos que con pretexto de que aquella
+083_01: Ciudad le embia a negocios con este Parlam[en]to
+083_02: y para que el Rey Xp[ristianisi]mo le ha dado Instruicion
+083_03: se piensa viene a tratar tambien de acuerdo
+083_04: con franceses donde le dize le desean
+083_05: mucho despues de la muerte del Principe
+083_06: de Orange. g[uard]e D[ios] [a V.E.?] etc[éter]a[?]

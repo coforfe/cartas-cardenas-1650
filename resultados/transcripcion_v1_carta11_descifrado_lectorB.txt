@@ -1,0 +1,31 @@
+# Carta 11 (1650), descifrado de la época. Imágenes 066 (renglones 01-21) y 067 (01-07). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Otra mano, todo en claro, con gotas de tinta. Folio numerado 3 arriba a la derecha (066). El descifrado termina con «G[uard]e Dios etc[éte]ra»,
+# sin fecha ni firma.
+066_01: De aqui lo que se offrece decir a V[uestra] E[xcelencia] es que
+066_02: el Rey no ha salido de Escocia, segun
+066_03: los ultimos avisos, si bien de los quar-
+066_04: teles de los predicantes, el General Cromuel
+066_05: continua la expugnacion del Castillo de
+066_06: Edemburgh, con esperanza de rendirle
+066_07: y de hacer mayores progressos en aquel
+066_08: Reyno, por lo divididos que estan en
+066_09: el los escoceses en quatro facciones
+066_10: unos siguen el partido que dexo[?] el marq[ue]s
+066_11: de montros, y con este se junto el q[ue]
+066_12: llaman de los Caballeros. El tercero
+066_13: forman los predicantes, y el quarto
+066_14: el marques de Arguil con que parece
+066_15: necessario que aquel Reyno se arruyne.
+066_16: La nueva de la deshecha de la flotta
+066_17: del Rio de Jenero han estampado aqui
+066_18: que le confirma y que tienen aviso de
+066_19: que llevaron a Cadiz siete navios de
+066_20: los que tomaron en que habia cinco mil
+066_21: cajas de açucar. y estos dias ha salido
+067_01: orden para que se confisquen todos los bienes
+067_02: que hubiere en este Reyno pertenecientes a Portu-
+067_03: gueses y se [tachado: alçan] hacen muchas dilix[enci]as para
+067_04: descubrirlos particularm[en]te por la parte de los
+067_05: interesados en los bienes que en Lisboa se con-
+067_06: fiscaron a Ingleses pero no me pareçe aran su des-
+067_07: quite G[uard]e Dios etc[éte]ra

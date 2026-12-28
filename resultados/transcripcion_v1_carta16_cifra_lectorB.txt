@@ -1,0 +1,62 @@
+# Carta 16 (1650), cifra. Imágenes 090 (renglones 01-12), 091 (01-22) y 092 (01-14). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (090): esta semana recibe tres cartas del duque (de 5 y 11 de [no]viembre? y 19 de [dic]iembre?) con nuevas de su salud,
+# buen desquite del cuidado en que le había puesto estar sin ellas; le desea buenas pascuas de Navidad y entradas de año. Al final (092_14) la cifra
+# acaba en un «{» seguido de la despedida en claro («... muchos años como deseo. Londres 16 de X[bre] 1650») y la firma de Alonso de Cárdenas.
+# Notación propia (signos que no están en el protocolo o que aquí son muy frecuentes):
+#  «{» = la llave grande «{» suelta (en la carta 1 el lector A la anotó OT?). Aquí es muy frecuente.
+#  «7» = el signo «)» suelto o tras cifras (el 7 en forma de «ɔ», según el encargo); «59» = 5 + 9 de ojo cerrado, distinto de «57».
+#  «13?» = signo como «ꝛʒ» o «ʋs» (trazo corto curvo + ʒ); podría ser otra cosa (rs, us). «3i?» = «ʒi».
+#  «÷» = raya con un punto encima y otro debajo tras «60» (090_01, 091_11, 092_02). «/» = barra tras «141».
+#  «^8-» = un 8 con raya escrito encima del signo (entre renglones). «8-» = 8 cruzado por una raya horizontal. Hay dos formas de 8 (la normal y otra
+#  abierta como «ꝸ/δ») que NO se han distinguido. «^v» = una v pequeña encima. «q-» = q grande con barra o subrayada.
+#  «P,,» (090_10) = P mayúscula con raya debajo y dos comas: quizá la «D» grande subrayada del protocolo; «D» = óvalo «O» subrayado (091_05, 092_09).
+#  «x:» = x con dos puntos debajo. «.48» (091_22) = punto delante del 48. «ec» y «ee» se confunden en esta mano: se anota lo que parece.
+#  Hay mucha tinta transparentada de la otra cara (sobre todo en la mitad superior de 090); no se copia.
+090_01: 8- { 60 ÷ no^8 no u se 8 8 y { 56 22 ra ga pe 60 8 p?
+090_02: m si ue m e 32 { go pe ro ri' sa 53 pe 160 er na gi ga
+090_03: q pe 85 { 46 no 53 ne u et re 113 go u 117 x {
+090_04: no e yo si u ga 7 pi' 36 se a m' at 60 { x ec 13? se {
+090_05: e 30 7 so m^o oc et 8- et ra 53 3i? pa q go 13? so ne pi'.
+090_06: po pe ro { 13? si' m' ro h sa a pe { 60 se nu ce. so a
+090_07: { 162? et go 7 150? 7 pe ro ga u ga 141 / 8 x { 57 47 7 48
+090_08: pe go 7 8 57 7 m^o ot 60 ec ya si 7 42 no' 56 u 32 ec 13?.
+090_09: no a es se 57 pe a re 60 es pe 8 m u la a na ri' m si
+090_10: ec P,, no u re 60 56 se pu ne a { 60 m sa 46 si 7 re
+090_11: u 60 gu m lo bl,, 56 57? { 48 pe { cu? 7 ra u 56 no a
+090_12: es ya u ga 141 / pe 113 { [tachado: 45] 13? se mi 8 60 39 m 56
+091_01: x 60 53 se 44 55 56 ec se^o no 53 ne u et re 113 8
+091_02: so u 60 go 47 7 48 40 si { fan pon q- e ye pi u
+091_03: { go 7 84 et go 49 xo 60 8 ac et 13? se xa a po
+091_04: ga { 47 7 ra q no a et re 98 8- x q- fo 46 40 ro^v
+091_05: 8 57 a le si so D pe no 46 u m^o 8 no a es ya u
+091_06: ga 141 / 52 no. a 52 a lu a 143 59 fo pe ya ga d sa
+091_07: 52 yo u et 3 si ro et 49 xo go 60 37? ec ro 8 m u
+091_08: 46 ec 98 pe 53 yo pe^o u m e 30 sa y { u et ro 7 {
+091_09: cu 7 ra 47 ec ro 7 60 si' ne 55 si { 141^v? 56 lu q sa a
+091_10: 53 ya' pi ec po q- 97 7 47 7 48 7 yu d gi na a
+091_11: 37? { u 56 pe go 7 84 et 8 pe 60 ÷ ec et 56? 60 ca a yo^8-
+091_12: ic? ne 55 a re 141 yo u 53 pa u 56 ge 7 son no a et-^8-
+091_13: es na 7 ri lo pe go 7 nu ro ya po 7 ec ga 49 m u re 3?
+091_14: pe 59 se 57 pe a re x pe ga yo na gi' 59 sa no a 60'
+091_15: 56 bl,, no a 97 7 ec ga 45 re si { pe 47 3 se 42 a m^o
+091_16: { 8- no a 60 na pa pi { et ro x et ye sa 22 po 40 la
+091_17: 22 no a 47 lo go 47. 7 48 60 no a go 7 156 7 143 7 60
+091_18: 40 22 45 a pa po 55 gi^u [tachado: 8. 38] se m' 32 po { fe u
+091_19: pe 7 ya xo 7 pe 180 ec se 7 yu et ra pe' go. 7 47 ot
+091_20: 60 san et ra 7 45 re si at et ra 30 et ye sa 22 po ee
+091_21: 60 53 56 46 pa 8 u pe 22 pon p u 46 [tachado: 40] 53 8 m 8
+091_22: .48 po pe 60 pa u 46 x [tachado: 40] et 39 m u na 56 pi' ga re
+092_01: ga 13? ri [tachado: 46] ral? { san ga 7 53 ri m' at pe go 7 54 m 53 7
+092_02: { 3 m^o pe a re 7 60 { 60 ÷ 56^8- 56 8 ac 8 n se m' ec po
+092_03: ec 60 et 147,, 49 xa pi' ga m^o oc no a pu ga pe 57
+092_04: pa sa gu la u { 97,, ga p e ya m^o ec mi { pe et ra. iii? XX
+092_05: 8- pe et no mi { 53 { x: no 55 pen 53 ye u 47 ri' ec po
+092_06: es 193 156,, 7 8 ye sa m^o oc et 60 ga no. a ri 44 { m^o oc
+092_07: pe ro 57 ri 8 pe ro na 7 ri co? go pe m pe e 34 u lo.
+092_08: pe 60 8 x lo 40 d ga u n si { 141 8- et ra 56 45
+092_09: so 56 40 pi' xo. 60 D 7 a-,,? po 7 pe ga ya u re 3?
+092_10: pe ro 53 u re 56 40 32 ae 58 ye 8 { po se ye^8- so
+092_11: 53 40 57 po na 55 pe 8-? 52 ra e yo no ya se ne
+092_12: 40 3i? u 57 po ra a h sa a. pe ga so ru pe go 7 p u
+092_13: ga 22? pe 56 7 pe 60 ee 47 ae re ne pe a re pi. [tachado: 22]
+092_14: { [claro: V. E. a q[uie]n g[uar]de Dios muchos años como]

@@ -1,0 +1,43 @@
+# Carta 33 (1653), cifra. Imágenes 170 (renglones 01-18) y 171 (01-11). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: acuse de recibo de la carta de V.E. de 16 de septiembre (7bre) y agradecimiento por asegurarle de su
+# buena salud, «que para mí son nuevas siempre de suma estimación». Después de la cifra: «Dios guarde a V.E. … Londres 7 de 9bre 1653».
+# En lo alto de 170, sobre el claro, hay cifra muy desvaída (calco o transparencia de otra hoja, no de esta mano en esta cara): no se copia.
+# Signos que no están en el protocolo:
+#  - «8-»: un 8 con raya horizontal que le cruza la parte alta (170_01, 170_11, 171_05, 171_06, 171_07, 171_08); distinto del 8 llano.
+#  - «g-»: g grande de bajada larga cruzada por una raya (170_01, 171_02); «f-»: f larga con dos rayas (170_04).
+#  - «OT?» de dos clases: (a) figura como «4t» con un trazo que la cruza (170_03, 171_04, 171_05); (b) «C» grande, en 171_01
+#    subrayada, y en 170_06 como un paréntesis «(» alto, que parece el mismo signo.
+#  - «60÷»: 60 seguido de una rayita con un punto encima y otro debajo (170_01). «x»: x con lazo («ꭗ»); a veces podría ser otra cosa (x?).
+#  - «7» se usa para el «)» suelto, que es muy frecuente; donde la forma se parece más a «z» se anota 2?.
+#  - «so» = S alta + o; «30» = «ʒo»; «56» = s pequeña + 6 con asta. Cuando no se distingue, con ?.
+#  - En 170_14 hay un 8 escrito encima de «650» (anotado como [encima: 8]).
+#  - «=» se usa para una marquita «∇» encima del signo (170_06 u=, 170_07 po=, 171_08 u=).
+170_01: 8- d sa 7 ra a ra 7 ye so gi pa pe r g- o 60÷ 56 ya 55 a ee go 7
+170_02: 144 7 60 56? x n se ne a yo u go pi 33 nu ro ro 58 60 58 a et
+170_03: 90? 7 190 et ee OT? 56 s sa ra no a 93? r 40 san 8 m 52 po pe 54 m
+170_04: 33 8 55 60 46 ri m si no a 49 xo f- yo u 60 [tachado: 56] 55 gi po pe 55 a
+170_05: 56 30 2? ri ac 8 so n sa la ra no a na a ri pa g de 23 ga ra ee 30
+170_06: u= at g se o ge 7 pon fin yo u [tachado: 22?] pe 180 OT? nu fa 59 45 53
+170_07: qi? yo pi po o 8 m si lu o u 7 ga 40 a o 23 se 55 po= 7 n sa la
+170_08: ra 7 118 at pa po 38 a po pe 30 co pe ro na 7 ri ro go pe 48 a s
+170_09: 2? 30 9. 60 et ra o ga ee s sa pa pe et re na so ro g ro ge 30 po ga
+170_10: o p u ga a pa po a pe 55 56 go 60 56 40 sa pe ro ga 52 pe ga
+170_11: 23 ga ra 8- g et ro ee no fu a ru sa 60 ro ge la u? a ra 141 ga
+170_12: 54 m so pe 60 ee 45 g di g 40 a pa po gi si u ra g o. go r
+170_13: 23 se 58 7 60 45 ra so a as se 57 pe a re pe et ra 177 es o so' pe
+170_14: 650 [encima: 8] se yo 52 ee po go 7 ee ga g h ge 57 o pe po a pe go 7 55 ra
+170_15: so a no a 60 53 58 go yu m pe re 46 u 56 45 ro 59 ne 58 ee et
+170_16: re 144. ye so 196 ee es o lu? 7 ra 43 ee ro pe 54 et s sa 168 g
+170_17: ee ga 145 pe ga pe go 7 oen? et pon 60 57 a pu pa 40 57 po ga
+170_18: 55 y oc 45 7 ie x yo u ru so 60 yu pi m sa et no le u 56 8
+171_01: 8 fo 55 qi re 52 po 40 7 ra o x sa 156 OT? pe es ra n sa la ra
+171_02: 60 ga 60 46 40 s sa g po ue na yi ra a 60 8 m 52 o ee 97? r g-
+171_03: ya 55 ce so. g no a 58 ga et ra 59 ri m o no 46 a y m gu m lo
+171_04: o OT? 76 no a et re 98 ee oon? o 60 ga pe ce a 23 so 56 lu pu
+171_05: 59 8 p o ce o re 8- g go. 60 59 ne pi m de pa se OT? o loi?
+171_06: ee ga yo 7 ra 60 8 p m si 8-.
+171_07: 8- go 7 po 7 pi yu ra po r pe oan? 60 40 32 ae g po o ga 40
+171_08: fa 33 lo 32 m so a po 7 pi at 40 8- 40 d ga 56 no u= p ee re i si
+171_09: ee 60. 56 no a 3 gu g sa e? ra o lu 7 ra 43 ee ro yo u es ae 57 o
+171_10: no a 60 o e so 7 ya u re 7 ge pe 56 ae. ye so 40 7 ra o x sa
+171_11: 57 qi ee re a pi' po 60 56 40 ro ge 49 g o x? ae y o pa 8 [claro: Dios]

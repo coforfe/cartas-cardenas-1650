@@ -1,0 +1,16 @@
+# Carta 31 (1653), cifra. Imagen 163 (renglones 01-11). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: han llegado las cartas de dos postas y dos de V.E. de 5 y 12 de agosto con buenas nuevas de su salud; agradece los avisos «de lo que ahí se va offreciendo». Tras la cifra, en claro, en el mismo renglón 163_11 y el siguiente: «Dios guarde a V.E. muchos años como desseo. Londres 3 de 8bre 1653»; firma de don Alonso de Cárdenas; «Duque del Infantado».
+# Notas del lector (mismas convenciones que en la carta 28): «8-» = 8 cruzado por raya horizontal; «8» = sin raya; «7» = «ɔ» pegado al signo anterior, copiado aparte; «5ɔ» = 57. El trazo sobre la i es su punto (no se anota). «,,» = dos trazos verticales pequeños detrás de un número (156,, 194,, 141,, 113,, 97,,).
+# - Signos nuevos o dudosos: «3-» en 163_02 = 3 (ʒ) cruzado por una raya; «b-?» en 163_08 = b o t con cruz; «g-» en 163_06 = g con la bajada cruzada por dos rayas; «l?» en 163_08 = letra alta como s larga o l.
+# - Al final de 163_01 «20 i?» como en la carta 30. En 163_03 el último signo («20?») está pegado al borde.
+163_01: 8- pe o na 53 40 20 go 156 ,, 53 8 m pa q 60 ya u ri mi ya u o 20 i?
+163_02: 57 53 et ga pe 40 3- u 56 et ro 7 yu m d go r ra a pe 7 no a re a ra
+163_03: r pe 20 113 23 se 56 a re 60 go 40 a 48 7 s sa po ec 40 8 m 20?
+163_04: o ya se mi po et ro 7 pi at 49 xo 7 9 pi 36 se a re r na u re ge r
+163_05: no a s sa es yo u 194 ,, 7 ga r na 20 ge r 9 yu et ro 7 yu d gi
+163_06: no 7 pe et ra g- 9 pen 141 no a s sa es 168 3 so 49 es o no
+163_07: 49 ga a po ge 60 es rim si ga nu 20 ya yo u 40 8 m u yu et ro
+163_08: ec es b-? 111 g e 23 sa 3 ri na 9 go no m l? ye si 141 ,, pa ec 144 r
+163_09: pon 113 ,, u go es 194 8- 9 57 ec po o 57 et 52 a lu so ga o fu pa
+163_10: 60 rim si ec 97 ,, pon 23 se 8 m 52 u go 7 o 3 mi pe a re 7 60
+163_11: yu m pe a 59 ne pe u 8- [claro: Dios guarde a V.E. muchos años como desseo]

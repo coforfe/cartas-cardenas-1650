@@ -1,0 +1,22 @@
+# Carta 32 (1653), cifra. Imágenes 166 (renglones 01-15) y 167 (01). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (166): ha recibido la carta de V.E. de 9 de [septiem]bre y le deja con mucho cuidado saber que se hallaba achacoso; espera saber en la posta siguiente que goza de buena salud. Tras la cifra (167): «V.E. cuya vida guarde Dios muchos años como desseo. Londres 31 de Ott[ubr]e 1653»; firma de don Alonso de Cárdenas; «Duque del Infantado».
+# Notas del lector (mismas convenciones que en la carta 28): «8-» = 8 cruzado por raya horizontal; «8» = sin raya; «7» = «ɔ» pegado al signo anterior, copiado aparte; «1ɔɔ» = 177, «16ɔ» = 167, «6ɔ» = 67, «5ɔ» = 57, «4ɔ» = 47, «9ɔ» = 97. El trazo sobre la i es su punto (no se anota).
+# - Lo tenue de arriba de 166 y casi todo 167 por debajo de la firma son calco de tinta de la otra hoja (en 167 se ve el texto de 166 entero): no se copian.
+# - Signos y marcas: «2^5» = 2 (ʅ) con un signo como 5 o s volado encima (166_02, 166_06); «55^8» = 8 volado sobre 55 (166_05); «P_?» = figura como «♀» o «P» con raya debajo, seguida de «,,» (166_06, igual que en carta 30); «D» = la D grande subrayada (166_12); «u^+» = u con crucecita encima (166_10); «l?^8-» en 166_14 = trazo alto como s larga o l sin panza con un 8 cruzado volado; «g-» = g con la bajada cruzada; «x» = signo como «x» o «δ»; «p» = p suelta.
+# - 166_14 y 167_01 acaban igual: «8- r .» (8 cruzado por una raya larga, r o v, y punto). En 166_15 «125?» podría ser «1es» y «3?» podría ser «ɔ» (7).
+166_01: 8 2 60 ÷ ac pa 49 9 8 p 8 o ga 23 ga ri na pe 20 o cu 7 ra 45 ec
+166_02: ro pe ga 168 ec s se ga 7 2^5 177 r yo u 60 g- ga 167 pe oan
+166_03: et ra a 59 45 46 a re ic re se 55 pa ec 67 ,, 53 o 9 46 pi x
+166_04: 60 53 ic re a re pon no a 56 lu p u go 52 no 55 60 o 60 ÷ yi
+166_05: pa a o 60 55^8 53 56 o 20 ga si 8- et ye sa a 56 pe 34 es ra
+166_06: go 7 2^5 pi yu ra por pe P_? ,, 7 167 r 60 39 m so a o ga 40 fa
+166_07: no a ga se 7 yu et ra o ga 7 23 so yo 57 mi oc et 60 20 ge
+166_08: 30 so a pe et re ya u ga 141 / ro na a re o ga no o gi mi oc
+166_09: 8- 9 no a oon pe no a ri 54 o u es til ,, po 9 pe pa u o 118
+166_10: et ga son 60 39 m se cu 7 ra san 60 56 pi 7 nu u^+ m 49
+166_11: xo 9 56 yi ec 55 60 8 53 7 9 156 r 56 o cu 7 ra sa a yo u go
+166_12: 66 60 ge 7 et ra 9 es yo no n su ro 60 55 na a pe D r ra a
+166_13: 54 46 so 55 r g- yo si a ec ga 45 u 57 ec po es la 7 ro m l?
+166_14: ne 57 8 x pe ga l?^8- 38 u 45 mi oc pe 97 ,, r 8- r .
+166_15: 8- ec ga 7 125? et pe go 7 47 52 r s so 3? pe fan 9 160 53 56
+167_01: 8 n se ne no 55 60 pe miu 2 20 i 8- r .

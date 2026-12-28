@@ -1,0 +1,43 @@
+# Carta 6 (1650), cifra. Imágenes 033 (renglones 01-15) y 034 (01-16). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (033): acusa recibo, con dos postas, de las cartas de V.E. de 3 y 10 de septiembre y agradece las noticias que le da.
+# Después de la cifra (034_16): «a V.E. g[uard]e Dios los muchos años que deseo. Londres 7 de Oct[ubr]e 1650», firma «Don Alonso de Cárdenas».
+# Notas del lector B:
+# - «b-»: letra alta en lazo como b, cruzada arriba por una raya (033_01); en 033_15 la misma figura pero con el cuerpo abierto, como h con raya («b-?»).
+# - El 9 se hace con bajada en lazo, como g («209», «29», «179»); «ig» se anota así cuando el primer trazo lleva punto (034_10, 034_11).
+# - «41» lleva punto sobre el 1 (034_06, 034_10); se anota como número.
+# - 034_04: sobre el «3» hay una figura pequeña como «H» y sobre el «4» que sigue a «f» una raya con un «3» pequeño encima (como fracción 3/4); se anotan entre corchetes.
+# - 034_08 empieza con «ne» escrito más grande y cursivo y una figura como «p» con lazo y rasgo de abreviatura encima, anotada «OT?p»; la misma figura sale en la carta 7 (040_01, 040_06), así que se toma como signo y no como claro.
+# - 034_12: «ne¨» = ne con dos puntos encima (marca que no está en el protocolo). Debajo del renglón, bajo «q 33», hay un «3» con raya debajo, entre renglones.
+# - 033_01: entre «36» y «33» se ve un trazo fino como guion, probablemente transparencia; no se anota. Los trazos verticales con punto sobre 033_01 son bajadas del claro de encima.
+# - «4*» aparece muchas veces a media línea, sobre todo delante de «le 48» (034_05, 034_11).
+033_01: 4* 3 pe m 18 36 33 3 55,, et b- ne xa de m re 3 61 n
+033_02: so no et 3 mu x m no er L 46 et van 78,, ri to g
+033_03: 38 n ne du m ne ol le 48 43 ni me e 146 / 176 6 na u
+033_04: ri 43 55 re xa di 3 na no 37 de m so u 3 35 pun ne
+033_05: Cap' q 3 38 n 207 el 55 xa di^o? 3 18 37 ne 18 la m 52
+033_06: no 178 lu ni x re e 46 52 45 m re mo e 200 no e ne
+033_07: 36 n la 46' mi x re 4* 3 55,, re ta 45 7 6 m- e 43 ri
+033_08: e ma 7 ra ne 55 xa m- e no re mo e so e so 7 er so
+033_09: 57 35 go? ne du m ne ol q' er x m- mo e so e so. 37
+033_10: 53 47 na u q ta 43 35 pun ne Cap' q dal ne du 18=
+033_11: or xa pa ro te 52 no re 3 35 n L 48 la n ne 18 van
+033_12: ri. e 3 re e so m 35 37 de m so u ne 38 n pon n
+033_13: g 46 ro n 42 35 170 55 x 45 e 38 n pon / 36 n lu e
+033_14: 53 n 55 xa di ar le mi no 4* le 48 ne 35 ir mo e
+033_15: n so e mi 3 ne b-? / 40 mi or di er re lo ni 3 el
+034_01: le 45 m el si mo e L 45 ten 4*
+034_02: 4* ne el mo mi 3 re ni me 55 et gun t 48 tu et xa
+034_03: mo te e g 3 no tos / no ne 3 mu x m no mo e 3 55 18 el
+034_04: so no 4* g xa lo 45 3 [encima: H?] f 4 [encima: raya y 3?] mi al 55 mo e g 47 x ra g
+034_05: re t 46 53 18 36 33 3 55,, ru 209 4* le 48 xa n so 3 f
+034_06: 45 43 re xa lo ni no le 41 L 45 m et to 52 do ne el so
+034_07: 60 m 40 na 4* .
+034_08: ne OT?p 25 18 so e ma m so n mo e 55 43 re ra de 38 mi
+034_09: x m 53 ne 38 55 f lo 45 e 38 n 148 n ne 18 la m 35 mil.
+034_10: 38 n 55 / 36 n re 34 e 38 n 153 el 55 52 x 41 e ne di ar
+034_11: 46 52 45 m re lo m 27 e ne re 52 x ig lo 46 4* le 48
+034_12: 3 f 45 q 33 ne¨ mi m re 36 n x ig di 3 46 29 x m [entre renglones, bajo q 33: 3 con raya debajo]
+034_13: g f ne 20 148 n q 153 178 le m re de 46 e er 3 55
+034_14: 18 la 45 58 xa n so 55 7 er 30 e 35 n 40 ol ne 35 ir
+034_15: mi 3 q y 38 so ne 18 lo 45 ri 17 4* ne 38 55 29 x 46
+034_16: er si ei? ni er no 6 46 na e no 179 4* [claro: a V.E. g[uard]e Dios los muchos años que deseo Londres 7 de Oct[ubr]e 1650]

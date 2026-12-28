@@ -1,0 +1,52 @@
+# Carta 15 (1650), cifra. Imágenes 085 (renglones 01-13) y 086 (01-19). Lector B (subagente Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro (085): «Con la continuación del tiempo contrario para pasar la posta de Flandes ha dos semanas que nos hallamos sin cartas,
+# y yo sintiendo mucho que se me dilaten las nuevas que deseo de la salud de V.E. Ayer con la llegada de la posta de Francia se ha publicado» → cifra.
+# En 086, entre dos bloques de cifra, en claro: «De aquí se ofrece poco que decir a V.E. esta semana, reduciéndose todo» → cifra. Termina en claro:
+# «Dios guarde a V.E. muchos años como deseo. Londres 9 de diciembre 1650», firma Don Alonso de Cárdenas; abajo a la izquierda «el Duque del Infantado».
+# Notas de lectura (mismas convenciones que en las cartas 12 y 14, lector B):
+# - Los renglones pálidos de la cabecera de 085 son tinta transparentada (en espejo) de 086: no se copian.
+# - «4*» = la figura como «8» cruzada por una raya; «8» sin raya se anota 8 (085_08, 086_01).
+# - «3» = la figura grande como «ʒ» o «{», con cola. El 3 pequeño con forma de cifra, suelto: 086_02 («ga 3 se»), 086_15 («pe 3 ga»).
+# - Signos que no están en el protocolo: «b-» = b (o t) con una raya que la cruza (085_01, 085_05; en 085_05 además subrayada);
+#   «X?» = x grande con un trazo largo que baja y otro arriba, distinta de la x corriente (085_09, 086_01, 086_03, 086_17, 086_19);
+#   «tt?» = dos t con una barra común (086_15), quizá la misma figura que la «ff» de la carta 12; «3-?» = 3 pequeño cruzado (085_09);
+#   «^f» = f pequeña con raya escrita encima de un número (086_15 «4500^f», 086_16 «300^f»), como en la carta 14; «u^v» = u con una «v» pequeña encima
+#   (085_10, 086_15; también una «v» sobre el 3 final de 085_08).
+# - «OT?» (085_09, 086_01, 086_11) = raya con un punto encima y otro debajo («÷») pegada al 60, como en las cartas 12 y 14.
+# - «3? 3» en 086_06: dos figuras seguidas; la primera es más pequeña, como «h» con lazo y un punto debajo.
+# - Subrayados: 085_05 («b-»), 085_06 (113 y 177), 086_11 («a g.»). El protocolo no tiene marca para el subrayado; se avisa aquí.
+# - 085_02: hay un 4* volado encima del principio del renglón, sobre «3 se». 086_02: un 4* volado encima de «q?».
+# - «m'», «m» y «ni» delante de «oc» (085_04, 086_07…) pueden ser el mismo signo; se copia como se ve en cada caso.
+# - 086_12 y 086_19: el 4* va justo después de un número tachado; la raya del tachado y la del 4* casi se tocan.
+085_01: [claro: dela posta de Francia se ha publicado] 4* 60 es b- 45 y
+085_02: 3 se si 52 40 32 3 55 gi po 3 23 si 46 so pe et re 46 7
+085_03: pe ya si 7 3 y 16 3 ga. xa e ya 50? pon 23 so nu
+085_04: sa u ga se nu ye sa ni oc pe se re f x 60 3 60 f
+085_05: b- 40 32 3 se 59 es ro 56' til,, 56 pe f 3 nu m u po
+085_06: no e et re 113 x pe se no 53 ne u ge yo u 177
+085_07: se 7 ri ru fe a po 56 pe ya u re 3 ya u re go
+085_08: 60 et ru 32 m se ec 56 u pon go 60,, f 8 m 52 3
+085_09: 60 OT? uc 3 33 la po 60 56 3-? 45 d sa y X? pe 42
+085_10: m u^v 7 4* no a 60 et ro 7 46 u na pe se 7 60 ge
+085_11: 56 ac sin 168 49 et. 25 sa a et ra' u 49 x no a re a
+085_12: ro 7 4* ye so 23 si 46 so 60 et ro 56' m L m nu
+085_13: re ya 55 sa as lu a 193 4* 57 fa 53 ge 7 yi na
+086_01: 3 fan et ga 8 X? y 60 3 60 OT? 56 et ya u m' X? et ro
+086_02: 7 pi at pe 60 180 46 40 32 3 m e 32 3 po q? ga 3 se
+086_03: 41 a ni 3 pon es ya u ga 141 / 4* ye so 40 7 ra 3 X?
+086_04: sa 52 3 uc 53 ri ni 3 re a lo pe 60 ec 83 40 fa a se 59
+086_05: es ro m e 32 3 u 46 ga 4* L
+086_06: [claro: ciendose todo] 4* go pe et no ni 3? 3 23 so 56 lu p u ga m L yu
+086_07: h. so ni oc pe f na 7 ri f go pe m pe e 34 u lo 4* x ec es
+086_08: 60,, u re f pe go 7 118 et. x ec go 7 pe f 173 3 til,, po
+086_09: 7 pon 3 no u pa u go 7 ya u ri po 7 60 et no ne 56 7
+086_10: ri m si a ec 25 se 57. 60 ya se ne 56 3 23 si m ra 49
+086_11: xo es 3 ca 7 ra 47 ec ro. x 3 60 OT? 40 d ga a g. 57 et
+086_12: ru 32 m sa [tachado: 36] 4* L
+086_13: 4* pe p u ga a pa yu d gi na a go 7 pe f ya u ga
+086_14: 141 / 60 59 7 25 so ya 7 40. a pe 7 [tachado: 36] ga 7 60 45 a
+086_15: pa 30 es tt? pe 3 ga a u^v p na u g. ec 60 40 32 3 4500^f
+086_16: [tachado: 30] 7. et na ya a' po 58 go 7 300^f pe 56 u 49 m u
+086_17: ro 7 X? 23 si. 57 X? si so 7 4* x yi ec 55 56 60 es 40 31 u
+086_18: cu a ra po et ra 7 25 so ya 7 m sa es us ri 48 et 39 m u
+086_19: y X? 60 go 7 16 u ga a pe 56 7 yo pi ac [tachado: 37] 4* [claro: Dios g[uard]e a V.E.]
