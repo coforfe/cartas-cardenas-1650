@@ -1,0 +1,12 @@
+{
+ "prueba": 2,
+ "pregunta": "¿La tabla B (resultados/em_B_todas.tsv con las reglas de analisis/clave_desde_em.py, congeladas), sacada solo de 24 cartas no apartadas, lee las cartas apartadas 13 y 26?",
+ "cartas": [13, 26],
+ "medida": "parecido de la prueba 1 entre la lectura de la cifra con la tabla y el descifrado de la época",
+ "umbral": 0.531,
+ "de_donde_sale_el_umbral": "punto medio entre el menor control positivo (validación cruzada: tabla sin las cartas 20, 33 y 37 leyendo esas cartas: 0,865, 0,824, 0,837) y el mayor control negativo (cartas cruzadas 0,151-0,169; tabla barajada 0,237)",
+ "prediccion": "las dos cartas superan 0,531 con la tabla B, y en la carta 13 la tabla B da más parecido que la tabla A (analisis/clave_1650_v2.py)",
+ "refutacion": "ninguna de las dos supera el umbral; una sola por encima, o la tabla A mejor en la 13, es resultado parcial",
+ "orden": "un lector nuevo (subagente que no ve la clave, mismo encargo que los lectores B) transcribe cifra y descifrado de las cartas 13 y 26; después se mide",
+ "aviso": "hasta ahora esas ocho imágenes solo se han visto en miniatura de unos 165 px al hacer el inventario"
+}
