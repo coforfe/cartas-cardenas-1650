@@ -9,7 +9,7 @@
 >   - table A (September to November 1650) reads three letters that were not used to build it, with 89-90 % of their lettering;
 >   - table B (from November 1650 to 1653) reads two letters held out from the start, with 81 %.
 > - **Every letter has its period decipherment** behind it. What is new is the key and the system, not the content.
-> - We have found no earlier reading of these keys. Reported on Cyphersolver (<!-- aviso -->[notice 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
+> - We have found no earlier reading of these keys. Reported on Cyphersolver (<!-- aviso -->[notice 4794](https://github.com/dbourdeau/cyphersolver/issues/4794); reserved earlier in [notice 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
 >   It **still needs** review by an expert.
 
 **Go to:** [What they say](#what-they-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) ·

@@ -297,3 +297,5 @@ comprobarla. Eso permite:
   `comprobar` de las pruebas 1 y 2, ejecutadas en una copia limpia del repositorio, dan los mismos resultados.
 - El renglón de ejemplo de los README (carta 11, renglón 063_02) es la salida literal de la tabla B, cotejada con
   `resultados/lecturas_v1/carta11.txt`.
+- **Publicado el 2026-12-28:** https://github.com/coforfe/cartas-cardenas-1650 . Aviso en Cyphersolver: https://github.com/dbourdeau/cyphersolver/issues/4794
+  (y una línea en el 4743, que enlaza al nuevo).

@@ -9,7 +9,7 @@
 >   - la tabla A (septiembre a noviembre de 1650) lee tres cartas que no se usaron para sacarla, con el 89-90 % de su letra;
 >   - la tabla B (desde noviembre de 1650 hasta 1653) lee dos cartas apartadas desde el principio, con el 81 %.
 > - **Cada carta tiene su descifrado de la época** detrás. Lo nuevo es la clave y el sistema, no el contenido.
-> - No hemos encontrado ninguna lectura anterior de estas claves. Avisado en Cyphersolver (<!-- aviso -->[aviso 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
+> - No hemos encontrado ninguna lectura anterior de estas claves. Avisado en Cyphersolver (<!-- aviso -->[aviso 4794](https://github.com/dbourdeau/cyphersolver/issues/4794); antes, reservada en el [aviso 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
 >   **Falta** que lo revise una persona experta.
 
 **Ir a:** [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
