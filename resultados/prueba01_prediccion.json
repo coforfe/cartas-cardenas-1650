@@ -1,0 +1,12 @@
+{
+ "prueba": 1,
+ "pregunta": "¿La clave de 1650 versión 2 (analisis/clave_1650_v2.py, congelada) lee cartas de 1650 que no se usaron para sacarla?",
+ "cartas": [3, 4, 5],
+ "medida": "parecido (difflib ratio, ortografía normalizada) entre la lectura de la cifra con la clave y el descifrado de la época",
+ "umbral": 0.688,
+ "de_donde_sale_el_umbral": "punto medio entre el control positivo (carta 1 con la clave sacada solo de la carta 2: 0,893) y el mayor control negativo (clave barajada: 0,482; cartas cruzadas: 0,197 y 0,185)",
+ "prediccion": "las tres cartas superan 0,688",
+ "refutacion": "dos o más cartas por debajo del umbral; una sola por debajo es resultado parcial",
+ "orden": "se transcribe la cifra, se escribe la lectura, y solo después se transcribe el descifrado y se mide",
+ "aviso": "las imágenes de las cartas 3-5 solo se han visto en miniatura (inventario); el lector es el mismo que sacó la clave (Claude)"
+}
