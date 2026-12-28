@@ -1,0 +1,16 @@
+{
+ "prueba": 2,
+ "seed": 20370002,
+ "control_positivo_validacion_cruzada": {
+  "20": 0.865,
+  "33": 0.824,
+  "37": 0.837
+ },
+ "control_negativo_cruzado": [
+  0.169,
+  0.158,
+  0.151
+ ],
+ "control_negativo_barajado_max": 0.237,
+ "umbral": 0.531
+}

@@ -37,8 +37,12 @@ def archivo(c, tipo):
     return None
 
 
+IGUALES = {"4*": "8-"}   # en la tabla B unos lectores anotan «4*» y otros «8-» para el mismo 8 cruzado (no hay 8- en la tabla A)
+
+
 def base(s):
-    return re.sub(r"(=|\^\w|'|\.|,,|,|\?)+$", "", s)
+    s = re.sub(r"(=|\^\w|'|\.|,,|,|\?|//|/)+$", "", s)
+    return IGUALES.get(s, s)
 
 
 def signos(p):
