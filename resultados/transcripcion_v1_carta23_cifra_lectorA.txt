@@ -1,0 +1,18 @@
+# Carta 23 (Londres, 1-VIII-1653), cifra. Imagen 128, renglones 01-14. Lector A (Claude), 2026-12-28, protocolo v1. No se corrige.
+# Antes de la cifra, en claro: «Acaba de llegar el ordinario de esta semana y yo de recibir dos de V.E. de 10 y 22 de junio, en que V.E. se sirve
+# de favorecerme con la continuacion de las buenas nuevas de su salud, por que b[eso] a V.E. l[as] m[anos] muchas veces».
+# Nota: «8-» es un 8 precedido o cruzado por una raya corta (–8); «60÷» lleva dos puntos y raya a la derecha; «2^s» lleva una s volada.
+128_01: 8 yo no 8 m d pe L 60÷ 60 se 36 si u o roi no a et re no u' m d 8-
+128_02: go 7 pi yu ra por pe oan ae pa a 49 9 d sa 30 ca por v no a 59 145 ee 60
+128_03: na pa pi o 40 d ga a g et 3 si 8 ee ga u lo g zt? 45 fo u et ga n ga 60
+128_04: y L 60 49 et d sa a tal go et ga as ru sa ec 60 56 yo si a go 7 pe et
+128_05: re 113 8- ye so g pe L e 30 7 ya u re r 56 pe 56 o ga 168 re a lo 40
+128_06: u ra 58 7 ye xa pe 60 [tachado: 40] o 60÷ 40 fa a ri sa po ga nu m u pa
+128_07: go yo 57 d ge o 45 9 50 sa a 9 56 no a re a ra sa a no a go sa y
+128_08: 8 so d ge 57 a 8 d gi la u go 7 o 8 50 112 pe 56 7 ye sa pa 60,, f
+128_09: 56 si L 57 m l? 3 gu p 2^s pe ro o nu m u po 53 ge 7 60 pa 56 o
+128_10: 60 se nu u' p u 55 53 o ga 7 o u 45 x 8- 9 40 ne 58 7 ye xo 58 et
+128_11: re ye a 55 47 ee ro 8 m u na 53 o XX 7 lu y la u 60 go 7 ben et 53
+128_12: 55 na sa a 49 xo n su ro pe et re til,, po 8- es 161 53 o na 30 pe
+128_13: ro a 3 gu p u es 59 fo 52 es fen 41 ee re a pi po 56 40 fa o 23 gina
+128_14: po pi at 40 as to pe 98 8. [claro: Dios g[uard]e a V.E. muchos a[ños] como deseo. Londres 1° de Ag[os]to 1653]

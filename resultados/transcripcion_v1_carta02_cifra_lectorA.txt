@@ -1,0 +1,30 @@
+# Carta 2 (Londres, 9-IX-1650; cubierta del 7-IX), cifra. Imágenes 008 (renglones de cifra del 01 al 06) y 009.
+# Lector A (Claude), 2026-12-28, protocolo v1. No se corrige: las decisiones van en una versión de consenso aparte.
+# Antes de la cifra, en claro (008): «Aunque al partir de este correo no han parecido las cartas de esta semana… para obligar a la Paz a los que la embarazan».
+008_01: 4* el 33 n 207 el ne 18. 75 ne el so no. 74 re xa m4? e re e 52 no
+008_02: n ne 55 er 4* 43 re 36 n na' 2ot? ne 35 tu. x m si ne ru 26 ri'?
+008_03: ne e si mo e et ma n 52 33 ne 38 n mu 18 la ro n g 46 ro n
+008_04: q ne 55 po mo e 52 42 x 3 55,, ri' e t 46 xe e mi' 3. xa e la ra no
+008_05: el so re ta 40 3 ur 3 t 53 so e ir 61 47 f ro 74 el et ne
+008_06: 3 lo 47 m te 38 n g 37 x 33 n 55 te L 49? 60 et f m mi' 40 47
+009_01: ne fal g 136 mil' et ne 35 rog / ne dol? no e ne 7 x 42
+009_02: 3 ur g 37 x 33 ne dil at 55 / 18 3 ur 55 36 mo m so 48
+009_03: e et xi 38 43 la 46 me 36 3 lo 47 x 48 e 42 so ig? lo mo
+009_04: 35 n ma m so n 55 7 x 42 ar ne 38 n mul n 42 163 / n
+009_05: ne 176 el 177 ti 4* le 48 55 na 48 e re mo e f / n 55 et
+009_06: mo m= x f ta fo? m' ne fal lu ro ne da 60 ne ti mu di x
+009_07: m so 177 38 n la u 46 n 61 m q so n g 163 n 46 37 32
+009_08: f ro n 55 si e 33 er ti' ma ra 4* q mi^o me e 55 35 n xa e 46
+009_09: si 42 no lo m re m ma ri so n ne gi? n mo e ta 37 L 40
+009_10: e si n g re le m 61 q mi fat el so no 4* q 3. ur 55 re 3 mu
+009_11: mi f 39 x 33 3 lo qi? m 36 n er 85 38 n ir 93 n 55 lo mi ar
+009_12: 46 ru 18 so m ne el' si 3 si e so no mo e 48 ig? le m et g 46 di
+009_13: 36 32 f ta n x re e mi at 55 52 x qi? ur. D? g mo e L 45 7 x
+009_14: 42 m at ne 46 fo. ne 35 n gos n g 36 q ne 40 mi' or el,? 40 na
+009_15: da n 53 177 bi ig? le m'm? 38 lo m 55 74 re xa m4? e ne [tachado: ta] da 42
+009_16: ma' no n mo e 38 n 72 ru me ro n g g 48 n le 45 28 m 54 40
+009_17: 43 46 177 e er 40 na la 46 mi er no 36 n 55 tin n ne de e
+009_18: ru y 47 m 36 n ru ne ra si e mi or g 7 6 f 36 e mi 3 4*
+009_19: 4* ne 35 n ne ta n mo ra n ne lo m 3 ma 43 re f y 46 me mo
+009_20: ra 176 55 ne mi m 3 vin? 75 18 so e no lot n ne el mo
+009_21: mi 3 g 10^1? n ne poz? g ne 6 m 35 e na 4* [claro: Dios g[uar]de a V[uestra] E[xcelencia] muchos años como deseo. Londres 9 de sett[iembr]e 1650]

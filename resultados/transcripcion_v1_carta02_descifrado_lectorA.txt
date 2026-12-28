@@ -1,0 +1,39 @@
+# Carta 2 (Londres, 9-IX-1650), descifrado de la época, otra mano. Imágenes 010 y 011.
+# Lector A (Claude), 2026-12-28, protocolo v1. Lectura de corrido sobre la imagen entera, sin cotejar letra a letra: NO VERIFICADA en lo marcado.
+# Hay manchas de tinta (borrones oscuros) que tapan partes de muchas palabras; se leen por el contexto y se marcan [?] cuando se duda.
+010_01: Estos señores del Consejo de Estado, como se hallan
+010_02: sentidos de que en España no se les da satisfacion
+010_03: de la muerte de su Residente con el castigo
+010_04: de los culpados [¿?], y de que yo continue
+010_05: aqui sin licencia, han passado esta semana
+010_06: a un acto tan injurioso como es el de abrir-
+010_07: me los pliegos que me trajo el ordinario
+010_08: de Flandes, y particularmente el de la Secre-
+010_09: taria de Estado, donde venia un pliego de
+010_10: Su Mag[esta]d, al qual aunque le cortaron el hilo
+010_11: no parece le abrieron, ni tampoco las cartas
+010_12: que venian de los ministros, ni otras de
+010_13: particulares para mi. Pero quedaronse con
+010_14: algunas que el Correo mayor de Flandes
+010_15: puso debajo de mi cubierta para los
+010_16: padres Jesuitas y otros religiosos que
+010_17: tengo en mi casa[?], y dicen que los
+010_18: han retenido por ser cartas de catolicos
+010_19: con malignantes y de perjuicio al Estado,
+010_20: y aunque se acudio luego a ponerles en
+010_21: consideracion los inconvenientes que
+011_01: podian resultar de este attentado con
+011_02: romper el privilegio mas esencial
+011_03: que tiene un Embaxador, y contravenir
+011_04: el derecho de las gentes y ley de nacio-
+011_05: nes, nada basto para impedirlo, por-
+011_06: que como se hallan desvanecidos
+011_07: con los buenos successos y prosperas
+011_08: fortunas no reparan en nada,
+011_09: pareciendoles que todos deben suffrir-
+011_10: les sus desatenciones y violencias.
+011_11: De las demas cosas de por aca no se
+011_12: offrece cosa particular que decir
+011_13: a V[uestra] E[xcelencia], faltando cartas de Escocia y
+011_14: avisos de Portugal y de Irlanda.
+011_15: D[io]s guarde [abreviado; rúbrica]

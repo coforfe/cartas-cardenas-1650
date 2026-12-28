@@ -1,0 +1,43 @@
+# Alineación v1 de la carta 2 (Londres, 9-IX-1650): cifra (lector A) leída con analisis/clave_trabajo.py, clave de TRABAJO.
+# La clave se ha sacado de esta misma carta mirando el descifrado de la época: que la lea no prueba nada. La prueba será
+# cerrar la clave con otras cartas no apartadas, sellarla y leer las cartas 13 y 26 (apartadas en d88b902).
+# Recuento: 562 signos, 552 con valor (98 %). Por origen del valor: 249 sueltos, 180 sílabas por fila, 90 números por fila, 33 palabras.
+# Signos sin valor: L (3), t (2), po, fat, bi, m'm, 10^1. «·» = signo sin valor propio (4* y /: separadores o nulos).
+#
+# Choques (el mismo signo pide dos valores, o el valor no encaja). Pueden ser errores de transcripción o del secretario:
+#   33   = go en cuatro lugares (castigo, pliego, tengo, luego) pero «es 33 s» es «estos»
+#   75   = «consejo» en 008_01, pero en 009_20 «75 18 ta n do» es «faltando» (75 = fa)
+#   L    = t en «trajo» y «contra», pero g en «malignantes»
+#   t    = li en «licencia», c en «acto»
+#   fo   = yo en «mayor», pero «de re fo» es «derecho»
+#   42   = ni por la fila de los números, pero «conti-42-e» es «continue» (haría falta 44 = nu)
+#   61 m q so n = «ju r y ta s», donde el descifrado pone «Jesuitas»
+#   136 y 176 = «particular» los dos (un homófono es posible)
+#
+008_01: · es go s señor es de l consejo de es ta do como se ha lla n se n ti do
+008_02: s de que en · no se le s da satisfacion de la mu e r te de su fe si
+008_03: de n te co n el ca s ti go de lo s cu l pa so s y re so s
+008_04: y de que <po> co n ti ni e a que si n <t> re ce n ci a ha n pa sa do
+008_05: es ta se ma na a un a <t> to ta n in ju ri o so como es el de
+008_06: a po ri r me lo s y li e go s que me <L> ru jo el o r ci na ri
+009_01: de flandes y particular mente el de la secretaria · de estado do n de v e ni
+009_02: a un y li e go de su magestad al que · l a un que le co r ta ro
+009_03: n el hi lo no pa re ce le a po ri e ro n ni ta m po co
+009_04: la s ca r ta s que v e ni an de lo s ministro s ni otra · s
+009_05: de particular es para mi · pe ro que da ro n se co n o · s que el
+009_06: co r e o ma yo r de flandes pu so de ba jo de mi cu bi e
+009_07: r ta para lo s pa d re s ju r y ta s y otra s re li gi
+009_08: o so s que te n go en mi ca sa · y ci ce n que la s ha n re
+009_09: te ni do po r se r ca si ta s de catolico s co n ma li <L> na
+009_10: n te s y se pe r ju y ci <fat> es ta do · y a un que se a cu
+009_11: ci o lu e go a po ne r le s en consideracion lo s in conveniente s que po ci an
+009_12: re su l ta r de es te a te n ta do co n ro m pe r el y re bi
+009_13: le gi o ma s e se n ci al que ti e ne un embaxador y co n <L> ra v e
+009_14: ni r al de re yo de la s gente s y le y de na ci on es na da
+009_15: ba s to para <bi> m pe <m'm?> lo po r que como se ha lla n de ba ni
+009_16: ca do s co n lo s buenos su ce so s y y ro s pe ra fo r tu na
+009_17: no re para n en na da pa re ci en do le s que todos s de be n
+009_18: su f ri r le s su de sa te n ci on y v i o le n ci a ·
+009_19: · de la s de ma s co sa s de po r a ca no se o f re ce co
+009_20: sa particular que de ci r a v.e. consejo l ta n do carta s de es co
+009_21: ci a y <10^1?> s de portugal y de i r la n da ·

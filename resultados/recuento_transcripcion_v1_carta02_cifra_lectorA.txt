@@ -1,0 +1,50 @@
+Recuento descriptivo de transcripcion_v1_carta02_cifra_lectorA.txt frente a transcripcion_v1_carta02_descifrado_lectorA.txt
+
+signos de cifra: 576; formas base distintas: 121
+por clase: figura 16, letra 147, número 159, sílaba 254
+descifrado: 252 palabras, unas 448 sílabas (grupos vocálicos)
+
+formas más frecuentes:
+  n	43
+  ne	34
+  e	32
+  m	22
+  55	17
+  3	16
+  g	14
+  mi	13
+  mo	13
+  so	13
+  x	13
+  46	12
+  re	11
+  el	10
+  no	10
+  36	9
+  f	9
+  38	8
+  4*	8
+  42	8
+  lo	8
+  si	8
+  35	7
+  40	7
+  et	7
+  33	6
+  48	6
+  ma	6
+  q	6
+  ro	6
+  18	5
+  47	5
+  er	5
+  la	5
+  le	5
+  na	5
+  ra	5
+  ru	5
+  ta	5
+  ur	5
+
+trigramas repetidos (3 o más veces):
+  7 x 42	3

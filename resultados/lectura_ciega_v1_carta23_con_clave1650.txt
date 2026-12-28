@@ -1,0 +1,17 @@
+# Carta 23 (1653) leída a ciegas con la clave de trabajo de 1650 (analisis/clave_trabajo.py, SHA-256 014a6e74…), ANTES de mirar su descifrado (img 129).
+# Resultado: no sale castellano. Muchos signos sin valor (pa pe pi po, ga ge gi go gu, sa, ye ya yo, 56, 8, 60÷…) y lo que tiene valor no forma palabras.
+# Inferido: en 1653 Cárdenas usa otra tabla. Las cartas 19-37 (1653) necesitan su propia clave; la de 1650 solo se prueba en cartas de 1650.
+128_01: <8> <yo> do <8> r <d> <pe> <L> <60÷> jo <se> le te d <o> <roi> do <a> el se do d r <d> <8->
+128_02: <go> v <pi> <yu> sa <por> <pe> <oan> <ae> <pa> <a> ru <9> <d> <sa> ga <ca> <por> <v> do <a> ji <145> <ee> jo
+128_03: da <pa> <pi> <o> na <d> <ga> <a> y el a te <8> <ee> <ga> d po y <zt?> ra yo d el <ga> s <ga> jo
+128_04: f <L> jo ru el <d> <sa> <a> <tal> <go> el <ga> <as> su <sa> <ec> jo <56> <yo> te <a> <go> v <pe> el
+128_05: se <113> <8-> <ye> ta y <pe> <L> n ga v <ya> d se <r> <56> <pe> <56> <o> <ga> <168> se <a> po na
+128_06: d sa je v <ye> ha <pe> jo <o> <60÷> na <fa> <a> si <sa> <po> <ga> du r d <pa>
+128_07: <go> <yo> ja <d> <ge> <o> ra <9> ta <sa> <a> <9> <56> do <a> se <a> sa <sa> <a> do <a> <go> <sa> f
+128_08: <8> ta <d> <ge> ja <a> <8> <d> catolico pa d <go> v <o> <8> ta <112> <pe> <56> v <ye> <sa> <pa> jo o
+128_09: <56> te <L> ja r <l?> a <gu> <p> <2^s> <pe> so <o> du r d <po> to <ge> v jo <pa> <56> <o>
+128_10: jo <se> du d <p> d que to <o> <ga> v <o> d ra e <8-> <9> na de je v <ye> ho je el
+128_11: se <ye> <a> que ri <ee> so <8> r d da to <o> <XX> v pu f pa d jo <go> v <ben> el to
+128_12: que da <sa> <a> ru ho s <su> so <pe> el se <til,,> <po> <8-> <es> <161> to <o> da ga <pe>
+128_13: so <a> a <gu> <p> d <es> ji yo ti <es> <fen> ne <ee> se <a> <pi> <po> <56> na <fa> <o> <23> <gina>
+128_14: <po> <pi> al na <as> mo <pe> <98> <8.>
