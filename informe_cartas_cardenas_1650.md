@@ -20,7 +20,17 @@ Visor: https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939367
 - **Protocolo de transcripción v1:** `analisis/protocolo_transcripcion.md`.
 - **Carta 2 transcrita por el lector A (Claude):** cifra (imágenes 8-9, 27 renglones, 576 signos) y descifrado de la época
   (imágenes 10-11), en `resultados/transcripcion_v1_carta02_*_lectorA.txt`. Es una sola lectura, sin segundo lector.
-- **Ninguna prueba hecha.**
+- **Ninguna prueba hecha.** (Superado: ver abajo.)
+
+**Estado al cierre del 2026-12-28 (comprobado):**
+- Las 36 cartas con cifra están transcritas, cifra y descifrado de la época: las 1-5 por el lector A (Claude) y las demás por
+  lectores B (subagentes que no veían la clave), las 13 y 26 por un lector nuevo cuando la tabla B ya estaba sellada. La 36 va en claro.
+- **Dos tablas:** la A (cartas 1-10, 7-IX a 4-XI-1650) y la B (cartas 11-37, desde el 11-XI-1650 hasta 1653).
+- **Las dos están probadas fuera de muestra:** prueba 1 (tabla A, cartas 3-5: 0,89) y prueba 2 (tabla B, cartas apartadas 13 y 26:
+  0,81 y 0,81; umbral 0,531).
+- Todas las cartas leídas con su tabla, en `resultados/lecturas_v1/` y `resultados/lecturas_v1_resumen.tsv` (parecido 0,77-0,95).
+- Cada carta tiene una sola lectura de la cifra: falta un segundo lector y una versión de consenso. La lectura es del sistema, no
+  del texto: los descifrados de la época ya dan el texto.
 
 ## Las cartas (comprobado en el visor, salvo lo marcado)
 
@@ -186,7 +196,46 @@ sellada: no se escribió antes cuánto tenía que salir.
 - **Control independiente, que no es una prueba sellada:** las cartas 6, 7 y 9 copiadas por el lector B, que no vio la clave, dan
   0,82, 0,81 y 0,88 con la misma clave.
 
+### Prueba 2 · La tabla B lee las cartas apartadas 13 y 26 (2026-12-28)
+
+- **Scripts:** `analisis/prueba_tabla_b.py` (fases `calibrar` y `comprobar`), `analisis/clave_desde_em.py` (reglas de la clave),
+  `analisis/alinear_em.py` (tabla).
+- **Semilla:** 20370002.
+- **Orden:** tabla B sacada con el alineador de 24 cartas no apartadas (`resultados/em_B_todas.tsv`) → calibración por validación
+  cruzada → predicción sellada (commit local `915d224`) → un lector nuevo, sin la clave, transcribe las cartas 13 y 26 (`2c899a0`) →
+  comprobar.
+- **Resultados:** `resultados/prueba02_calibracion.json`, `resultados/prueba02_resultado.json`.
+- **Predicción sellada:** `resultados/prueba02_prediccion.json` (SHA-256 `31f5fbf5…69fb3`).
+
+**Antes de mirar.**
+- Control positivo: la tabla sacada sin las cartas 20, 33 y 37 lee esas cartas con 0,865, 0,824 y 0,837.
+- Controles negativos: cartas cruzadas, 0,151-0,169; tabla barajada, como mucho 0,237.
+- Umbral: 0,531, el punto medio.
+- Predicción: las dos cartas superan el umbral con la tabla B, y en la 13 la tabla B mejora a la tabla A.
+- Refutación: ninguna de las dos lo supera.
+
+**Resultado (comprobado):** carta 13, 0,810; carta 26, 0,805; la carta 13 con la tabla A da 0,191. **Confirmada.**
+- La tabla B es la de las dos cartas apartadas, de noviembre de 1650 y de agosto de 1653.
+- La carta 13 confirma la fecha del cambio: el 25-XI-1650 ya se usa la tabla B.
+
+**Límite.**
+- Una sola lectura de la cifra por carta. El lector de las apartadas vio por descuido las 8 líneas de cabecera de un archivo de otro
+  lector, que solo describen la notación.
+- El parecido mide la letra, no el sentido. Como en la prueba 1, el 19 % que falta mezcla errores de copia, signos dudosos y
+  diferencias de ortografía.
+- La tabla B tiene 226 signos con valor. Los de pocos casos, sobre todo los nomencladores de 100 a 199, son menos seguros.
+
 ## Hallazgo: la tabla cambió en noviembre de 1650 (2026-12-28)
+
+**Fecha cerrada después (comprobado):** la carta 10 (4-XI-1650) se lee con la tabla A (0,87) y la 11 (11-XI-1650) no (0,17). Con la
+tabla B, la 11 da 0,87. El cambio cae entre el 4 y el 11 de noviembre de 1650.
+
+**Tabla B (inferido de `resultados/em_B_todas.tsv`):**
+- Es de la misma familia que la A: las sílabas escritas cambian la consonante y conservan la vocal (p→d, g→l, l→g, r→t, s→r, y→p,
+  m/n/x→c).
+- Los números van en filas de cinco: 30-34 b, 35-39 f, 45-49 m, 50-54 n, 55-59 s.
+- Hay un nomenclátor de números de 100 a 199 (guerra, ingleses, puerto, Portugal, reino, República, tiempo…).
+- El 8 cruzado («8-», que algún lector anota «4*») es un signo sin valor que abre y cierra pasajes.
 
 Las cartas 12 (18-XI-1650) y 16 (16-XII-1650), copiadas por el lector B, no se leen con la clave de 1650: dan 0,08 y 0,06 de parecido.
 Usan las mismas sílabas que la carta 23, de 1653 (`pe`, `ga`, `yo`, `pa`, 56, 60, 8).
@@ -216,7 +265,7 @@ comprobarla. Eso permite:
 4. Si la tabla de 1653 está muy cerca de la de 1687, puede ayudar a cerrar los signos dudosos de la lectura de 1687. Eso se haría
    desde el hilo de 1687, no desde aquí.
 
-## Plan de trabajo (propuesto, sin empezar)
+## Plan de trabajo (hecho hasta el punto 5, 2026-12-28)
 
 1. **Descargas:** hechas (198 imágenes, 2026-12-28).
 2. **Apartar antes de mirar.** Se propone apartar dos cartas enteras, una de cada tanda, y dejarlo escrito y sellado antes de
@@ -229,9 +278,6 @@ comprobarla. Eso permite:
 6. **Comparar** con las tablas de la serie (punto 2 del apartado anterior).
 7. Escribir la edición comentada en español y en inglés, si se publica.
 
-## Pruebas
-
-Ninguna todavía.
 
 ## Procedencia y derechos
 

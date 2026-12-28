@@ -1,0 +1,12 @@
+{
+ "prueba": 2,
+ "parecido_tabla_B": {
+  "13": 0.81,
+  "26": 0.805
+ },
+ "carta13_con_tabla_A": 0.191,
+ "umbral": 0.531,
+ "pasan": 2,
+ "B_mejor_que_A_en_13": true,
+ "veredicto": "confirmada"
+}
