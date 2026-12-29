@@ -48,7 +48,8 @@ decipherment (view 66). Ministerio de Cultura. Archivo Histórico de la Nobleza,
 
 ### What we do not know
 
-- The nomenclator words that occur only a few times: the aligner gives some of them in pieces (161 = «ortug», 162 = «ugues»).
+- The nomenclator words that occur only a few times. The aligner gave some of them in pieces (161 = «ortug»); 14 were joined as an
+  edition (`resultados/tabla_b_v2_palabras.tsv`), but other rare ones may still be split (160 = «port»).
 - Whether the period decipherer made mistakes or left things out: we have not compared it letter by letter.
 - Whether these tables are related to those of London 1624 and 1687, in the same series: we have not measured it.
 
@@ -112,7 +113,7 @@ en diciembre.
 
 ## The key and the cipher system
 
-The embassy used two tables of the same family: table A until 4 November 1650 and table B from 11 November. In both, a written syllable changes its consonant and keeps its vowel, two-digit numbers go in rows of five, and there is a nomenclator of words and signs with no value. What follows is written by `analisis/clave_en_readme.py` from the frozen tables; it is not edited by hand. A «·» in the table stands for «any vowel».
+The embassy used two tables of the same family: table A until 4 November 1650 and table B from 11 November. In both, a written syllable changes its consonant and keeps its vowel, two-digit numbers go in rows of five, and there is a nomenclator of words and signs with no value. What follows is written by `analisis/clave_en_readme_v2.py` from the sealed tables and their later editions; it is not edited by hand. A «·» in the table stands for «any vowel».
 
 #### Table A: 7 September to 4 November 1650 (letters 1-10)
 
@@ -148,15 +149,15 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
 | 50-54 | ta te ti to tu |
 | 57-61 | ja je ji jo ju |
 
-**Single letters, numbers and signs**: `3` a · `6` i · `7` v · `18` l · `19` m · `43` no · `55` que · `60` jo · `98` lo · `e` n · `f` o · `g` y · `ig` m · `m` r · `m4` lla · `m=` rr · `n` s · `q` y · `t` c · `u` d · `van` rey · `x` e · `y` f
+**Single letters, numbers and signs**: `2` n · `3` a · `4` s · `6` i · `7` v · `18` l · `19` m · `43` no · `55` que · `60` jo · `98` lo · `e` n · `f` o · `g` y · `ig` m · `m` r · `m4` lla · `m=` rr · `n` s · `q` y · `t` c · `u` d · `van` rey · `x` e · `y` f
 
-**Syllables that do not follow their row**: `da` ba · `de` be · `fe` che · `fo` yo · `lo` po · `po` yo · `qi` ne · `si` te · `so` ta · `ti` mi · `xe` ce
+**Syllables that do not follow their row**: `da` ba · `de` be · `fe` che · `fo` yo · `lo` po · `pe` ye · `po` yo · `qi` ne · `si` te · `so` ta · `ti` mi · `xe` ce
 
 **Nomenclator: words with a sign of their own**: `10` aviso · `70` bien · `72` buenos · `74` como · `75` consejo · `85` consideracion · `93` conveniente · `124` ellos · `135` hecho · `136` particular · `144` mucho · `163` otra · `176` particular · `177` para · `192` resolucion · `207` señor · `2ot` satisfacion · `D` ingles · `dil` su magestad · `dol` estado · `fal` flandes · `fil` francia · `fol` frances · `gi` catolico · `go` ciudad · `gos` gente · `gu` guerra · `gus` guerra · `lot` carta · `mil` mente · `mol` medio · `mul` ministro · `pol` portugal · `poz` portugal · `rog` secretaria · `t-` aquello · `ten` tiempo · `tin` todos · `tos` trata · `vin` v.e.
 
 **Signs with no value** (nulls or punctuation): `/` · `4*`
 
-*Table A was closed and sealed before test 1. Word equivalents with few cases are less certain.*
+*Table A was closed and sealed before test 1. Later, as an edition, pe = ye, 2 = n and 4 = s were added: three values of Cyphersolver's K2 key (`albornoz1648`) that raise the match slightly (`resultados/edicion_tabla_a_v3.txt`). Word equivalents with few cases are less certain.*
 
 #### Table B: 11 November 1650 to December 1653 (letters 11-37)
 
@@ -194,11 +195,11 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
 
 **Syllables that do not follow their row**: `ma` ma · `me` em · `qi` e
 
-**Nomenclator: words with a sign of their own**: `67` buena · `83` spana · `84` anol · `98` stado · `108` genl · `109` guera · `111` c · `112` guera · `118` ngles · `142` medio · `143` inis · `144` nego · `147` sario · `150` nabio · `157` ange · `160` port · `161` ortug · `162` ugues · `167` robi · `168` paz · `169` per · `170` puert · `173` rey · `174` reyno · `177` repca · `180` sum · `193` tiemp · `194` todo · `196` mbien · `201` e · `611` ta · `20-` ando · `37-` acer · `3^8-` tres · `4^+` uatro · `9-` como · `D` rmada · `bi` trata · `bl` trata · `dan` landa · `g-` como · `oan` olan · `oon` orden · `pun` araqu · `ral` resol · `san` sobre · `sen` serbo · `son` isfac · `til` trata · `tu` trata
+**Nomenclator: words with a sign of their own**: `67` buena · `83` spana · `84` anol · `98` stado · `108` genl · `109` guera · `111` c · `112` guera · `113` go · `118` ingles · `141` mento · `142` medio · `143` ministro · `144` negocio · `145` acion · `147` sario · `150` nabio · `156` tro · `157` ange · `160` port · `161` portugues · `162` portugues · `167` probincia · `168` paz · `169` per · `170` puert · `173` rey · `174` reyno · `177` repca · `180` sumagd · `193` tpo · `194` todo · `196` tambien · `201` e · `611` trata · `20-` ando · `37-` acer · `3^8-` tres · `4^+` uatro · `9-` como · `D` rmada · `bi` trata · `bl` trata · `dan` landa · `g-` como · `oan` olan · `oon` orden · `pun` araqu · `ral` resol · `san` sobre · `sen` serbo · `son` isfac · `til` trata · `tu` trata
 
 **Signs with no value** (nulls or punctuation): `4` · `6` · `8-` · `∧`
 
-*Table B values are given as the aligner produced them. Some are pieces of words (161 = «ortug», 162 = «ugues»), because the aligner shares the letters of one word among neighbouring signs; the period decipherment reads «portugueses» (the Portuguese). Only signs seen at least twice, whose leading value wins in 35 % of cases or more, are listed.*
+*Table B is the sealed one (`resultados/em_B_todas.tsv`, used in test 2) with a later edition: the aligner had spread some nomenclator words across neighbouring signs (161 = «ortug», with the p on the sign before), and the 14 that raise the match with the period decipherment were joined (`resultados/tabla_b_v2_palabras.tsv`, `resultados/edicion_tabla_b_v2.txt`). Other rare signs may still give pieces (for example, 160 = «port»). Two values depend on the sign before: 169 after 120^+ reads «r» («per»), and ro after ro adds nothing. Only signs seen at least twice, whose leading value wins in 35 % of cases or more, are listed.*
 
 <!-- /clave -->
 
@@ -208,8 +209,9 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
 
 - Cyphersolver has recorded these letters as [`cardenas1650`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) and repeated the 36 similarity figures with its own script.
 - In doing so it saw that **table A is the K2 key of [`albornoz1648`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/albornoz1648)**, which Brice Dudout rebuilt in October from a 1649 paper
-  for the embassy in Rome. According to Cyphersolver, 81 of the 91 signs the two share are the same, and K2 unchanged gives 0.76 to 0.86
-  on our letters 1 to 10 (NOT VERIFIED here).
+  for the embassy in Rome. 81 of the 91 signs the two share are the same (checked here with the K2 column of their `key_A.tsv`, which joins K2
+  and its K2b additions, treating u/v and i/j as equal; 5 more differ only by b for v: da, de, di, do, du). That K2 unchanged gives 0.76
+  to 0.86 on our letters 1 to 10 is Cyphersolver's figure (NOT VERIFIED here).
 - The two reconstructions were made separately, so they confirm each other. They also show that London and Rome used the same cipher
   until November 1650 (inferred by Cyphersolver).
 - **Table B is new:** we know of no earlier reading of it.
@@ -271,7 +273,7 @@ The programs only read the transcriptions of these letters. The photos are not i
 python3 -I analisis/prueba_cotejo.py . comprobar
 python3 -I analisis/prueba_tabla_b.py . comprobar
 python3 -I analisis/leer_todas.py .
-python3 -I analisis/clave_en_readme.py .
+python3 -I analisis/clave_en_readme_v2.py .
 ```
 
 ## Licence and credits

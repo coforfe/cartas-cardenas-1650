@@ -48,7 +48,8 @@ recortado.*
 
 ### Lo que no sabemos
 
-- Las palabras del nomenclátor que salen pocas veces: el alineador da algunas en trozos (161 = «ortug», 162 = «ugues»).
+- Las palabras del nomenclátor que salen pocas veces. El alineador daba algunas en trozos (161 = «ortug»); se juntaron 14 como edición
+  (`resultados/tabla_b_v2_palabras.tsv`), pero otras raras pueden seguir partidas (160 = «port»).
 - Si el descifrador de la época se equivocó u omitió algo: no lo hemos comparado letra a letra.
 - Si estas tablas son parientes de las de Londres de 1624 y 1687, de la misma serie: no lo hemos medido.
 
@@ -111,7 +112,7 @@ the peace talks, the Spanish silver seized by English ships and Cromwell's gover
 
 ## La clave y el sistema de cifrado
 
-La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650, la A; desde el 11 de noviembre, la B. En las dos, la sílaba escrita cambia la consonante y conserva la vocal, los números de dos cifras van en filas de cinco y hay un nomenclátor de palabras y signos sin valor. Lo que sigue lo escribe `analisis/clave_en_readme.py` desde las tablas congeladas; no se corrige a mano. Un «·» en la tabla quiere decir «cualquier vocal».
+La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650, la A; desde el 11 de noviembre, la B. En las dos, la sílaba escrita cambia la consonante y conserva la vocal, los números de dos cifras van en filas de cinco y hay un nomenclátor de palabras y signos sin valor. Lo que sigue lo escribe `analisis/clave_en_readme_v2.py` desde las tablas selladas y sus ediciones posteriores; no se corrige a mano. Un «·» en la tabla quiere decir «cualquier vocal».
 
 #### Tabla A: del 7 de septiembre al 4 de noviembre de 1650 (cartas 1-10)
 
@@ -147,15 +148,15 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
 | 50-54 | ta te ti to tu |
 | 57-61 | ja je ji jo ju |
 
-**Letras, números y signos sueltos**: `3` a · `6` i · `7` v · `18` l · `19` m · `43` no · `55` que · `60` jo · `98` lo · `e` n · `f` o · `g` y · `ig` m · `m` r · `m4` lla · `m=` rr · `n` s · `q` y · `t` c · `u` d · `van` rey · `x` e · `y` f
+**Letras, números y signos sueltos**: `2` n · `3` a · `4` s · `6` i · `7` v · `18` l · `19` m · `43` no · `55` que · `60` jo · `98` lo · `e` n · `f` o · `g` y · `ig` m · `m` r · `m4` lla · `m=` rr · `n` s · `q` y · `t` c · `u` d · `van` rey · `x` e · `y` f
 
-**Sílabas que no siguen su fila**: `da` ba · `de` be · `fe` che · `fo` yo · `lo` po · `po` yo · `qi` ne · `si` te · `so` ta · `ti` mi · `xe` ce
+**Sílabas que no siguen su fila**: `da` ba · `de` be · `fe` che · `fo` yo · `lo` po · `pe` ye · `po` yo · `qi` ne · `si` te · `so` ta · `ti` mi · `xe` ce
 
 **Nomenclátor: palabras con signo propio**: `10` aviso · `70` bien · `72` buenos · `74` como · `75` consejo · `85` consideracion · `93` conveniente · `124` ellos · `135` hecho · `136` particular · `144` mucho · `163` otra · `176` particular · `177` para · `192` resolucion · `207` señor · `2ot` satisfacion · `D` ingles · `dil` su magestad · `dol` estado · `fal` flandes · `fil` francia · `fol` frances · `gi` catolico · `go` ciudad · `gos` gente · `gu` guerra · `gus` guerra · `lot` carta · `mil` mente · `mol` medio · `mul` ministro · `pol` portugal · `poz` portugal · `rog` secretaria · `t-` aquello · `ten` tiempo · `tin` todos · `tos` trata · `vin` v.e.
 
 **Signos sin valor** (nulos o de puntuación): `/` · `4*`
 
-*La tabla A se cerró y se selló antes de la prueba 1. Las equivalencias de palabra con pocos casos son menos seguras.*
+*La tabla A se cerró y se selló antes de la prueba 1. Después, como edición, se añadieron pe = ye, 2 = n y 4 = s, tres valores de la clave K2 de Cyphersolver (`albornoz1648`) que suben un poco el parecido (`resultados/edicion_tabla_a_v3.txt`). Las equivalencias de palabra con pocos casos son menos seguras.*
 
 #### Tabla B: del 11 de noviembre de 1650 a diciembre de 1653 (cartas 11-37)
 
@@ -193,11 +194,11 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
 
 **Sílabas que no siguen su fila**: `ma` ma · `me` em · `qi` e
 
-**Nomenclátor: palabras con signo propio**: `67` buena · `83` spana · `84` anol · `98` stado · `108` genl · `109` guera · `111` c · `112` guera · `118` ngles · `142` medio · `143` inis · `144` nego · `147` sario · `150` nabio · `157` ange · `160` port · `161` ortug · `162` ugues · `167` robi · `168` paz · `169` per · `170` puert · `173` rey · `174` reyno · `177` repca · `180` sum · `193` tiemp · `194` todo · `196` mbien · `201` e · `611` ta · `20-` ando · `37-` acer · `3^8-` tres · `4^+` uatro · `9-` como · `D` rmada · `bi` trata · `bl` trata · `dan` landa · `g-` como · `oan` olan · `oon` orden · `pun` araqu · `ral` resol · `san` sobre · `sen` serbo · `son` isfac · `til` trata · `tu` trata
+**Nomenclátor: palabras con signo propio**: `67` buena · `83` spana · `84` anol · `98` stado · `108` genl · `109` guera · `111` c · `112` guera · `113` go · `118` ingles · `141` mento · `142` medio · `143` ministro · `144` negocio · `145` acion · `147` sario · `150` nabio · `156` tro · `157` ange · `160` port · `161` portugues · `162` portugues · `167` probincia · `168` paz · `169` per · `170` puert · `173` rey · `174` reyno · `177` repca · `180` sumagd · `193` tpo · `194` todo · `196` tambien · `201` e · `611` trata · `20-` ando · `37-` acer · `3^8-` tres · `4^+` uatro · `9-` como · `D` rmada · `bi` trata · `bl` trata · `dan` landa · `g-` como · `oan` olan · `oon` orden · `pun` araqu · `ral` resol · `san` sobre · `sen` serbo · `son` isfac · `til` trata · `tu` trata
 
 **Signos sin valor** (nulos o de puntuación): `4` · `6` · `8-` · `∧`
 
-*Los valores de la tabla B salen tal como los dio el alineador. Algunos son trozos de palabra (161 = «ortug», 162 = «ugues»), porque el alineador reparte las letras de una palabra entre signos vecinos; la lectura de la época dice «portugueses». Solo se listan los signos vistos al menos dos veces y con un valor que gana en el 35 % de los casos o más.*
+*La tabla B es la sellada (`resultados/em_B_todas.tsv`, la de la prueba 2) con una edición posterior: el alineador repartía algunas palabras del nomenclátor entre signos vecinos (161 = «ortug», con la p en el signo de antes), y se juntaron las 14 que suben el parecido con el descifrado de la época (`resultados/tabla_b_v2_palabras.tsv`, `resultados/edicion_tabla_b_v2.txt`). Otros signos que salen pocas veces pueden seguir dando trozos (por ejemplo, 160 = «port»). Dos valores dependen del signo anterior: 169 tras 120^+ se lee «r» («per»), y ro tras ro no añade nada. Solo se listan los signos vistos al menos dos veces y con un valor que gana en el 35 % de los casos o más.*
 
 <!-- /clave -->
 
@@ -207,8 +208,9 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
 
 - Cyphersolver ha registrado estas cartas como [`cardenas1650`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) y ha repetido las 36 medidas de parecido con su propio programa.
 - Al hacerlo vio que **la tabla A es la clave K2 de [`albornoz1648`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/albornoz1648)**, que Brice Dudout reconstruyó en octubre desde un papel de
-  1649 para la embajada en Roma. Según Cyphersolver, coinciden 81 de los 91 signos que tienen las dos, y la K2 sin cambios da de 0,76 a
-  0,86 en nuestras cartas 1 a 10 (NO VERIFICADO aquí).
+  1649 para la embajada en Roma. Coinciden 81 de los 91 signos que tienen las dos (comprobado aquí con la columna K2 de su `key_A.tsv`, que junta la K2
+  y sus adiciones K2b, igualando u/v e i/j; otros 5 solo cambian b por v: da, de, di, do, du). Que la K2 sin cambios dé de 0,76 a 0,86
+  en nuestras cartas 1 a 10 lo dice Cyphersolver (NO VERIFICADO aquí).
 - Las dos reconstrucciones se hicieron por separado, así que se confirman una a otra. Además muestran que Londres y Roma usaban la misma
   cifra hasta noviembre de 1650 (inferido por Cyphersolver).
 - **La tabla B es nueva:** no le conocemos lectura anterior.
@@ -269,7 +271,7 @@ Los programas solo leen las transcripciones de estas cartas. Las fotos no van en
 python3 -I analisis/prueba_cotejo.py . comprobar
 python3 -I analisis/prueba_tabla_b.py . comprobar
 python3 -I analisis/leer_todas.py .
-python3 -I analisis/clave_en_readme.py .
+python3 -I analisis/clave_en_readme_v2.py .
 ```
 
 ## Licencia y créditos
