@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas#carta-1650).**
+**Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas#carta-1650).**
 
 > **Status:**
 > - **Two keys rebuilt and tested**, each with its prediction sealed before looking:

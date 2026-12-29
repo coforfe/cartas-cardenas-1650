@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1650).**
+**Parte de la serie [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1650).**
 
 > **Estado:**
 > - **Dos claves reconstruidas y probadas**, cada una con su predicción sellada antes de mirar:
