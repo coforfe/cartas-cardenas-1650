@@ -222,9 +222,12 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
     143 = *ministro*, 144 = *negocio* y 167 = *probincia*. El parecido de las cartas de la tabla B pasa de 0,836 a 0,845
     (`resultados/edicion_tabla_b_v2.txt`, `tabla_b_v2_palabras.tsv`).
   - **Las dudas de los 14 descifrados:** hoja de trabajo con las 268 palabras marcadas «[?]» y lo que da la clave en cada sitio
-    (`resultados/hoja_dudas_descifrados_v1.txt`). **Falta mirarlas en las fotos:** la clave es una pista, no basta para corregir la copia.
-    Hechas las cartas 23, 28, 29, 30 y 31 (`resultados/descifrados_revision_v1.tsv`): de 30 sitios, 11 quedan resueltos con la foto y la
-    clave a la vez (en la carta 29, lo que se había copiado como «frutos» es *son tan difficultosos*), 9 con la foto sola y 10 siguen dudosos.
+    (`resultados/hoja_dudas_descifrados_v1.txt`). La clave es una pista; para corregir la copia hace falta verlo en la foto. **Revisadas
+    las 14 cartas con las fotos** (`resultados/descifrados_revision_v1.tsv`, 186 sitios, porque algunas dudas vecinas van juntas): 73
+    quedan resueltos con la foto y la clave a la vez, 67 con la foto sola y 46 siguen dudosos. Ejemplos: en la carta 29, lo que se había
+    copiado como «frutos» es *son tan difficultosos*; en la carta 26, «a la Corona» es *la Vitoria* (la clave da «vit»); en la carta 7,
+    la duda de 042_02 es *sufrirles sus demasias*; en la carta 34, «proseguía» es *quedaua*. Las copias de los lectores no se cambian:
+    las decisiones, cada una con su motivo, van en ese archivo. La carta 26 ya estaba gastada en la prueba 2: allí solo se corrige la copia.
 
 ### Las dos claves de la embajada de Londres, reconstruidas y probadas · 28 de diciembre de 2026
 

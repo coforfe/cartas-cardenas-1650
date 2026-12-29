@@ -1,6 +1,6 @@
 # Revisión de palabras dudosas de los descifrados de la época, mirando la foto (imágenes de PARES a tamaño completo, ampliadas) con lo que da la clave al lado (resultados/hoja_dudas_descifrados_v1.txt). 2026-12-29.
 # Las copias de los lectores no se tocan. grado: «visto» = se lee en la foto; «visto + clave» = se lee en la foto y la clave da lo mismo; «sigue dudoso» = ni la foto ni la clave lo resuelven.
-# Hechas: cartas 6, 19, 23, 25, 26, 27, 28, 29, 30, 31, 34 y 35. Faltan 7 y 24.
+# Hechas: cartas 6, 7, 19, 23, 24, 25, 26, 27, 28, 29, 30, 31, 34 y 35. Están las 14.
 # La carta 26 se gastó en la prueba 2: aquí solo se corrige la copia, no cuenta como comprobación.
 carta	renglon	copia_del_lector	propuesta	grado	motivo
 29	158_07	comiençan[?]	comiençan	visto	se lee entera en la foto
@@ -135,3 +135,57 @@ carta	renglon	copia_del_lector	propuesta	grado	motivo
 6	035_23	embia[?]	embia	visto + clave	la clave da «embia refuerço»; en la foto, «se le embia»
 6	036_01	baxeles [¿?] p[ar]a q[ue]	(sin resolver)	sigue dudoso	en la foto, una palabra entre «baxeles» y «pa q»; la clave da «i»
 6	036_04	[¿?] sucediendo[?] quedando[?] [¿?]	que se [?] sucediendo quedando &c	visto + clave	la clave da «q» al principio; en la foto, «Que se» y una palabra, «sucediendo», «quedando» y «&c»
+7	041_04	injuria[?]	injuria	visto + clave	la clave da «-ria que los»; se lee en la foto
+7	041_06	sin reconocer[?]	sin reconocerla (probable)	visto	en la foto, «sin reconocera» o «reconocerla»; la clave da «ia»
+7	041_08	20[?]	20	visto	cifra subrayada «2o» en la foto
+7	041_10	brevedad[?]	brevedad	visto	«Con brevedad», claro en la foto
+7	041_16	lugar[?] ... aviso[?]	lugar ... aviso	visto	se leen en la foto
+7	041_16	que tengan[?]	que juzgan	visto + clave	la clave da «que ju(z)gan a po-»; en la foto, «q juzgan»
+7	041_17	abreviado[?]	abreviado	visto	se lee en la foto
+7	041_17	yo[?] no admitiere en la[?] / otra	yo no admitieren la / otra	visto + clave	la clave da «admitieron la otra pero en pasando el te-»; en la foto, «admitieren la / otra»
+7	041_18	que me[?] [¿?]	que mas (probable)	visto + clave	la clave da «as»; en la foto, «que mas» al final del renglón
+7	041_19	me queda[?] [¿?] ellos	me queda a venir ellos	visto + clave	la clave da «-nir»; en la foto, «me queda a venir ellos»
+7	041_22	ello[?]	ello	visto	«a que venga en ello», en la foto
+7	042_02	[¿?] de maneras[?] mayormente	sufrirles sus demasias mayormente	visto + clave	la clave da «sufrirles sus» y «-sias mayorm-»; en la foto, «sufrirles sus demasias»
+7	042_07	de mandar[?] [¿?] nueva resolucion[?]	de mandar se tome nueva resolucion	visto + clave	la clave da «se»; en la foto, «de mandar se tome nueva resolucion»
+7	042_08	conveniencia[?]	conveniencia	visto + clave	la clave da «la descusar»; en la foto, «la conveniencia de escusar»
+7	042_09-10	esse[?] / aguarde[?]	esse / aguarde	visto	se leen en la foto
+7	042_11	no se [¿?]	no se oye cosa particular	visto + clave	la clave da «oie cosa particular»; en la foto, «no se oye cosa par^ar»
+7	042_18	que a[?] brando[?]	(sin resolver)	sigue dudoso	en la foto, «queabrando»; la clave da «-sido. Para P-»
+7	042_20	govierno[?] [¿?]	govierno y se hara mas dificultoso	visto + clave	la clave da «a mas dificultoso el acuerdo»; en la foto, «y se hara mas dificultoso»
+7	043_03	que no son [¿?]	que no son presviteria- / nos	visto + clave	la clave da «presbiteria»; en la foto, «presviteria- / nos»
+7	043_08	ellos que [¿?]	(sin resolver)	sigue dudoso	en la foto, «ellos q[ue] Dios» y una abreviatura junto a la rúbrica
+24	135_04	de e[ste][?] puerto	del puerto (probable)	visto + clave	la clave da «l»; en la foto, «de e puerto» o «del puerto»
+24	135_08	Gov[ier]no[?]	Gov[ier]no	visto	abreviatura «Gou^o» clara en la foto
+24	135_10	Fran[ci]a[?]	Fran[ci]a	visto	se lee en la foto
+24	135_17	G[obier]no[?]	G[obier]no	visto	abreviatura clara en la foto
+24	135_18	despensados[?]	despensados	visto	se lee en la foto
+24	135_18	[tachado?: tiempo]	[tachado: tiempo]	visto + clave	en la foto, «tiempo» con raya; la clave tampoco lo tiene: da «y que antecedentemente»
+24	135_21	sin grandes[?] [?]	sin grandes las	visto + clave	la clave da «las»; en la foto, «sin grandes las / expressiones»
+24	136_04	vna sola ca[?]	vna sola casa (probable)	visto	en la foto, «vna sola cas»
+24	136_05	a cuyos de b[?]os[?]	a cuyos subditos	visto + clave	la clave da «-it-»; en la foto, «subd^os»
+24	136_08	de el S[ecretari]o[?]	de los comisarios (probable)	visto + clave	la clave da «-misarios»; en la foto, una abreviatura con «dos» volado
+24	136_10	ha[ce]r[?]	hazer	visto	«y hazer la respuesta», en la foto
+24	136_17	que sea de votar[?]	(sin resolver)	sigue dudoso	en la foto, «que sea de tal» o parecido; la clave da «e»
+24	136_21	en la Haya [?] de los	(sin resolver)	sigue dudoso	en la foto, una palabra corta tras «Haya»; la clave no aclara
+24	136_22	d[ic]h[a]s[?]	g[enera]les (probable)	visto + clave	la clave da «generales como los mismos»; en la foto, una abreviatura corta que puede ser «g^les»
+24	137_05	Estados[?]	Estados	visto + clave	la clave da «-tados»; claro en la foto
+24	137_07	recto[?]	justo (probable)	visto + clave	la clave da «-isto»; en la foto la palabra se lee mal
+24	137_07	vna b[uen]a[?]	(sin resolver)	sigue dudoso	en la foto, «vna» y una palabra corta; la clave no aclara
+24	137_10	pidieron [?] la ingenuidad[?] am[en]te[?]	pidieron lic[enci]a ingenuidadam[en]te	visto + clave	la clave da «pidieron licenci-» y «-adamen-»; en la foto, «lic^a Ingenuidadam^te»
+24	137_11	de [?] siguieran[?] [?] engañar	(sin resolver)	sigue dudoso	en la foto, «de que siguieran» y una palabra corta; la clave da «-ian engaño»
+24	137_13	inseguible[?]	inseguible	visto	se lee en la foto
+24	137_14	Escozeses[?] ... siguieran[?]	Escozeses ... siguieran	visto + clave	la clave da «-ceses en la union que»; se leen en la foto
+24	137_17	G[obiern]o[?] buelven[?] a [?] / buelven	(sin resolver)	sigue dudoso	en la foto, «G^o» y una palabra difícil antes de «a»; la clave no aclara
+24	137_19	ordin[ari]o[?]	ordin[ari]o	visto + clave	la clave da «-ario»; en la foto, «ordin^o»
+24	137_19	justo seria[?]	(sin resolver)	sigue dudoso	en la foto, «justo» y una palabra corta; la clave da «por»
+24	137_22	no es menos [?] que	no es menos rudeza que	visto + clave	la clave da «rudeza»; en la foto, «rudeza»
+24	137_24	hallase[?] [?] de los	hallase clavado de los (probable)	visto + clave	la clave da «-bado»; en la foto, «hallase clabado»
+24	138_01	a quienes [?] devia	a quienes Juamo devia	visto + clave	la clave da «-bamo»; es el mismo nombre que en la carta 28
+24	138_02	que les Ingleses [?]	(sin resolver)	sigue dudoso	en la foto, una palabra corta antes de «de el Br^l»; la clave da «-rca»
+24	138_02	Br[asil][?]	Br[asil]	visto	abreviatura «Br^l» en la foto
+24	138_05	continuasen[?]	contentasen	visto + clave	la clave da «-tasen con asign-»; en la foto, «se contentasen»
+24	138_09	insistio[?] en el C[onsej]o[?]	insistio en el C[onsej]o	visto	se lee en la foto
+24	138_10	a que no[?] concluyan por al ante[?] tirano[?]	a que no concluyan su paz con el tirano	visto + clave	la clave da «que no con-»; en la foto, «a que no concluyan su paz con el tirano»
+24	138_12	superarlo[?]	superarlo	visto	se lee en la foto
+24	138_13	de esse[?] &c	su desp[ach]o &c (probable)	visto	en la foto, «podra retardarse su desp^o»

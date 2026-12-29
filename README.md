@@ -223,10 +223,13 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
     and 167 = *probincia*. The match of the table-B letters goes from 0.836 to 0.845 (`resultados/edicion_tabla_b_v2.txt`,
     `tabla_b_v2_palabras.tsv`).
   - **The doubts in the 14 decipherments:** a worksheet with the 268 words marked "[?]" and what the key gives at each place
-    (`resultados/hoja_dudas_descifrados_v1.txt`). **They still have to be checked in the photographs:** the key is a hint, not enough
-    to correct the copy. Letters 23, 28, 29, 30 and 31 are done (`resultados/descifrados_revision_v1.tsv`): of 30 places, 11 are settled by
-    the photograph and the key together (in letter 29, what had been copied as "frutos" is *son tan difficultosos*), 9 by the photograph
-    alone, and 10 remain doubtful.
+    (`resultados/hoja_dudas_descifrados_v1.txt`). The key is a hint; to correct the copy, it has to be seen in the photograph. **All 14
+    letters have been checked against the photographs** (`resultados/descifrados_revision_v1.tsv`, 186 places, because some neighbouring
+    doubts go together): 73 are settled by the photograph and the key together, 67 by the photograph alone, and 46 remain doubtful.
+    Examples: in letter 29, what had been copied as "frutos" is *son tan difficultosos*; in letter 26, "a la Corona" is *la Vitoria* (the
+    key gives "vit"); in letter 7, the doubt at 042_02 is *sufrirles sus demasias*; in letter 34, "proseguía" is *quedaua*. The readers'
+    copies are not changed: the decisions, each with its reason, are in that file. Letter 26 had already been used in test 2: there, only
+    the copy is corrected.
 
 ### The two keys of the London embassy, rebuilt and tested · 28 December 2026
 
