@@ -1,6 +1,6 @@
 # Revisión de palabras dudosas de los descifrados de la época, mirando la foto (imágenes de PARES a tamaño completo, ampliadas) con lo que da la clave al lado (resultados/hoja_dudas_descifrados_v1.txt). 2026-12-29.
 # Las copias de los lectores no se tocan. grado: «visto» = se lee en la foto; «visto + clave» = se lee en la foto y la clave da lo mismo; «sigue dudoso» = ni la foto ni la clave lo resuelven.
-# Hechas: cartas 23, 25, 26, 27, 28, 29, 30, 31, 34 y 35. Faltan 6, 7, 19 y 24.
+# Hechas: cartas 6, 19, 23, 25, 26, 27, 28, 29, 30, 31, 34 y 35. Faltan 7 y 24.
 # La carta 26 se gastó en la prueba 2: aquí solo se corrige la copia, no cuenta como comprobación.
 carta	renglon	copia_del_lector	propuesta	grado	motivo
 29	158_07	comiençan[?]	comiençan	visto	se lee entera en la foto
@@ -104,3 +104,34 @@ carta	renglon	copia_del_lector	propuesta	grado	motivo
 26	145_21	de los [?] que	(sin resolver)	sigue dudoso	en la foto, una palabra corta; la clave da «en»
 26	145_22	1000 [mil][?]	(sin resolver)	sigue dudoso	en la foto, una cifra subrayada y una abreviatura; no se asegura
 26	146_02	fee[?]	fee	visto	«en buena fee», claro en la foto
+19	110_01	Dip[uta]do[?]	Dip[uta]do	visto + clave	la clave da «-utado de»; en la foto, «Dipp^do»
+19	110_02	en el g[?]°	en el G[obiern]o (probable)	visto	en la foto, «g^o» abreviado, como «G^o» en otras cartas
+19	110_03	della [?] que havian	(sin resolver)	sigue dudoso	en la foto, una palabra corta tras «della»; la clave no da nada útil
+19	110_05	[vein]te[?] dos	[vein]te dos	visto	en la foto, «2^te dos» con letra volada
+19	110_07	li[cenci]a[?] para ablase[?]	li[cenci]a para ablarse	visto + clave	la clave da «para hablarse. Variamente»; en la foto, «lic^a para ablarse»
+19	110_11	que se d[?]lan / de remitir	que si de[x]an / de remitir (probable)	visto + clave	la clave da «si»; en la foto, «que si de-lan»: «si dexan de remitir ... se dificultará mucho»
+19	110_14	Rumor[?] ... declaravan[?] para ella[?]	Rumor ... declaravan para ella	visto	se lee en la foto; la clave no da nada útil
+19	110_19	recujan[?]	(sin resolver)	sigue dudoso	en la foto, «recusen» o «recojan»; la clave no aclara
+19	110_20	costandose[?]	costandose	visto + clave	la clave da «-ondose por la noruega»; en la foto, «costandose»
+19	110_23	la d[?]merad[?]	(sin resolver)	sigue dudoso	en la foto, «la dezmerad» o parecido; la clave da «-ad que lo embarazava era sobre»
+19	111_01	restituiesen[?]	creciesen (probable)	visto	en la foto, «que no se creciesen a los Ingleses los derechos»: no dice «restituyesen»
+19	111_03	y q[ue] en m[?]	(sin resolver)	sigue dudoso	en la foto, «y q en mi»; la clave da «dicen m»
+19	111_03	acomodarse[?]	acomodarse	visto	se lee en la foto
+6	035_03	se a[?] [¿?] / dado	se havia / dado	visto + clave	la clave da «-bia»; en la foto, «se havia / dado libertad»
+6	035_05	alli[?]	alli	visto + clave	la clave da «señores que avia ali del partido»; claro en la foto
+6	035_06	[tachado: conçienda?]	[tachado: concienda]	visto	palabra tachada en el original; se deja como tachada
+6	035_07-08	de que [¿?] / concertada[?] ventaja	de que hallan- / dose con tanta ventaja	visto + clave	la clave da «-andose» y «-nta ventaja la ciudad»; en la foto, «de que hallan- / dose con tanta ventaja»
+6	035_12	capaz[?]	capaz	visto	«pues ni capaz», claro en la foto
+6	035_13	Por[?] [nde] parlamentaria	(sin resolver)	sigue dudoso	en la foto, «Por» con «nde» volado y una palabra larga; la clave da «de»
+6	035_14	esperar [¿?] t[iem]po	esperar es[te] t[iem]po (probable)	visto + clave	la clave da «es»; en la foto, una abreviatura corta antes de «tpo»
+6	035_16	tres[?]	tres	visto	«abra tres / o quatro dias», claro en la foto
+6	035_16	[al margen: Clo?]	(sin resolver)	sigue dudoso	nota volada al margen; no se lee
+6	035_17	comprenssa[?]	(sin resolver)	sigue dudoso	en la foto, «compriessa» o «con priessa»; la clave da «-to»
+6	035_17	[¿?]	secreto	visto + clave	la clave da «-to»; en la foto, «secreto» antes de «llego aqui»
+6	035_17-18	su S[?] / Secr[etari]o[?]	su S[ecretari]o	visto + clave	la clave da «...ro hasta aora no se a podido pene-»; en la foto, «su S» y «Secr^o»
+6	035_20	las nuevas[?]	lo cierto (probable)	visto + clave	la clave da «-rto»; en la foto, «no se save lo cierto de lo que obran»
+6	035_22	deberan[?]	debian (probable)	visto + clave	la clave da «-ian retirarse»; en la foto, «debian» o «deberan», poco claro
+6	035_23	[Octu]bre[?]	[Setiem]bre	visto + clave	la clave da «setiembre»; en la foto, «7^bre» (el 7 de esta mano parece un 8)
+6	035_23	embia[?]	embia	visto + clave	la clave da «embia refuerço»; en la foto, «se le embia»
+6	036_01	baxeles [¿?] p[ar]a q[ue]	(sin resolver)	sigue dudoso	en la foto, una palabra entre «baxeles» y «pa q»; la clave da «i»
+6	036_04	[¿?] sucediendo[?] quedando[?] [¿?]	que se [?] sucediendo quedando &c	visto + clave	la clave da «q» al principio; en la foto, «Que se» y una palabra, «sucediendo», «quedando» y «&c»
