@@ -9,7 +9,9 @@
 >   - table A (September to November 1650) reads three letters that were not used to build it, with 89-90 % of their lettering;
 >   - table B (from November 1650 to 1653) reads two letters held out from the start, with 81 %.
 > - **Every letter has its period decipherment** behind it. What is new is the key and the system, not the content.
-> - We have found no earlier reading of these keys. Reported on Cyphersolver (<!-- aviso -->[notice 4794](https://github.com/dbourdeau/cyphersolver/issues/4794); reserved earlier in [notice 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
+> - **Table A had already been rebuilt by Brice Dudout**, without our knowing: it is the K2 key of [`albornoz1648`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/albornoz1648) on
+>   Cyphersolver, taken from a 1649 paper of the embassy in Rome. The two reconstructions confirm each other. For table B we have found
+>   no earlier reading. Entry on Cyphersolver: [`cardenas1650`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650). Reported on Cyphersolver (<!-- aviso -->[notice 4794](https://github.com/dbourdeau/cyphersolver/issues/4794); reserved earlier in [notice 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
 >   It **still needs** review by an expert.
 
 **Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-they-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) ·
@@ -18,7 +20,7 @@
 
 ## Executive summary
 
-*Last updated: 28 December 2026.*
+*Last updated: 29 December 2026.*
 
 Between 1650 and 1653 **Alonso de Cárdenas**, Philip IV's ambassador in London, wrote every week to the **Duke of the Infantado**,
 ambassador in Rome and later Viceroy of Sicily. Thirty-seven letters survive in the Archivo Histórico de la Nobleza (Toledo),
@@ -201,6 +203,17 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### Table A already existed: it is Brice Dudout's K2 · 29 December 2026
+
+- Cyphersolver has recorded these letters as [`cardenas1650`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) and repeated the 36 similarity figures with its own script.
+- In doing so it saw that **table A is the K2 key of [`albornoz1648`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/albornoz1648)**, which Brice Dudout rebuilt in October from a 1649 paper
+  for the embassy in Rome. According to Cyphersolver, 81 of the 91 signs the two share are the same, and K2 unchanged gives 0.76 to 0.86
+  on our letters 1 to 10 (NOT VERIFIED here).
+- The two reconstructions were made separately, so they confirm each other. They also show that London and Rome used the same cipher
+  until November 1650 (inferred by Cyphersolver).
+- **Table B is new:** we know of no earlier reading of it.
+- Full answer in [notice 4794](https://github.com/dbourdeau/cyphersolver/issues/4794).
 
 ### The two keys of the London embassy, rebuilt and tested · 28 December 2026
 

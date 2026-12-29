@@ -9,7 +9,9 @@
 >   - la tabla A (septiembre a noviembre de 1650) lee tres cartas que no se usaron para sacarla, con el 89-90 % de su letra;
 >   - la tabla B (desde noviembre de 1650 hasta 1653) lee dos cartas apartadas desde el principio, con el 81 %.
 > - **Cada carta tiene su descifrado de la época** detrás. Lo nuevo es la clave y el sistema, no el contenido.
-> - No hemos encontrado ninguna lectura anterior de estas claves. Avisado en Cyphersolver (<!-- aviso -->[aviso 4794](https://github.com/dbourdeau/cyphersolver/issues/4794); antes, reservada en el [aviso 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
+> - **La tabla A ya la había reconstruido Brice Dudout**, sin que lo supiéramos: es la clave K2 de [`albornoz1648`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/albornoz1648) de
+>   Cyphersolver, sacada de un papel de 1649 de la embajada en Roma. Las dos reconstrucciones se confirman una a otra. De la tabla B no
+>   hemos encontrado ninguna lectura anterior. Ficha en Cyphersolver: [`cardenas1650`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650). Avisado en Cyphersolver (<!-- aviso -->[aviso 4794](https://github.com/dbourdeau/cyphersolver/issues/4794); antes, reservada en el [aviso 4743](https://github.com/dbourdeau/cyphersolver/issues/4743)<!-- /aviso -->).
 >   **Falta** que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
@@ -18,7 +20,7 @@
 
 ## Resumen ejecutivo
 
-*Última actualización: 28 de diciembre de 2026.*
+*Última actualización: 29 de diciembre de 2026.*
 
 Entre 1650 y 1653 **Alonso de Cárdenas**, embajador de Felipe IV en Londres, escribía cada semana al **duque del Infantado**, embajador
 en Roma y luego virrey de Sicilia. Se conservan 37 cartas en el Archivo Histórico de la Nobleza (Toledo), OSUNA,CT.13,D.1(1-37), que el
@@ -200,6 +202,17 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### La tabla A ya existía: es la K2 de Brice Dudout · 29 de diciembre de 2026
+
+- Cyphersolver ha registrado estas cartas como [`cardenas1650`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) y ha repetido las 36 medidas de parecido con su propio programa.
+- Al hacerlo vio que **la tabla A es la clave K2 de [`albornoz1648`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/albornoz1648)**, que Brice Dudout reconstruyó en octubre desde un papel de
+  1649 para la embajada en Roma. Según Cyphersolver, coinciden 81 de los 91 signos que tienen las dos, y la K2 sin cambios da de 0,76 a
+  0,86 en nuestras cartas 1 a 10 (NO VERIFICADO aquí).
+- Las dos reconstrucciones se hicieron por separado, así que se confirman una a otra. Además muestran que Londres y Roma usaban la misma
+  cifra hasta noviembre de 1650 (inferido por Cyphersolver).
+- **La tabla B es nueva:** no le conocemos lectura anterior.
+- Respuesta completa en el [aviso 4794](https://github.com/dbourdeau/cyphersolver/issues/4794).
 
 ### Las dos claves de la embajada de Londres, reconstruidas y probadas · 28 de diciembre de 2026
 
