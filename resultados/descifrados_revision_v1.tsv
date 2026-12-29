@@ -1,6 +1,6 @@
 # Revisión de palabras dudosas de los descifrados de la época, mirando la foto (imágenes de PARES a tamaño completo, ampliadas) con lo que da la clave al lado (resultados/hoja_dudas_descifrados_v1.txt). 2026-12-29.
 # Las copias de los lectores no se tocan. grado: «visto» = se lee en la foto; «visto + clave» = se lee en la foto y la clave da lo mismo; «sigue dudoso» = ni la foto ni la clave lo resuelven.
-# Hechas: cartas 29, 30 y 31 (las de menos dudas). Faltan 6, 7, 19, 23, 24, 25, 26, 27, 28, 34 y 35.
+# Hechas: cartas 23, 28, 29, 30 y 31. Faltan 6, 7, 19, 24, 25, 26, 27, 34 y 35.
 carta	renglon	copia_del_lector	propuesta	grado	motivo
 29	158_07	comiençan[?]	comiençan	visto	se lee entera en la foto
 29	158_08	nueua[?] [¿?] frutos[?]	nueua son tan difficultosos	visto + clave	la clave da «son tan di» en ese hueco; en la foto se ve «Sontandi» y el final «-ultosos»; «frutos» era la segunda mitad de «difficultosos»
@@ -14,3 +14,21 @@ carta	renglon	copia_del_lector	propuesta	grado	motivo
 31	164_08-09	dexo[?] [¿?]mentada	y ex- / -perimentada	visto + clave	la clave da «peri» en el hueco; en la foto el renglón 8 acaba en «y ex» y el 9 empieza por «-rimentada»: «gente poco platica y experimentada en negocios»
 31	164_09	[¿?]	todo	visto + clave	la clave da «el todo»; en la foto, tras «gouernarlo», una palabra que se lee «todo»
 31	164_11	aduertidos[?] y [¿?] diga[?]	(sin resolver)	sigue dudoso	en la foto, «los aduertidos» claro; lo que sigue («quien ... diga») no se lee bien; la clave no da nada anclado
+28	155_04	hazen[?]	hazen	visto	se lee en la foto; la clave da «cen», que encaja con el final
+28	155_14	por[?]	por	visto	«por la penuria», claro en la foto
+28	155_15	cubrian[?]	cubrian	visto	se lee en la foto
+28	155_16	Juamo[?]	Juamo	visto + clave	en la foto, «a Juamo»; la clave da «-bamo» (b = u en la normalización): el mismo nombre
+28	155_17	hasta[?] ... si no[?]	hasta ... si no	visto + clave	«hasta que llegue la respuesta y si no hara aplicacion»; la clave da «ce no» (si no)
+28	155_18	alg[un]o[?] desengañado de que [¿?] da satisfacion	alg[un]o desengañado de que si no da satisfacion	visto + clave	la clave da «sino» en el hueco; en la foto se ve «Sino da»
+28	155_22	nov[eda]d[?] y dura[?] lle[?] que[?]	(sin resolver)	sigue dudoso	el final, apretado y con rúbrica; la clave no da nada seguro
+23	129_01	h[?]co[?] ... vo[l]vi[?] ... Ransteerro[?]	(sin resolver)	sigue dudoso	en la foto, «Poco hco de aqui q bolui a Ransteerros»; la clave no lo aclara
+23	129_03	adelan[tan?] ye cruen[?]	(sin resolver)	sigue dudoso	en la foto, «adelan ye cruen largo»; la clave no lo aclara
+23	129_04	m[a]s[?]	m[a]s	visto	«quanto m^s», abreviatura clara
+23	129_05	Dom[ini]o[?]	Dom[ini]o	visto	«Domi^o», abreviatura clara
+23	129_08-09	se entren[?] / tasancen[?] la razonable	se conten- / tasen con lo razonable (probable)	visto + clave	la clave da «entar» y «con lo» en esos huecos; la foto es compatible con «se conten- / tasen con lo razonable»
+23	129_11	arra[?]	(sin resolver)	sigue dudoso	en la foto, «queda arra (¿otra?) que recurrir»; la clave no lo aclara
+23	129_11-12	sino [de?] / a las armas	sino a las armas	visto + clave	la clave da «no a las armas»; en la foto no hay «de» claro
+23	129_12	consam[ien]to[?]	(sin resolver)	sigue dudoso	en la foto, «consam^to» con letra volada; la clave da «-iento»
+23	129_13	Vereasse[?]	Vereasse	visto	se lee así en la foto
+23	129_14	alasan[?]	(sin resolver)	sigue dudoso	en la foto, «alasan»; la clave da «-ran», sin sentido claro
+23	129_14	se[?] a tratado[?]	se a tratado	visto + clave	la clave da «tratado el portug»; en la foto, «se a tratado el Portug»
