@@ -1,6 +1,6 @@
 # Revisión de palabras dudosas de los descifrados de la época, mirando la foto (imágenes de PARES a tamaño completo, ampliadas) con lo que da la clave al lado (resultados/hoja_dudas_descifrados_v1.txt). 2026-12-29.
 # Las copias de los lectores no se tocan. grado: «visto» = se lee en la foto; «visto + clave» = se lee en la foto y la clave da lo mismo; «sigue dudoso» = ni la foto ni la clave lo resuelven.
-# Hechas: cartas 23, 28, 29, 30 y 31. Faltan 6, 7, 19, 24, 25, 26, 27, 34 y 35.
+# Hechas: cartas 23, 25, 28, 29, 30, 31, 34 y 35. Faltan 6, 7, 19, 24, 26 y 27.
 carta	renglon	copia_del_lector	propuesta	grado	motivo
 29	158_07	comiençan[?]	comiençan	visto	se lee entera en la foto
 29	158_08	nueua[?] [¿?] frutos[?]	nueua son tan difficultosos	visto + clave	la clave da «son tan di» en ese hueco; en la foto se ve «Sontandi» y el final «-ultosos»; «frutos» era la segunda mitad de «difficultosos»
@@ -32,3 +32,43 @@ carta	renglon	copia_del_lector	propuesta	grado	motivo
 23	129_13	Vereasse[?]	Vereasse	visto	se lee así en la foto
 23	129_14	alasan[?]	(sin resolver)	sigue dudoso	en la foto, «alasan»; la clave da «-ran», sin sentido claro
 23	129_14	se[?] a tratado[?]	se a tratado	visto + clave	la clave da «tratado el portug»; en la foto, «se a tratado el Portug»
+35	182_01	Estos [¿?] no han tomado	Estos S[eño]res no han tomado	visto + clave	en la foto, «S» con «res» volado; la clave da «ses» (señores abreviado)
+35	182_06	tomarán[?]	tomarán	visto	se lee en la foto
+35	182_07	la[s] an[?]	la an	visto	en la foto, «La an apre-» (los han apresado)
+35	182_10	presume[?] ... allá[?]	presume ... allá	visto	«se presume vienen de allá», claro en la foto
+35	182_12	obleguen[?]	obleguen	visto	se lee en la foto
+35	182_15	de [¿?] navío, [¿?] pero	(sin resolver)	sigue dudoso	en la foto, algo como «de questrada vn navio» y un signo antes de «pero»; la clave no da nada útil
+35	182_18	turco[?]	turco	visto	se lee en la foto
+35	182_19	tratación[?]	tratación	visto	se lee en la foto
+35	182_20-21	esperan / ca[?] de su conclusión	esperan- / ça de su conclusión	visto	es una palabra partida entre renglones: «y esperança de su conclusión»
+35	183_02	80[?]	(sin resolver)	sigue dudoso	en la foto, una cifra subrayada que parece «180»; no se puede asegurar
+35	183_08	tener a m[¿?]	(sin resolver)	sigue dudoso	en la foto, «continuan en tener a m...» con abreviatura; la clave no lo aclara
+35	183_09	todo lo que [¿?]	(sin resolver)	sigue dudoso	la clave da «les»; en la foto no se distingue
+35	183_11	conven[cimien]to[?]	conven[cimien]to	visto + clave	en la foto, «conuencim^to»; la clave da «-encimiento»
+35	183_12	Dios[?]	Dios	visto	se lee en la foto
+35	183_13	[¿?] lo de [¿?]	(sin resolver)	sigue dudoso	fórmula final abreviada, junto a la rúbrica
+25	141_01	referir[?]	referir	visto	se lee «q referir» en la foto
+25	141_03-04	a [?] la / [ob]tenido[?]	la / a tenido	visto + clave	la clave da «a tenido contra» en ese sitio; en la foto, «desta Rep^ca la / a tenido contra la de Olanda» (la «cé» volada es el final de «Rep^ca»)
+25	141_04	llegan[?]	llegan	visto + clave	la clave da «llegan a»; claro en la foto
+25	141_05	4o[?]	40	visto	cifra subrayada «4o» en la foto
+25	141_08	tan [?] la ventaja	tan repetida la ventaja	visto + clave	la clave da «repetida» en el hueco; en la foto se lee «repetida»
+25	141_13	passaron[?]	(sin resolver)	sigue dudoso	final de renglón apretado; la clave no da nada anclado
+25	141_16	esto[?]	esto	visto	se lee en la foto
+25	141_17	avian[?] ... medianeros[?]	avian ... medianeros	visto + clave	la clave da «an tomado»; en la foto, «auian tomado los medianeros»
+25	141_18-19	estado de / la nego[ci]o[?]	estado de- / l negocio	visto	palabra partida entre renglones: «del estado del negocio»
+25	141_20	g[enera]l[e]s[?]	g[enera]l[e]s	visto	abreviatura «g^s» clara en la foto
+25	141_21	individual[?] ... Intento[?]	individual ... Intento	visto	se leen en la foto
+34	177_01	consequencia[?]	consequencia	visto	se lee en la foto
+34	177_10	lenta[?]	(sin resolver)	sigue dudoso	la clave da «viva»; en la foto la palabra, al margen, no se distingue entre «lenta» y «viva»
+34	177_10	decía[?] se concluiría[?]	decía se concluiría	visto	se lee en la foto
+34	177_12	conservaran[?]	concertaran	visto + clave	la clave da «-taran»; en la foto se lee «concertaran»
+34	177_14	que se le [¿?] dizen[?] que	que se le traian, sino que	visto + clave	la clave da «traian sino» en el hueco; en la foto, «que se les traian sino que»
+34	177_16	s[egú]n[?] se presume[?] que no se atreven[?]	s[egú]n se presume que no se atreven a romper (probable)	visto + clave	la clave da «a...p» tras «atreven»; en la foto se ve «...a rampe» al final del renglón
+34	177_22	est[e] [¿?]	este C[onsej]o	visto + clave	en la foto, «este C^o»; la clave da «-eo»
+34	178_02	santancana[?]	Santa Ana (probable)	visto	en la foto, escrito junto; la carta 35 dice «fragata Santa Anna»
+34	178_09	mía[?] y llegó[?]	mía que llegó	visto	en la foto, «una carta mia q llego»
+34	178_10-11	Luego de Plemua[?] por[?] la posta[?]	Llegó de Plemua por la posta	visto + clave	la clave da «llego de plemua por la posta»; en la foto, «llego de Plemua por la posta»
+34	178_11	Fran[cis]co[?]	Fran[cis]co	visto	abreviatura clara en la foto
+34	178_14	havían[?]	havían	visto	se lee en la foto
+34	178_16	asseguróme[?] ... pudo[?]	asseguróme ... pudo	visto	se lee en la foto
+34	178_17	Plemua[?] y que proseguía[?] en aque[l]	Plemua y que quedaua en aquel (probable)	visto + clave	la clave da «y que da» en el hueco; en la foto, «y q q[ue]daua en aquel»: no dice «proseguía»
