@@ -67,15 +67,15 @@ go in rows of five: 55 is «sa» and 53, «no». 173 is a whole word, «rey» (k
 | 24 | 8 Aug 1653 | B | 0.815 | A ship's captain who hinders trade. Bordeaux about to surrender. The English propose a «coalition» to the Dutch. |
 | 25 | 15 Aug 1653 | B | 0.816 | A great victory of the English fleet over the Dutch. The Dutch deputies do not know what to do. |
 | 26 ▲ | 22 Aug 1653 | B | 0.805 | The damage in the battle was great on both sides. The Portuguese envoy has two bills of exchange returned protested. |
-| 27 | 29 Aug 1653 | B | 0.823 | The punishment of the English captain. The Dutch commissioners await an answer. In London people believe the news from Holland more than the government's. |
+| 27 | 29 Aug 1653 | B | 0.823 | The incident at Trapani between an English captain and the younger Van Tromp («Bantromp el moço»): the captain had it «well deserved», though Van Tromp acted «con desatencion» (discourteously). Cárdenas praises the duke's prudence. The Dutch commissioners await an answer. In London people believe the news from Holland more than the government's. |
 | 28 | 5? Sep 1653 | B | 0.834 | The fleet is being repaired: thirty ships will be able to sail. The poverty of the Portuguese envoy, whose servants are leaving him. |
 | 29 | 12 Sep 1653 | B | 0.877 | Cárdenas presents the articles for renewing the peace between the King and the republic. |
 | 30 | 26 Sep 1653 | B | 0.818 | Nothing new with Holland or Portugal. The republic names an ambassador to the Queen of Sweden. |
 | 31 | 3 Oct 1653 | B | 0.805 | Placards against the government and against Cromwell in the streets of London. |
 | 32 | 31 Oct 1653 | B | 0.888 | Peace between the two republics is moving forward. |
 | 33 | 7 Nov 1653 | B | 0.828 | Two English frigates seize a San Sebastián frigate carrying the King's silver to Flanders and take it to Ireland. In Madrid the prisoners held for the resident's death have been set free. |
-| 34 | 14 Nov 1653 | B | 0.768 | An audience to ask for the release of the frigate *Santa Ana*. The Dutch negotiation is slow. The ports are closed. |
-| 35 | 21 Nov 1653 | B | 0.846 | The *Santa Ana* is still not returned. Three more Hamburg ships carrying silver are seized. The English fleet will sail with some 80 ships. |
+| 34 | 14 Nov 1653 | B | 0.768 | An audience to ask for the release of the frigate *Santa Ana*. The Dutch negotiation is very lively, and a trick is suspected: that the province of Holland will sign alone. The ports are closed. |
+| 35 | 21 Nov 1653 | B | 0.846 | The *Santa Ana* is still not returned. Three more Hamburg ships carrying silver are seized. The English fleet will sail with 80 ships (the figure is doubtful). |
 | 36 | 5 Dec 1653 (?) | — | — | All in clear, no cipher. The cover sums it up: it «gives an account of what happened to the Protector and of the entry of the ambassador of Portugal». |
 | 37 | 26 Dec 1653 | B | 0.845 | Cromwell and the Council of State dissolve Parliament. Some forty Anabaptists stay in the chamber until a colonel throws them out and locks the doors. |
 
@@ -98,6 +98,8 @@ go in rows of five: 55 is «sa» and 53, «no». 173 is a whole word, «rey» (k
 
 - Our copy of the cipher has a single reader per letter. A second reader and a consensus version are still missing.
 - The match measures the lettering, not the meaning.
+- The decipherments of letters 6, 7, 19, 23-31, 34 and 35 have been reread in full with the key at hand
+  (`resultados/descifrados_segunda_lectura_v2.txt`). The match in the table is still that of the first copy, made without seeing the key.
 - The summaries come from the period decipherment, not from our reading. Our reading checks the key; it does not correct the text.
 - Letter 36 bears 5 December on its cover but speaks of the Protector, and Cromwell became Protector on 16 December (English style). We
   have not looked at the date more closely (NOT VERIFIED).

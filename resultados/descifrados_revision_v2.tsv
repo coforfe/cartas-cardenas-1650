@@ -1,0 +1,196 @@
+# Revisión v2 de las 186 dudas de los 14 descifrados de la época (cartas 6, 7, 19, 23-31, 34 y 35). 2026-12-29. SUSTITUYE a descifrados_revision_v1.tsv.
+# Por qué: en la v1 seguí muchas veces la copia del lector sin compararla con lo que da la clave en todo el renglón, y di por «vistas» lecturas malas
+# (por ejemplo «Juamo», que es «su amo», el rey de Portugal). La v1 se conserva sin cambios, pero no hay que usarla.
+# Cómo: foto de cada renglón ampliada con la clave de todo el renglón al lado (resultados/hoja_dudas_descifrados_v2.txt). Manda la foto.
+# La clave se cita aquí separada en palabras y con «-» donde falla; literal, en la hoja. Conocer la clave influye al leer: esto es edición, no prueba.
+# grado: «visto + clave» = se lee en la foto y la clave da lo mismo; «visto» = se lee en la foto y la clave no lo confirma (o da otra cosa);
+#   «probable» = lectura razonable, no segura; «sigue dudoso» = sin resolver.
+# frente_a_v1: igual; se afina (la misma lectura, más completa); corrige v1 (la v1 estaba mal); se resuelve (la v1 la dejaba dudosa); sigue dudoso.
+# Un solo lector (una sesión de Claude Code); ninguna persona lo ha revisado. El texto completo, en resultados/descifrados_segunda_lectura_v2.txt.
+carta	renglon	copia_del_lector	revision_v1	revision_v2	grado	frente_a_v1	motivo
+6	035_03	se a[?] [¿?] / dado	se havia / dado	se havia / dado	visto + clave	igual	la clave da «sino que se abia dado»
+6	035_05	alli[?]	alli	alli	visto + clave	igual	la clave da «que abia ali»
+6	035_06	[tachado: conçienda?]	[tachado: concienda]	[tachado: una palabra]	visto	igual	palabra tachada en el original
+6	035_07-08	de que [¿?] / concertada[?] ventaja	de que hallan- / dose con tanta ventaja	hallan- / dose con tanta ventaja	visto + clave	igual	la clave da «andose con tanta bentaja»
+6	035_12	capaz[?]	capaz	presos ni la paz q[ue]	visto + clave	corrige v1	la clave da «presos ni la [paz] que eran los [principales] / puntos»; no dice «ni capaz»
+6	035_13	Por[?] [nde] parlamentaria	(sin resolver)	Pero [entre renglones: donde] la inconstancia de	visto + clave	se resuelve	la clave da «pero de la inconstancia de»
+6	035_14	esperar [¿?] t[iem]po	esperar es[te] t[iem]po (probable)	este contratiempo	visto + clave	corrige v1	la clave da «este contratiempo»
+6	035_16	tres[?]	tres	tres	visto	igual	la clave se corta en «tr-»
+6	035_16	[al margen: Clo?]	(sin resolver)	-rio, final de «su S[ecreta]rio»	visto	se resuelve	las letras voladas son el final de «S^rio» del renglón siguiente, no una nota al margen
+6	035_17	comprenssa[?]	(sin resolver)	con priessa	visto + clave	se resuelve	la clave da «que con priesa i secreto»
+6	035_17	[¿?]	secreto	secreto	visto + clave	igual	la clave da «i secreto llego aqui»
+6	035_17-18	su S[?] / Secr[etari]o[?]	su S[ecretari]o	su S[ecreta]rio / Pero	visto + clave	corrige v1	la clave da «su s- / pero asta aora»; «Secr^o» era «Pero»
+6	035_20	las nuevas[?]	lo cierto (probable)	lo cierto	visto + clave	igual	la clave da «no se sabe lo cierto»
+6	035_22	deberan[?]	debian (probable)	debian	visto + clave	igual	la clave da «debian retirarse»
+6	035_23	[Octu]bre[?]	[Setiem]bre	[setiem]bre	visto + clave	igual	la clave da «por fin de setiembre»
+6	035_23	embia[?]	embia	embia	visto + clave	igual	la clave da «se les embia»
+6	036_01	baxeles [¿?] p[ar]a q[ue]	(sin resolver)	y orden	visto	se resuelve	en la foto, «y orden p^a q»; la clave solo da «i»
+6	036_04	[¿?] sucediendo[?] quedando[?] [¿?]	que se [?] sucediendo quedando &c	fuere sucediendo ire dando q[uen]ta a V.E.	visto + clave	corrige v1	la clave da «de lo que fuere [suce]diendo ire dando»
+7	041_04	injuria[?]	injuria	Injuria	visto + clave	igual	la clave da «i la in-uria que los»
+7	041_06	sin reconocer[?]	sin reconocerla (probable)	sin creencia	visto + clave	corrige v1	la clave da «sin crecencia para este estado»
+7	041_08	20[?]	20	30 (probable)	probable	corrige v1	en la foto la primera cifra es un 3, distinta del 2 de «20 dias» (041_13); la clave no da la cifra
+7	041_10	brevedad[?]	brevedad	con brevedad	visto	igual	la clave no lo confirma
+7	041_16	lugar[?] ... aviso[?]	lugar ... aviso	en virtud del aviso	visto	corrige v1	en la foto, «en Virtud del auiso»; el lector copió «lugar»
+7	041_16	que tengan[?]	que juzgan	q[ue] juzgan	visto + clave	igual	la clave da «que juzgan»
+7	041_17	abreviado[?]	abreviado	abre dado	visto + clave	corrige v1	la clave da «abre dado de los moti- porque»: «el aviso que juzgan habré dado de los motivos»
+7	041_17	yo[?] no admitiere en la[?] / otra	yo no admitieren la / otra	por q[ue] no admitieren la / otra	visto + clave	corrige v1	la clave da «porque no admitieron la otra»
+7	041_18	que me[?] [¿?]	que mas (probable)	poco mas / a menos	visto + clave	corrige v1	la clave da «poco mas a menos»
+7	041_19	me queda[?] [¿?] ellos	me queda a venir ellos	me pueda venir ellos	visto + clave	corrige v1	la clave da «me poda benir ellos lo dicen»
+7	041_22	ello[?]	ello	reconozca su Rep[ubli]ca	visto + clave	corrige v1	la clave da «a que reconoi-ca su»: quieren obligar al Rey a reconocer la República
+7	042_02	[¿?] de maneras[?] mayormente	sufrirles sus demasias mayormente	sufrirles sus demasias mayormente	visto + clave	igual	la clave da «sufrirles sus demasias maior-»
+7	042_07	de mandar[?] [¿?] nueva resolucion[?]	de mandar se tome nueva resolucion	de mandar se tome nueva Resolucion	visto + clave	igual	la clave da «mandar se -ome -e resolucion»
+7	042_08	conveniencia[?]	conveniencia	conveniencia	visto	igual	la clave no lo confirma
+7	042_09-10	esse[?] / aguarde[?]	esse / aguarde	q[ue] se / apresure	visto + clave	corrige v1	la clave da «obliga a que se apresure»
+7	042_11	no se [¿?]	no se oye cosa particular	no se oye cosa par[ticul]ar	visto + clave	igual	la clave da «no se oie cosa particular»
+7	042_18	que a[?] brando[?]	(sin resolver)	que abra sido	visto + clave	se resuelve	la clave da «que abra sido para»
+7	042_20	govierno[?] [¿?]	govierno y se hara mas dificultoso	dominio y sera mas dificultoso	visto + clave	corrige v1	la clave da «este dominio i sera mas dificultoso»
+7	043_03	que no son [¿?]	que no son presviteria- / nos	que no son presviteria- / nos	visto + clave	igual	la clave da «no son presbiteria-»
+7	043_08	ellos que [¿?]	(sin resolver)	&c. Dios a V.E. &c (probable)	probable	se resuelve	fórmula de despedida; en la cifra la carta sigue en claro con «Dios guarde a V.E.»
+19	110_01	Dip[uta]do[?]	Dip[uta]do	Dip[uta]do	visto + clave	igual	la clave da «diputado»
+19	110_02	en el g[?]°	en el G[obiern]o (probable)	en el C[onsej]o	visto	corrige v1	la misma abreviatura que en «C^o de Estado» (129_16)
+19	110_03	della [?] que havian	(sin resolver)	hallo	visto + clave	se resuelve	la clave da «-lo que abian»
+19	110_05	[vein]te[?] dos	[vein]te dos	sig[uien]te dos	visto + clave	corrige v1	la clave da «siguiente dos deste mes»: el miércoles 2 de julio de 1653
+19	110_07	li[cenci]a[?] para ablase[?]	li[cenci]a para ablarse	respuesta ablase	visto + clave	corrige v1	la clave da «dado respuesta ablase»: no se les ha dado respuesta; se habla variamente
+19	110_11	que se d[?]lan / de remitir	que si de[x]an / de remitir (probable)	si Olan- / deses insisten	visto + clave	corrige v1	la clave da «que si [olandeses] insisten en comprender»
+19	110_14	Rumor[?] ... declaravan[?] para ella[?]	Rumor ... declaravan para ella	Veremos ... y de ellos avisare a V.E.	visto + clave	corrige v1	la clave da «-remos los pasos que ba dando i dellos -are a»
+19	110_19	recujan[?]	(sin resolver)	escusen	visto + clave	se resuelve	la clave da «a fin de que le escusen»
+19	110_20	costandose[?]	costandose	engolfandose	visto + clave	corrige v1	la clave da «engol-ndose por la Noruega»
+19	110_23	la d[?]merad[?]	(sin resolver)	la dificultad	visto	se resuelve	en la foto, «la dificultad que lo embarazava»; la clave solo da «la ... d»
+19	111_01	restituiesen[?]	creciesen (probable)	creciesen	visto + clave	se afina	la clave da «sobre que no se -reciesen»
+19	111_03	y q[ue] en m[?]	(sin resolver)	dizenme	visto + clave	se resuelve	la clave da «i dicen me esta cerca»
+19	111_03	acomodarse[?]	acomodarse	acomodarse	visto + clave	igual	la clave da «a-darse»
+23	129_01	h[?]co[?] ... vo[l]vi[?] ... Ransteerro[?]	(sin resolver)	Poco veo de aqui q[ue] referir a V.E. con este correo	visto + clave	se resuelve	v1 dejaba «bolui a Ransteerros»; la clave da «poco beb de aqui que referir a [V.E.] con este correo»
+23	129_03	adelan[tan?] ye cruen[?]	(sin resolver)	ablan y escriven largo	visto + clave	se resuelve	la clave da «cada dia blan i esriben largo»
+23	129_04	m[a]s[?]	m[a]s	m[ayo]r es	visto + clave	corrige v1	la clave da «i maior es la flaqueza»; en la foto, «m^r es la flaqueza»
+23	129_05	Dom[ini]o[?]	Dom[ini]o	Gov[ier]no	visto + clave	corrige v1	en la foto, «Gou^o»; la clave da «los deste go»
+23	129_08-09	se entren[?] / tasancen[?] la razonable	se conten- / tasen con lo razonable (probable)	se conten- / taran con lo razonable	visto + clave	corrige v1	la clave da «amainaran i se conten- taran con lo razonable»; v1 decía «tasen»
+23	129_11	arra[?]	(sin resolver)	quedasse a	visto + clave	se resuelve	la clave da «no les quedase a que recurrir»
+23	129_11-12	sino [de?] / a las armas	sino a las armas	sino / a las armas	visto + clave	igual	la clave da «sino a las armas»
+23	129_12	consam[ien]to[?]	(sin resolver)	pensam[ien]to	visto + clave	se resuelve	la clave da «este pensamiento»
+23	129_13	Vereasse[?]	Vereasse	ver casi	visto + clave	corrige v1	la clave da «ber ca- ... juzgar»: «este pensamiento ver casi a todos juzgar»
+23	129_14	alasan[?]	(sin resolver)	sacaran	visto + clave	se resuelve	la clave da «sacaran mucho fruto»
+23	129_14	se[?] a tratado[?]	se a tratado	fruto deste tratado	visto + clave	corrige v1	la clave da «mucho fruto deste tratado el portugues»; no dice «puesto que se a tratado»
+24	135_04	de e[ste][?] puerto	del puerto (probable)	del puerto	visto + clave	igual	la clave da «del puert-»
+24	135_08	Gov[ier]no[?]	Gov[ier]no	Gov[ier]no	visto + clave	igual	la clave da «a los deste go»
+24	135_10	Fran[ci]a[?]	Fran[ci]a	Francia	visto	igual	la clave no lo confirma
+24	135_17	G[obier]no[?]	G[obier]no	G[obiern]o	visto	igual	abreviatura
+24	135_18	despensados[?]	despensados	despensado	visto + clave	corrige v1	la clave da «dispensado»: «parece que an despensado en la satisfacion»
+24	135_18	[tachado?: tiempo]	[tachado: tiempo]	[tachado: siempre]	visto	corrige v1	bajo la raya se lee «siempre», no «tiempo»
+24	135_21	sin grandes[?] [?]	sin grandes las	son grandes las	visto + clave	corrige v1	la clave da «en que son grandes las / expresiones»
+24	136_04	vna sola ca[?]	vna sola casa (probable)	vna sola y Vna sola alma	visto + clave	corrige v1	la clave da «quede [he]cha una sola i una sola alma»; no dice «casa»: el «ca» era el «la» de «sola»
+24	136_05	a cuyos de b[?]os[?]	a cuyos subditos	a cuyos subditos	visto + clave	igual	la clave da «a cuios subditos»
+24	136_08	de el S[ecretari]o[?]	de los comisarios (probable)	de los dip[uta]dos	visto	corrige v1	en la foto, «dipp^dos»; la clave da «de los comisarios»: aquí el descifrado no copia la cifra a la letra
+24	136_10	ha[ce]r[?]	hazer	hazer	visto	igual	la clave no lo confirma
+24	136_17	que sea de votar[?]	(sin resolver)	q[ue] se ajustare	visto + clave	se resuelve	la clave da «que se a-tare de los magistra-»
+24	136_21	en la Haya [?] de los	(sin resolver)	Haya y sean de los	visto + clave	se resuelve	la clave da «en la Aia i sean de los»
+24	136_22	d[ic]h[a]s[?]	g[enera]les (probable)	Gen[eral]es	visto + clave	igual	la clave da «genles»
+24	137_05	Estados[?]	Estados	Estados diferente	visto + clave	se afina	la clave da «intencion de los estados diferente en este punto»
+24	137_07	recto[?]	justo (probable)	onesto	visto	corrige v1	en la foto, «onesto»; la clave da «-isto»
+24	137_07	vna b[uen]a[?]	(sin resolver)	Una justa	visto + clave	se resuelve	la clave da «una justa / i ... paz»
+24	137_10	pidieron [?] la ingenuidad[?] am[en]te[?]	pidieron lic[enci]a ingenuidadam[en]te	pidieron lic[enci]a y privadam[en]te se quejan	visto + clave	corrige v1	la clave da «pidieron licencia i pribadamente se quejan»
+24	137_11	de [?] siguieran[?] [?] engañar	(sin resolver)	que los querian engañar	visto + clave	se resuelve	la clave da «de que los querian engañar»
+24	137_13	inseguible[?]	inseguible	inseguible	visto + clave	igual	la clave da «e-equible como sucedio»
+24	137_14	Escozeses[?] ... siguieran[?]	Escozeses ... siguieran	escozeses en la Union q[ue] hizieron	visto + clave	corrige v1	la clave da «en la union que icieron con [ell]os»
+24	137_17	G[obiern]o[?] buelven[?] a [?] / buelven	(sin resolver)	G[obiern]o viendo q[ue] se / buelven	visto + clave	se resuelve	la clave da «biendo que se buelben»
+24	137_19	ordin[ari]o[?]	ordin[ari]o	ordin[ari]o	visto + clave	igual	la clave da «ordinari-»
+24	137_19	justo seria[?]	(sin resolver)	se tiene Por	visto + clave	se resuelve	la clave da «cosa que se tiene por mui»
+24	137_22	no es menos [?] que	no es menos rudeza que	no con menos rudeza que	visto + clave	se afina	la clave da «i no con menos rudeza que»
+24	137_24	hallase[?] [?] de los	hallase clavado de los (probable)	hallase clavado (probable)	probable	igual	en la foto, «clabado»; la clave da «-ase -labado»
+24	138_01	a quienes [?] devia	a quienes Juamo devia	a quienes su amo devia	visto + clave	corrige v1	la clave da «su amo debia»: el rey de Portugal. No es un nombre
+24	138_02	que les Ingleses [?]	(sin resolver)	que les confisco zerca	visto + clave	se resuelve	la clave da «que les con-osco cerca de un / millon»
+24	138_02	Br[asil][?]	Br[asil]	de Un / millon	visto + clave	corrige v1	la clave da «cerca de un millon»; no dice «Brasil»
+24	138_05	continuasen[?]	contentasen	se contentasen	visto + clave	igual	la clave da «se contentasen con asigna-»
+24	138_09	insistio[?] en el C[onsej]o[?]	insistio en el C[onsej]o	insisten en el C[onsej]o (probable)	probable	se afina	la clave da «con que insis-en en el»; la terminación no se ve bien
+24	138_10	a que no[?] concluyan por al ante[?] tirano[?]	a que no concluyan su paz con el tirano	p[ar]a que no concluyan paz con el tirano	visto + clave	se afina	la clave da «que no concluian paz con el tirano»
+24	138_12	superarlo[?]	superarlo	superarlo	visto + clave	igual	la clave da «superarla»
+24	138_13	de esse[?] &c	su desp[ach]o &c (probable)	retardar su desp[ach]o	visto + clave	se afina	la clave da «retardar s-»
+25	141_01	referir[?]	referir	regozijos con	visto + clave	corrige v1	la clave da «rego[c]ijos con el / aviso»
+25	141_03-04	a [?] la / [ob]tenido[?]	la / a tenido	ha / tenido	visto + clave	se afina	en la foto, «ha», no «la»; la clave da «tenido contra»
+25	141_04	llegan[?]	llegan	pues llegan	visto + clave	se afina	la clave da «pues llegan»; el lector copió «que si»
+25	141_05	4o[?]	40	40	visto	igual	cifra subrayada
+25	141_08	tan [?] la ventaja	tan repetida la ventaja	viendo tan repetida la ventaja	visto + clave	se afina	además, «siendo» es «viendo»
+25	141_13	passaron[?]	(sin resolver)	que no vajaran / dellas	visto + clave	se resuelve	la clave da «que no bajaran dellos»: el Gobierno inglés no bajará de esas condiciones
+25	141_16	esto[?]	esto	esto	visto + clave	igual	la clave da «est- embarazado»
+25	141_17	avian[?] ... medianeros[?]	avian ... medianeros	an tomado me dizen es / de bolverse dos dellos	visto + clave	corrige v1	la clave da «la que an tomado me dicen es / de irse»; no hay ningún «medianeros»
+25	141_18-19	estado de / la nego[ci]o[?]	estado de- / l negocio	estado de / su negocio	visto + clave	corrige v1	la clave da «del estado de su [negocio] i quedar»
+25	141_20	g[enera]l[e]s[?]	g[enera]l[e]s	g[eneral]es	visto + clave	igual	la clave da «genles»
+25	141_21	individual[?] ... Intento[?]	individual ... Intento	noticia individual del Intento	visto + clave	se afina	la clave da «la noticia individual del intento»; el lector copió «ingenua»
+26	145_04	entrambas[?]	entrambas	entrambas pues en	visto + clave	se afina	la clave da «que benzan entrambas pues en la Aia»
+26	145_05	mediacion[?]	mediacion	me escrive el Consejero	visto + clave	corrige v1	la clave da «me -aribe el consejero Brun»; no dice «mediacion» ni «Comisario»
+26	145_05	l[e] an dado[?] de gr-[?]	(sin resolver)	han dado por	visto + clave	se resuelve	la clave da «an dado por»
+26	145_06	a la[?] Corona graves[?]	la Vitoria graves	la Vitoria gracias	visto + clave	corrige v1	la clave da «la bitoria gra-ias publicas»: «han dado por la vitoria gracias públicas»; v1 acertó «Vitoria» pero no «gracias»
+26	145_06	[?] car[?] despues[?]	(sin resolver)	p[ubli]cas y aqui se	visto + clave	se resuelve	la clave da «publicas i aqui se a señalado»
+26	145_08	sucedieron[?]	sucedieron	que tuvieron	visto + clave	corrige v1	la clave da «que tubieron»
+26	145_10	otra[?]	otra	otra	visto + clave	igual	la clave da «en una i -tro con que»
+26	145_11	supuesta[?]	supuesta	si se siguiese	visto + clave	corrige v1	la clave da «con que si se siguiese la buelta»
+26	145_14	con[?] a dar	(sin resolver)	gen[eral]es a dar	visto + clave	se resuelve	la clave da «a los estados ge- / nerales»
+26	145_14	colicion[?]	colicion	colicion	visto + clave	igual	la clave da «de la coalicion que se les a propuesto»; el descifrado escribe «colicion»
+26	145_15	a f[?]arse	(sin resolver)	a afijarse	visto + clave	se resuelve	la clave da «benir[i]a -fijarse la guerra»
+26	145_20	140 [mil][?]	140 mil	140 [mil]	visto + clave	igual	en la foto, 140 y el signo de millar; la clave da «mil escudos»
+26	145_20	y [?] pesos	(sin resolver)	es[cudo]s Por los	visto + clave	se resuelve	la clave da «mil escudos por los»; no hay «pesos»
+26	145_21	de los [?] que	(sin resolver)	de los tres en q[ue]	visto	se resuelve	en la foto, «de los tres en q»: los dos primeros plazos de los tres; la clave solo da «en que»
+26	145_22	1000 [mil][?]	(sin resolver)	200 [mil]	visto + clave	se resuelve	en la foto, 200 y el signo de millar; la carta 28 da la misma suma; la clave solo da «mil»
+26	146_02	fee[?]	fee	fee	visto + clave	igual	la clave da «en buena fe»
+27	150_01	Bien merecido es el castigo[?] del capitan	Bien merecido del capitan	Bien merecido del capitan	visto + clave	igual	la clave da «-do del capitan ingles»
+27	150_01-02	aunque lo [h]a[?] [?] [?] / [?] Bantromp[?] el moço	aunque lo obrado / por Bantromp el moço (probable)	lo obrado / Por Bantromp el moço	visto + clave	igual	la clave da «aunque -brado por bantrompel mozo»
+27	150_02	con de [?] sevieron[?] a [?] / desembarazado	con desatencion y bien / desembarazado	con desatencion y bien / desembarazada	visto + clave	se afina	la clave da «con desaten[c]ion i bi- desembarazada»; en femenino
+27	150_05	cas[tig]o[?]	caso	casso	visto + clave	igual	la clave da «del caso en que»
+27	150_07	ni[?] [?] se aya faltado	(sin resolver)	En q[ue]	visto	se resuelve	en la foto, «En q»; la clave da «de que»: aquí el descifrado no copia la cifra a la letra
+27	150_14	estos [?] sintiero[n][?]	estos S[eño]res sienten (probable)	S[eño]res sienten	visto + clave	igual	la clave da «estos es sienten que»
+27	150_16	di[?]gorios[?]	(sin resolver)	dichosos (probable)	probable	se resuelve	la foto parece decir «digoios»; la clave da «mas dichosos en conseguirla»: «más dichosos en conseguirla que en persuadirla»
+27	150_17	danme[?]	dan mas	dan mas	visto + clave	igual	la clave da «dan mas»
+27	150_22	trava sa[?]	trabaja	travaja	visto + clave	igual	la clave da «trabaja de noche i de dia»
+27	151_01	insistan[?]	instan	instan	visto + clave	igual	la clave da «-istan»
+27	151_03	cobranza[?]	(sin resolver)	tenerla	visto + clave	se resuelve	la clave da «terirla de los su-»: «este Consejo de Estado para tenerla de los suyos»
+27	151_05	ahecho[?] las[?]	(sin resolver)	a hecho p[ar]a q[ue]	visto	se resuelve	en la foto, «y a hecho P^a q»; la clave da «e que»
+27	151_06	save[?]	save	no se save	visto + clave	se afina	la clave da «i no se sabe»; el lector copió «aunque»
+27	151_09	informarle[?]	(sin resolver)	in- / plorando el	visto + clave	se resuelve	la clave da «impl- / orando el auxili-»
+27	151_09	aviso[?] de Ramo[?]	aviso de Ramo	auxilio de su amo	visto + clave	corrige v1	la clave da «el auxili- de su amo i pidiendo»; no existe ningún «Ramo»
+28	155_04	hazen[?]	hazen	hacen	visto + clave	igual	la clave da «acen»
+28	155_14	por[?]	por	pero	visto + clave	corrige v1	la clave da «pero la penuria»; en la foto, «pero» con la p cruzada por el trazo del renglón de abajo
+28	155_15	cubrian[?]	cubrian	se cubren ya	visto + clave	corrige v1	la clave da «con que se cubren ia»
+28	155_16	Juamo[?]	Juamo	su amo	visto + clave	corrige v1	«a despachado a su amo»: el embiado de Portugal escribe a su rey. No es un nombre: la S larga parecía una J
+28	155_17	hasta[?] ... si no[?]	hasta ... si no	hasta que llegue la respuesta dize no hara	visto + clave	corrige v1	la clave da «respuesta dice no ara»
+28	155_18	alg[un]o[?] desengañado de que [¿?] da satisfacion	alg[un]o desengañado de que si no da satisfacion	algo desengañado de que si no da satisfacion (probable)	probable	se afina	en la foto, «alg^o»; la clave da «al- desengañado de que sino da»
+28	155_22	nov[eda]d[?] y dura[?] lle[?] que[?]	(sin resolver)	nov[eda]d q[ue] dezir a V.E. que es &c (probable)	probable	se resuelve	la clave da «novedad que decia»; el «que es» final, junto a la rúbrica, no es seguro
+29	158_07	comiençan[?]	comiençan	como gente	visto + clave	corrige v1	la clave da «como c-»: «porque estos señores, como gente / nueva, son tan dificultosos»
+29	158_08	nueua[?] [¿?] frutos[?]	nueua son tan difficultosos	nueva son tan difficultosos y tan desseosos	visto + clave	se afina	igual que en v1; además, «grandes effectos» es «tan desseosos» (la clave da «deseosos»)
+29	158_11	Brem[en][?]	Brem[en]	Prin[cip]es	visto	se resuelve	en la foto, «Prin» y «es» volado: «los ministros de Príncipes que han venido aquí»; la clave no da nada anclado
+29	158_12	offre[ce][?]	offrece	ofrece	visto + clave	igual	la clave da «se ofrece»
+30	161_05	ord[e]n[?]	ord[e]n	din[er]o	visto + clave	corrige v1	en la foto, «din^o»; la clave da «por -alta de di-ir- / o que espera»
+30	161_06	[¿?] continua[?]	se continua	se entretiene en	visto + clave	corrige v1	en la foto, «Se entretiene»; la clave da «entretiri-en solicitar»
+30	161_08	tiene[?]	se tiene	se tiene	visto + clave	igual	la clave da «juntamento se tiri»
+30	161_09-10	aprouade[?] [¿?]	(sin resolver)	procede / con sinceridad	visto + clave	se resuelve	la clave da «no procede con sinceridad»; se lee así en la foto
+31	164_06	[¿?]mente	(sin resolver)	p[articular]mente contra el G[enera]l (probable)	probable	se resuelve	en la foto, «y p^mente contra el g^l»; la clave tiene ahí dos signos del nomenclátor sin valor bueno
+31	164_08-09	dexo[?] [¿?]mentada	y ex- / -perimentada	y ex- / perimentada	visto + clave	igual	la clave da «i ... experi-»
+31	164_09	[¿?]	todo	el todo	visto + clave	se afina	la clave da «el todo»; v1 decía solo «todo»
+31	164_11	aduertidos[?] y [¿?] diga[?]	(sin resolver)	los accidentes q[ue] pueden suceder	visto + clave	se resuelve	v1 daba «los aduertidos» por claro; la clave da «los acidentes que pueden suceder» y así se lee en la foto
+34	177_01	consequencia[?]	consequencia	consequencia (probable)	probable	se afina	antes de la cifra: la clave no llega; la primera letra es rara
+34	177_10	lenta[?]	(sin resolver)	viva	visto + clave	se resuelve	la clave da «mui biba»
+34	177_10	decía[?] se concluiría[?]	decía se concluiría	a zerca de si se concluira	visto + clave	corrige v1	la clave da «i aunque cerca de si se conclui-»: «aunque acerca de si se concluirá hay variedad de opiniones»
+34	177_12	conservaran[?]	concertaran	conzertaran	visto + clave	igual	la clave da «se concertaran»
+34	177_14	que se le [¿?] dizen[?] que	que se le traian, sino que	que nos dizen traian sino que	visto + clave	se afina	la clave da «comision que nos dicen traian sino que»
+34	177_16	s[egú]n[?] se presume[?] que no se atreven[?]	s[egú]n se presume que no se atreven a romper (probable)	si bien se piensa que en esto ay trampa	visto + clave	corrige v1	la clave da «si bi- se piensa que en esto ai [t]rampa»; no dice «atreven a romper»
+34	177_22	est[e] [¿?]	este C[onsej]o	este C[onsej]o	visto	igual	en la foto, «este C^o»; la clave da «esteo»
+34	178_02	santancana[?]	Santa Ana (probable)	Santa Ana	visto + clave	igual	la clave da «santa-»; la carta 35 lo escribe «Santa Anna»
+34	178_09	mía[?] y llegó[?]	mía que llegó	Una ora antes q[ue] fuese	visto + clave	corrige v1	v1 daba «una carta mia q llego» por visto; la clave da «-r antes que fuese / a la»
+34	178_10-11	Luego de Plemua[?] por[?] la posta[?]	Llegó de Plemua por la posta	llego de Plemua Por / la posta	visto + clave	igual	la clave da «llego de Plemua por la posta»
+34	178_11	Fran[cis]co[?]	Fran[cis]co	gen[tilhombr]e frances (probable)	probable	corrige v1	en la foto, «Un gen^e frances criado del Prin^e de Conde»; la clave da «un ge n-». No es «don Francisco»
+34	178_14	havían[?]	havían	havian	visto + clave	igual	la clave da «que abian»
+34	178_16	asseguróme[?] ... pudo[?]	asseguróme ... pudo	asegurarnos de que dio	visto + clave	corrige v1	la clave da «asegurarnos ... que dio la buelta»
+34	178_17	Plemua[?] y que proseguía[?] en aque[l]	Plemua y que quedaua en aquel (probable)	Plemua y que quedava en aquel	visto + clave	igual	la clave da «Plemua i que daba en aquel»
+35	182_01	Estos [¿?] no han tomado	Estos S[eño]res no han tomado	Estos S[eño]res no han tomado	visto + clave	igual	la clave da «estos [eñor]es no an tomado»
+35	182_06	tomarán[?]	tomarán	tomaran	visto + clave	igual	la clave da «no la tomaran»
+35	182_07	la[s] an[?]	la an	han apre-	visto + clave	corrige v1	la clave da «de amburgo an apre-»; la «L» que se leía es la h de «han»
+35	182_10	presume[?] ... allá[?]	presume ... allá	segun escriven de alla	visto + clave	corrige v1	v1 daba «se presume vienen de allá» por claro; la clave da «segun es- riben de a[ll]i»
+35	182_12	obleguen[?]	obleguen	obligue a	visto + clave	corrige v1	la clave da «no obligue a escarmiento»
+35	182_15	de [¿?] navío, [¿?] pero	(sin resolver)	sequestrada Un año ha	visto + clave	se resuelve	la clave da «se alla sequestrada un año a pero la gentecilla»
+35	182_18	turco[?]	turco	turco	visto + clave	igual	la clave da «el turco»
+35	182_19	tratación[?]	tratación	tratacion	visto	igual	la clave tiene ahí un signo que no lo confirma
+35	182_20-21	esperan / ca[?] de su conclusión	esperan- / ça de su conclusión	esperan- / ça de su conclusion	visto	igual	palabra partida entre renglones
+35	183_02	80[?]	(sin resolver)	80 (o 180)	sigue dudoso	sigue dudoso	un trazo delante del 80 puede ser un 1 o el final de «de»; la clave no da la cifra
+35	183_08	tener a m[¿?]	(sin resolver)	continuam[en]te	visto + clave	se resuelve	la clave da «comunican continuamento»: «comunican continuamente al embiado de Francia»
+35	183_09	todo lo que [¿?]	(sin resolver)	todo lo q[ue] les	visto + clave	se resuelve	la clave da «todo lo que les»
+35	183_11	conven[cimien]to[?]	conven[cimien]to	consentim[ien]to	visto + clave	corrige v1	la clave da «consencimiento»; en la foto, «consentim^to», no «conuencim^to»
+35	183_12	Dios[?]	Dios	Dios	visto	igual	la clave no lo aclara
+35	183_13	[¿?] lo de [¿?]	(sin resolver)	s[obr]e todo &c	visto + clave	se resuelve	la clave da «-sobr-»; en la foto, la misma abreviatura «s^e» que en 150_21 y 161_07: «pero Dios sobre todo»

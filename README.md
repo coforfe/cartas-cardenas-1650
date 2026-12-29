@@ -205,6 +205,32 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
 
 ## Recent changes and conclusions
 
+### The review of the 14 decipherments, corrected · 29 December 2026
+
+![Three lines: what the copy said and what the photograph and the key say](docs/img/segunda_lectura_ejemplos.png)
+
+*Lines from letters 28 and 26: the copy and the second reading. Ministerio de Cultura. Archivo Histórico de la Nobleza,
+OSUNA,CT.13,D.1(1-37), PARES 3939367.*
+
+- **The review of doubtful words we published earlier the same day had many mistakes of our own.** We had followed the reader's copy without
+  comparing it with the key for the whole line. Do not use `descifrados_revision_v1.tsv`: `resultados/descifrados_revision_v2.tsv` replaces it.
+- **What we did:** reread the 14 decipherments in full (428 lines) in the photographs, with the key for the whole line alongside. The full
+  text is in `resultados/descifrados_segunda_lectura_v2.txt`.
+- **Of the 140 doubts we had called settled, 59 were wrong,** 63 stay the same and 18 are made fuller. Of the 46 we had left doubtful, 45 now
+  have a reading.
+- **Now, of the 186:** 151 can be read in the photograph and the key gives the same, 24 can be read in the photograph alone, 10 are probable
+  and 1 is still doubtful (whether the fleet was to sail with 80 ships or 180).
+- **"Juamo" is nobody:** it is *su amo*, "his master", the King of Portugal, in letters 24 and 28. So is "Ramo" in letter 27.
+- **142 copying mistakes that nobody had marked** (`resultados/descifrados_correcciones_no_marcadas_v2.tsv`). Those that change the sense:
+  *los acreedores* (the creditors), not "los Sacerdotes" (the priests) (26); *200 thousand escudos*, not 30 thousand (28); *el Francés*, not
+  "Olanda" (28); Monday *30 June*, not 23 (19); *la afrenta y la injuria* that princes were doing to Parliament (7).
+- **Two summaries change** in the [commented reading](lectura_cartas_cardenas_1650.en.md): in letter 34 the Dutch negotiation is *muy viva*
+  (very lively), not slow; and letter 27 is not about a punishment, but about the incident at Trapani between an English captain and the
+  younger Van Tromp.
+- **Limits.** This reading was made knowing the key: it is editing, not a test, and it does not change the result of tests 1 and 2 or the
+  "match" column, which are still measured on the first copy. It was made by a single reader (a Claude Code session) and no person has
+  reviewed it. Table B was derived from the first copies, with these mistakes in them: it should be derived again.
+
 ### Table A already existed: it is Brice Dudout's K2 · 29 December 2026
 
 - Cyphersolver has recorded these letters as [`cardenas1650`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) and repeated the 36 similarity figures with its own script.
@@ -224,7 +250,7 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
     p on the sign before). Joined, 14 enter, among them 161 and 162 = *portugues*, 118 = *ingles*, 143 = *ministro*, 144 = *negocio*
     and 167 = *probincia*. The match of the table-B letters goes from 0.836 to 0.845 (`resultados/edicion_tabla_b_v2.txt`,
     `tabla_b_v2_palabras.tsv`).
-  - **The doubts in the 14 decipherments:** a worksheet with the 268 words marked "[?]" and what the key gives at each place
+  - **The doubts in the 14 decipherments** (*this first review had mistakes; the section above replaces it*)**:** a worksheet with the 268 words marked "[?]" and what the key gives at each place
     (`resultados/hoja_dudas_descifrados_v1.txt`). The key is a hint; to correct the copy, it has to be seen in the photograph. **All 14
     letters have been checked against the photographs** (`resultados/descifrados_revision_v1.tsv`, 186 places, because some neighbouring
     doubts go together): 73 are settled by the photograph and the key together, 67 by the photograph alone, and 46 remain doubtful.

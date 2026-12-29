@@ -204,6 +204,31 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
 
 ## Cambios recientes y conclusiones
 
+### Corregida la revisión de los 14 descifrados · 29 de diciembre de 2026
+
+![Tres renglones: lo que decía la copia y lo que dicen la foto y la clave](docs/img/segunda_lectura_ejemplos.png)
+
+*Renglones de las cartas 28 y 26: la copia y la segunda lectura. Ministerio de Cultura. Archivo Histórico de la Nobleza,
+OSUNA,CT.13,D.1(1-37), PARES 3939367.*
+
+- **La revisión de dudas que publicamos este mismo día tenía muchos errores nuestros.** Habíamos seguido la copia del lector sin compararla
+  con la clave del renglón entero. No hay que usar `descifrados_revision_v1.tsv`: la sustituye `resultados/descifrados_revision_v2.tsv`.
+- **Qué hemos hecho:** releer enteros los 14 descifrados (428 renglones) en la foto, con toda la clave del renglón al lado. El texto
+  completo está en `resultados/descifrados_segunda_lectura_v2.txt`.
+- **De las 140 dudas que dábamos por resueltas, 59 estaban mal,** 63 quedan igual y 18 se afinan. De las 46 que dejábamos dudosas, 45 tienen
+  ya lectura.
+- **Ahora, de las 186:** 151 se leen en la foto y la clave da lo mismo, 24 se leen solo en la foto, 10 son probables y 1 sigue dudosa (si la
+  armada iba a salir con 80 navíos o con 180).
+- **«Juamo» no es nadie:** es *su amo*, el rey de Portugal, en las cartas 24 y 28. «Ramo», en la 27, también.
+- **142 errores de copia que nadie había marcado** (`resultados/descifrados_correcciones_no_marcadas_v2.tsv`). Los que cambian el sentido:
+  *los acreedores*, no «los Sacerdotes» (26); *200 mil escudos*, no 30 mil (28); *el Francés*, no «Olanda» (28); el lunes *30 de junio*, no
+  23 (19); *la afrenta y la injuria* que los príncipes hacían al Parlamento (7).
+- **Cambian dos resúmenes** de la [lectura comentada](lectura_cartas_cardenas_1650.md): en la carta 34 la negociación con Holanda va *muy
+  viva*, no lenta; y la 27 no habla de un castigo, sino del suceso de Trápani entre un capitán inglés y el joven Van Tromp.
+- **Límites.** Esta lectura se ha hecho conociendo la clave: es edición, no prueba, y no cambia el resultado de las pruebas 1 y 2 ni la
+  columna «parecido», que siguen medidas con la copia primera. La hizo un solo lector (una sesión de Claude Code) y ninguna persona la ha
+  revisado. La tabla B se sacó con las copias primeras, con estos errores dentro: habría que repetirla.
+
 ### La tabla A ya existía: es la K2 de Brice Dudout · 29 de diciembre de 2026
 
 - Cyphersolver ha registrado estas cartas como [`cardenas1650`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/cardenas1650) y ha repetido las 36 medidas de parecido con su propio programa.
@@ -223,7 +248,7 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
     (161 = «ortug», con la p en el signo de antes). Juntadas, entran 14, entre ellas 161 y 162 = *portugues*, 118 = *ingles*,
     143 = *ministro*, 144 = *negocio* y 167 = *probincia*. El parecido de las cartas de la tabla B pasa de 0,836 a 0,845
     (`resultados/edicion_tabla_b_v2.txt`, `tabla_b_v2_palabras.tsv`).
-  - **Las dudas de los 14 descifrados:** hoja de trabajo con las 268 palabras marcadas «[?]» y lo que da la clave en cada sitio
+  - **Las dudas de los 14 descifrados** (*esta primera revisión tenía errores; vale la del apartado de encima*)**:** hoja de trabajo con las 268 palabras marcadas «[?]» y lo que da la clave en cada sitio
     (`resultados/hoja_dudas_descifrados_v1.txt`). La clave es una pista; para corregir la copia hace falta verlo en la foto. **Revisadas
     las 14 cartas con las fotos** (`resultados/descifrados_revision_v1.tsv`, 186 sitios, porque algunas dudas vecinas van juntas): 73
     quedan resueltos con la foto y la clave a la vez, 67 con la foto sola y 46 siguen dudosos. Ejemplos: en la carta 29, lo que se había

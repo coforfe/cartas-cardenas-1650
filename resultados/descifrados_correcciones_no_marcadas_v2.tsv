@@ -1,0 +1,145 @@
+# Errores de la copia del lector sin marcar, vistos en la segunda lectura de los 14 descifrados. 2026-12-29. Las copias no se tocan.
+# Sacado con analisis/correcciones_no_marcadas.py; no cuenta ortografía, mayúsculas, abreviaturas ni corte de línea, ni lo que va junto a un «[?]».
+carta	renglon	copia_del_lector	segunda_lectura
+6	035_08	a	(sobra)
+6	035_10	remitidose	sometidose
+6	035_11	la entrega	las tropas
+6	035_12	pues	presos
+6	035_12	Principes y	principales
+6	035_22	las	los
+6	035_23	a	Por
+6	036_01	10	20
+7	041_04	de	y
+7	041_05	havian echo	hacian
+7	041_05	venir	tener
+7	041_05	fuerças	fuerça
+7	041_06	el	este
+7	041_07	ya	oy
+7	041_09	solamente	juntamente
+7	041_14	porque esperan	por esperar
+7	041_14	apresto	presto
+7	041_17	medios	motivos por
+7	041_19	le	lo
+7	041_21	esta	arta
+7	041_23	lo	(sobra)
+7	041_23	tratar de-	ser tratados
+7	042_03	va	van
+7	042_04	de	por
+7	042_05	a	p[ar]a
+7	042_05	a	p[ar]a
+7	042_08	Pero	Pues
+7	042_19	(falta)	y
+7	043_04	que	y
+19	110_02	23	30
+19	110_04	el	la
+19	110_08	haver	hacer
+19	110_11	dello	del
+19	110_18	a dalle	p[ar]a dalles
+23	129_04	(falta)	y
+23	129_05	por	lo es
+23	129_07	d[esd]e	q[uan]do
+23	129_09	sino obligarle	sin obligarles
+23	129_10	que les	qual
+23	129_11	[de?]	(sobra)
+23	129_12	q[ue]	y
+23	129_14	Portug[al]	Portug[ue]s
+24	135_03	convendria	consentira
+24	135_08	les	le
+24	135_10	y es	pues
+24	135_14	quien	que
+24	135_16	queda durable	puedo dezir a V.E.
+24	135_20	le	les
+24	136_02	llamavan	llaman
+24	136_12	pocos	que dos
+24	136_19	el	(sobra)
+24	136_21	tendran	residan
+24	136_23	les	(sobra)
+24	137_04	desseando	y siendo
+24	137_05	Continuacion	Intencion
+24	137_08	bolviese	bolverse
+24	137_08	se cuenta	q[uen]ta
+24	137_12	hazer	por ser
+24	137_22	es	con
+24	137_23	Portug[al]	Portug[ue]s
+24	137_23	(falta)	su
+24	138_04	ellos para que	las partes
+24	138_07	mil	mu[cho]s
+24	138_09	tan	dita
+24	138_11	le	les
+25	141_08	siendo	viendo
+25	141_08	de-	(sobra)
+25	141_10	hecharon a	hecha
+25	141_11	(falta)	si
+25	141_11	oblige a	obliga
+25	141_17	q[ue]	y
+25	141_18	Olandeses	bolverse
+26	145_05	Comisario	Consejero
+26	145_05	l[e]	(sobra)
+26	145_07	da a	dia p[ar]a
+26	145_07	(falta)	el
+26	145_08	daño	descalabro
+26	145_09	menos	menor
+26	145_10	la	(sobra)
+26	145_15	la	(sobra)
+26	145_16	(falta)	y
+26	145_18	Sacerdotes	acreedores
+26	145_22	assentaron	ajustaron
+26	146_01	la costa	las costas
+26	146_02	me	no
+26	146_04	no	ni
+26	146_05	continuaran	Contentaran
+26	146_05	las satisfaciones	la satisfacion
+27	150_05	pondera[ci]on	prudenc[i]a
+27	150_07	remediar	lance ni en dar
+27	150_14	Muchos	Mucho es
+27	150_15	(falta)	deven
+27	150_15	vende- der	ser
+27	150_18	venian	vienen
+27	150_21	y	s[obr]e
+27	151_05	cobranza	partenza
+27	151_06	señaladoselo	señaladosele
+27	151_06	aunque	no
+27	151_08	se	(sobra)
+28	155_01	decissiones	de Escocia
+28	155_12	tratan	trahia
+28	155_16	He	El a
+28	155_19	30	200
+28	155_19	Cadi[z]	casi
+28	155_21	de Olanda	del Frances
+29	158_08	grandes effectos	tan desseosos
+29	158_10	ninguno	ningun
+30	161_04	Portug[a]l	Portug[ue]s
+30	161_05	(falta)	Solo
+30	161_07	y	s[obr]e
+30	161_07	el	su
+30	161_08	por hauer	pero hacese
+30	161_08	q[ue]	y
+30	161_10	confirmandole	confirmandoles
+30	161_11	tiene	tienen
+30	161_11	q[ue]	(sobra)
+31	164_04	(falta)	y
+31	164_06	S[eño]r	G[enera]l
+31	164_11	(falta)	p[ar]a prevenir los accidentes
+34	177_01	(falta)	se
+34	177_13	se lo conceden	solo Exceden
+34	177_15	(falta)	Con todo
+34	177_19	los	la
+34	177_20	solos	sola
+34	177_20	admitirán,	admitira
+34	178_05	entendiendo	en viniendo
+34	178_06	ha hecho	hace hacer
+34	178_10	Luego	llego
+34	178_12	traía	trae
+34	178_13	con	En
+35	182_03	andan	andase
+35	182_05	venían	vienen
+35	182_05	aunque	con q[ue]
+35	182_09	Plimua	Plemua
+35	182_15	gente della	gentecilla q[ue]
+35	182_16	sacará	saca es
+35	182_18	(falta)	y
+35	183_02	con	En
+35	183_05	Flandes	Olanda
+35	183_07	Armada desta	Flota de esta
+35	183_09	Flandes	Francia
+35	183_10	con	en

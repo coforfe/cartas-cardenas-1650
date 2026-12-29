@@ -66,15 +66,15 @@ de dos cifras van en filas de cinco: 55 es «sa» y 53, «no». El 173 es una pa
 | 24 | 8-VIII-1653 | B | 0,815 | Un capitán de navío que estorba el comercio. Burdeos, a punto de rendirse. Los ingleses proponen a los holandeses una «coalición». |
 | 25 | 15-VIII-1653 | B | 0,816 | Gran victoria de la armada inglesa sobre la holandesa. Los diputados de Holanda no saben qué partido tomar. |
 | 26 ▲ | 22-VIII-1653 | B | 0,805 | El daño de la batalla fue grande en las dos partes. Al enviado de Portugal le vuelven protestadas dos letras de pago. |
-| 27 | 29-VIII-1653 | B | 0,823 | El castigo del capitán inglés. Los comisarios de Holanda esperan respuesta. En Londres se cree más a las noticias de Holanda que a las del gobierno. |
+| 27 | 29-VIII-1653 | B | 0,823 | El suceso de Trápani entre un capitán inglés y el joven Van Tromp («Bantromp el moço»): el capitán lo tenía «bien merecido», aunque Van Tromp obró «con desatencion». Cárdenas elogia la prudencia del duque. Los comisarios de Holanda esperan respuesta. En Londres se cree más a las noticias de Holanda que a las del gobierno. |
 | 28 | ¿5?-IX-1653 | B | 0,834 | Reparan la armada: treinta navíos podrán salir. La penuria del enviado de Portugal, cuyos criados se despiden. |
 | 29 | 12-IX-1653 | B | 0,877 | Cárdenas presenta los artículos para renovar la paz entre el Rey y la república. |
 | 30 | 26-IX-1653 | B | 0,818 | Nada nuevo con Holanda ni con Portugal. La república nombra embajador ante la reina de Suecia. |
 | 31 | 3-X-1653 | B | 0,805 | Pasquines contra el gobierno y contra Cromwell por las calles de Londres. |
 | 32 | 31-X-1653 | B | 0,888 | Avanza la paz entre las dos repúblicas. |
 | 33 | 7-XI-1653 | B | 0,828 | Dos fragatas inglesas apresan una fragata de San Sebastián con plata del Rey para Flandes y la llevan a Irlanda. En Madrid han soltado a los presos por la muerte del residente inglés. |
-| 34 | 14-XI-1653 | B | 0,768 | Audiencia para pedir que suelten la fragata *Santa Ana*. La negociación con Holanda va lenta. Los puertos, cerrados. |
-| 35 | 21-XI-1653 | B | 0,846 | La *Santa Ana* sigue sin devolver. Apresan otros tres navíos de Hamburgo que traen plata. La armada inglesa saldrá con unos 80 navíos. |
+| 34 | 14-XI-1653 | B | 0,768 | Audiencia para pedir que suelten la fragata *Santa Ana*. La negociación con Holanda va muy viva, y se sospecha una trampa: que la provincia de Holanda firme sola. Los puertos, cerrados. |
+| 35 | 21-XI-1653 | B | 0,846 | La *Santa Ana* sigue sin devolver. Apresan otros tres navíos de Hamburgo que traen plata. La armada inglesa saldrá con 80 navíos (la cifra es dudosa). |
 | 36 | 5-XII-1653 (?) | — | — | Toda en claro, sin cifra. La cubierta resume: «da q.ta de lo sucedido al Protector y entrada del embajador de Portugal». |
 | 37 | 26-XII-1653 | B | 0,845 | Cromwell y el Consejo de Estado disuelven el Parlamento. Unos cuarenta anabaptistas se quedan en la sala hasta que un coronel los echa y cierra las puertas. |
 
@@ -97,6 +97,8 @@ de dos cifras van en filas de cinco: 55 es «sa» y 53, «no». El 173 es una pa
 
 - Nuestra copia de la cifra es de un solo lector por carta. Falta un segundo lector y una versión de consenso.
 - El parecido mide la letra, no el sentido.
+- Los descifrados de las cartas 6, 7, 19, 23-31, 34 y 35 se han releído enteros con la clave delante
+  (`resultados/descifrados_segunda_lectura_v2.txt`). El parecido de la tabla sigue siendo el de la copia primera, hecha sin ver la clave.
 - Los resúmenes salen del descifrado de la época, no de nuestra lectura. Nuestra lectura sirve para comprobar la clave, no para
   corregir el texto.
 - La carta 36 lleva en la cubierta el 5 de diciembre, pero habla del Protector, y Cromwell lo fue el 16 de diciembre (estilo inglés).

@@ -299,3 +299,19 @@ comprobarla. Eso permite:
   `resultados/lecturas_v1/carta11.txt`.
 - **Publicado el 2026-12-28:** https://github.com/coforfe/cartas-cardenas-1650 . Aviso en Cyphersolver: https://github.com/dbourdeau/cyphersolver/issues/4794
   (y una línea en el 4743, que enlaza al nuevo).
+
+## Segunda lectura de 14 descifrados (2026-12-29)
+
+- **Por qué.** Cyphersolver señaló 14 descifrados con muchas palabras dudosas (cartas 6, 7, 19, 23-31, 34 y 35). La primera revisión
+  (`resultados/descifrados_revision_v1.tsv`) se publicó con errores: solo miraba la clave en el hueco y seguía la copia del lector en el resto.
+- **Cómo.** `analisis/hoja_dudas_descifrados_v2.py` escribe la clave de todo el renglón; con ella al lado se han releído en la foto los 428
+  renglones (`resultados/descifrados_segunda_lectura_v2.txt`). Es edición, no prueba.
+- **Resultado (comprobado, contado con la tabla v2):** 186 dudas: 151 con foto y clave, 24 con la foto sola, 10 probables y 1 sin resolver
+  (183_02). Frente a la v1: 63 iguales, 18 afinadas, 59 corregidas, 45 resueltas y 1 dudosa. Además, 142 errores sin marcar
+  (`analisis/correcciones_no_marcadas.py`).
+- **Control de errores:** `analisis/comparar_segunda_lectura.py` compara cada renglón con la clave. Los que se alejan de ella más que la copia
+  lo hacen por abreviaturas, corte de línea o letras que la clave no da; no ha salido ninguna lectura mala más. Que el parecido suba era lo
+  esperado, porque la lectura se hizo con la clave delante.
+- **Dos sitios donde el descifrado de la época no copia la cifra a la letra** (inferido): 136_08 («diputados»; la cifra da «comisarios») y
+  150_07 («en que»; la cifra da «de que»).
+- **Pendiente:** un segundo lector que no vea la clave; repetir la tabla B con estas copias.

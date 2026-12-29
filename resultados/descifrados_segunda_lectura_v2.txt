@@ -1,0 +1,462 @@
+# Segunda lectura completa de los 14 descifrados de la época que tenían muchas dudas (cartas 6, 7, 19, 23-31, 34 y 35). 2026-12-29.
+# Hecha mirando la foto de cada renglón (PARES a tamaño completo) con lo que da la clave en todo el renglón al lado
+# (resultados/hoja_dudas_descifrados_v2.txt). Manda la foto: donde el descifrado de la época dice otra cosa que la cifra, se copia la foto.
+# NO es independiente de la clave: no sirve para medir el parecido ni cuenta como prueba. Las copias de los lectores no se tocan.
+# Un solo lector (una sesión de Claude Code); ninguna persona lo ha revisado.
+# Ortografía original; abreviaturas desarrolladas entre corchetes; [?] = la palabra anterior es probable, no segura.
+
+## Carta 6 (imágenes 035-036)
+035_01: Ayer llego aqui el aviso de haverse ajustado
+035_02: el acuerdo entre el Rey Xp[ristianisi]mo y los de Bordeos
+035_03: pero no dizen ning[un]a particularidad sino que se havia
+035_04: dado libertad a la Princesa de Conde y a los
+035_05: señores que havia alli del Partido para que pudiesen
+035_06: retirarse [tachado: una palabra] con seguridad donde les pareçiesse
+035_07: aqui se maravillan no sin causa de que hallan-
+035_08: dose con tanta ventaja la ciu[da]d de Burdeos
+035_09: y en ella con tanta autoridad y mano la Princesa
+035_10: de Conde y el Duq[ue] de Bullon ayan sometidose
+035_11: a las tropas del Rey sin asentar la libertad de los
+035_12: Principes presos ni la paz q[ue] eran los principales
+035_13: puntos que havian pedido. Pero [entre renglones: donde] la inconstancia de
+035_14: aquella nacion bien se podia esperar este contratiempo.
+035_15: De Escocia se dize q[ue] el Gen[era]l Cromuel a comenzado
+035_16: tratado de acuerdo con aquel estado y abra tres
+035_17: o quatro dias q[ue] con priessa y secreto llego aqui su S[ecreta]rio
+035_18: Pero hasta aora no se a podido penetrar el motivo
+035_19: desta jornada
+035_20: De Portugal faltan cartas con q[ue] no se save lo cierto
+035_21: de lo que obran los Baxeles del Parlamento
+035_22: los quales segun los ordenes q[ue] tienen debian retirarse
+035_23: Por fin de [setiem]bre pero aora oygo dezir se les embia
+036_01: refuerço de 20[?] Baxeles y orden p[ar]a q[ue]
+036_02: perseveren en aquel paraje hasta que vengan
+036_03: las naos de la India y flota del Brasil de lo q[ue]
+036_04: fuere sucediendo ire dando q[uen]ta a V.E. &c.
+
+## Carta 7 (imágenes 041-043)
+041_01: Lo que de aqui puedo dezir a V.E. es que la altivez de
+041_02: estos señores a crecido de manera con el sucesso de
+041_03: Escocia que luego comenzaron a publicar q[ue] no queri-
+041_04: an sufrir mas la afrenta y la Injuria q[ue] los
+041_05: Principes les hacian en querer tener aqui por fuerça
+041_06: sus ministros sin creencia para este estado. Y assi
+041_07: oy hace ocho dias embiaron a notificar al Embax[ad]or
+041_08: de las Provincias de Olanda que dentro de 30[?]
+041_09: saliesse del Reyno embiandole juntamente
+041_10: Un pasaporte p[ar]a que lo pudiesse hazer con brevedad
+041_11: esta semana passa a Flandes el Residente del
+041_12: Duq[ue] de Lorena a quien tambien notificaron
+041_13: saliesse dentro de 20 dias y el no haver hecho con-
+041_14: migo la mis[m]a dilig[enci]a es por esperar me bendra presto
+041_15: la carta de Su Mag[esta]d en mi creencia con el trata-
+041_16: miento que quieren en virtud del aviso q[ue] juzgan
+041_17: abre dado de los motivos por q[ue] no admitieren la
+041_18: otra. Pero en passando el termino poco mas
+041_19: a menos en que me pueda venir ellos lo dizen
+041_20: bien claro q[ue] haran conmigo lo mismo y aun
+041_21: q[ue] es de arta indignidad q[ue] por este medio quie-
+041_22: ran obligar a Su Mag[esta]d a que reconozca su Rep[ubli]ca
+041_23: Prescriviendo la forma en que han de ser tratados
+042_01: la necesidad de contentar esta gente obliga a
+042_02: sufrirles sus demasias mayormente
+042_03: quando van cada dia afirmando mas su
+042_04: govierno y acrezentando sus fuerças por mar
+042_05: y tierra no solo p[ar]a mantenerle sino p[ar]a hacerse
+042_06: temer. De todo he dado ya quenta a Su Mag[esta]d
+042_07: Para que se sirva de mandar se tome nueva Resolucion
+042_08: sobre esta novedad Pues la conveniencia de escusar
+042_09: el lanze de que me hechen de aqui obliga a q[ue] se
+042_10: apresure
+042_11: De Escocia no se oye cosa par[ticul]ar Pero el tiempo esta
+042_12: tan adelante que ya parece se puede obrar poco
+042_13: De Portugal ha llegado Una fragata con aviso
+042_14: al Parlamento de q[ue] sus baxeles havian peleado
+042_15: con Un grande galeon que venia de la India
+042_16: a Lisboa y hechadole a pique. Dizen tambien q[ue]
+042_17: se defendio hasta quedar vivos doce hombres solos
+042_18: que abra sido Para Portugal Perdida no solo grande
+042_19: y sensible sino que aumentara el empeño entre
+042_20: aquel Tirano y este dominio y sera mas dificultoso
+042_21: el acuerdo
+042_22: Estos dias se ha publicado Un acto del Parlam[en]to
+042_23: en q[ue] revocan las leyes penales que se hizieron
+042_24: en tiempo de la Reyna Elisabet contra los
+043_01: que no iban a la Iglesia a quienes llamavan
+043_02: recusantes. y aunque es a favor de los indepen-
+043_03: dientes y demas Sectarios que no son presviteria-
+043_04: nos alcança buena parte a los catolicos y podra
+043_05: facilitar la Reducion de muchas personas
+043_06: y esperase con este Principio se pasara a la de-
+043_07: rogacion de las demas leyes q[ue] ay contra
+043_08: ellos &c. Dios[?] a V.E. &c.
+
+## Carta 19 (imágenes 110-111)
+110_01: El Dip[uta]do de Olanda que se adelanto a los demas
+110_02: tuvo Audiencia en el C[onsej]o[?] el lunes passado 30
+110_03: de Junio y a la buelta della hallo que havian
+110_04: llegado sus tres compañeros y todos quatro la
+110_05: tuvieron miercoles sig[uien]te dos de este mes cuya
+110_06: venida solo se reduce a pedir la paz a este estado
+110_07: y hasta aora no se les ha dado respuesta ablase
+110_08: Variamente en el pronostico que se puede hacer[?]
+110_09: del exito deste tratado y los que juzgan por el
+110_10: deseo que se reconoce en ambas partes el acomo-
+110_11: damiento no dudan del otros piensan que si Olan-
+110_12: deses insisten en comprender en esta paz a los
+110_13: Reyes de Fran[ci]a y Dinamarca se dificultara mucho.
+110_14: Veremos los passos que va dando y de ellos avisare a V.E.
+110_15: de la Armada naval de esta Rep[ubli]ca no se tiene
+110_16: noticia sino que desean encontrar con las naos de la
+110_17: India que se esperan en Olanda en todo este mes de donde
+110_18: han salido diversas embarcaciones pequeñas p[ar]a dalles
+110_19: el aviso del peligro que corren a fin de que le escusen
+110_20: engolfandose p[or] la noruega
+110_21: La negociacion del embiado de Fran[ci]a esta parada y
+110_22: la del Portugues cerca de concluirse porque
+110_23: la dificultad que lo embarazava
+111_01: Hera que no se creciesen a los Ingleses los
+111_02: derechos de la alfondiga en Lisboa
+111_03: y dizenme esta cerca de acomodarse &c.
+
+## Carta 23 (imagen 129)
+129_01: Poco veo de aqui q[ue] referir a V.E. con este correo. Los Dip[uta]dos
+129_02: de Olanda andan muy travajados con su
+129_03: negociacion en que cada dia ablan y escriven largo
+129_04: y quanto m[ayo]r es la flaqueza que muestran tener
+129_05: lo es la altura en que se ponen los deste Gov[ier]no
+129_06: pero como de ambas partes se desea la paz
+129_07: tengo arta sospecha de que q[uan]do aqui ayan
+129_08: tirado la cuerda lo posible amainaran y se conten-
+129_09: taran con lo razonable sin obligarles a [tachado: una] Una
+129_10: guerra desesperada qual seria si excluidos de el
+129_11: acuerdo no les quedasse a que recurrir sino
+129_12: a las armas y hace sospechoso este pensam[ien]to
+129_13: ver casi a todos juzgar que los Olandeses no
+129_14: sacaran mucho fruto deste tratado el Portug[ue]s
+129_15: no acava de concluir el suyo ni el Frances he
+129_16: entendido dias a sea ya aplicado al C[onsej]o de
+129_17: Estado &c.
+
+## Carta 24 (imágenes 135-138)
+135_01: Pero siendo V.E. servido podria hazer
+135_02: advertir al cap[ita]n del navio que no
+135_03: se le consentira que continue el salir
+135_04: del puerto. a impedir el comercio y no
+135_05: obedeciendo impedirle la salida del
+135_06: Puerto. o no recivirle en el a la buelta y
+135_07: mandarme dar aviso p[ar]a que yo informe
+135_08: a los deste Gov[ier]no y le haga castigar
+135_09: En muy mal estado nos dizen las cossas de
+135_10: Francia quedavan las cossas de Burdeos pues
+135_11: a estas horas puede temerse se abra rendido
+135_12: aquella Villa y es de sentir que esto sea
+135_13: sin culpa de nadie porque con esto se declara
+135_14: la mala fortuna a que se deve atribuir
+135_15: su perdida
+135_16: En la neg[ociaci]on de los Olandeses lo que puedo
+135_17: dezir a V.E. es que los deste G[obiern]o parece que an
+135_18: despensado en la satisfacion y [tachado: siempre]
+135_19: que antecedentemente les pedian Porque sin
+135_20: ablar en Uno ni en otro les entregaron Un papel
+135_21: el Viernes passado en que son grandes las
+135_22: expressiones de amor y afecto que hazen
+135_23: y protestan tener a las Provincias Unidas
+136_01: y assi les propusieron Una Union estrechissima
+136_02: q[ue] llaman Coalicion mostrando dessear
+136_03: internarse tan intimam[en]te que de ambas
+136_04: Republicas quede hecha vna sola y Vna sola alma
+136_05: y espiritu en ambas a cuyos subditos se les
+136_06: conzede reciprocam[en]te naturaleza en los
+136_07: dominios de la otra. Los diputados de Olanda
+136_08: Haviendo recivido este papel de los dip[uta]dos
+136_09: del Cons[ej]o tomaron t[iem]po p[ar]a considerarle
+136_10: y hazer respuesta a el la qual dieron el lunes
+136_11: desta semana por escrito diziendo se les declarase
+136_12: mas como se entendia esta Coalicion a que dos
+136_13: dias despues se les satisfizo en Un papel largo
+136_14: que se les entrego antes de ayer y en el
+136_15: declaran muchas particularidades cerca
+136_16: de la Union de Armas navios y flotas
+136_17: y que el num[er]o que se ajustare de los magestrados
+136_18: de las Provincias de Olanda ayan de assistir
+136_19: en Govierno y ser miembros deste Parlam[en]to
+136_20: Como naturales deste Rey[n]o y otros tantos
+136_21: Ingleses residan en la Haya y sean de los
+136_22: magestrados y asembleas Gen[eral]es Como los mismos
+136_23: Olandeses ayer respondieron por escrito los
+136_24: quatro Diputados de Olanda dando muchas
+137_01: gracias al Parlam[en]to Por la affecion que
+137_02: mostravan a los estados gen[eral]es en la Union
+137_03: que les havian propuesto pero que hallandose
+137_04: ellos sin facultad ni ordenes y siendo la
+137_05: Intencion de los Estados diferente en este punto
+137_06: en que no an pensado hasta aora y viniendo
+137_07: solo a hazer Un acuerdo onesto y Una justa
+137_08: y conveniente Paz desseavan bolverse a dar q[uen]ta
+137_09: a sus superiores del sucesso de su negociacion
+137_10: y assi pidieron lic[enci]a y privadam[en]te se quejan
+137_11: de que los querian engañar con este modo
+137_12: de estrecheza nunca oido ni visto y por ser
+137_13: impracticable e inseguible como sucedio a los
+137_14: escozeses en la Union q[ue] hizieron con ellos
+137_15: pues resulto della el hazerse los Ingleses
+137_16: Dueños de aquel Reyno en este estado queda
+137_17: esta negociacion y si los deste G[obiern]o viendo q[ue] se
+137_18: buelven los Olandeses no se reduzen a el modo
+137_19: ordin[ari]o de tratar cossa que se tiene Por muy
+137_20: dificultosa quedara muy roto el neg[oci]o y la
+137_21: guerra a lo q[ue] pareze se continua Por largo
+137_22: t[iem]po y no con menos rudeza que hasta aqui
+137_23: el Portug[ue]s tenia su tratado muy zerca de
+137_24: concluirle pero hallase clavado[?] de los
+138_01: Mercaderes a quienes su amo devia
+138_02: de los bienes que les confisco zerca de Un
+138_03: millon de escudos de que quando este
+138_04: embiado llego aqui concerto con las
+138_05: partes se contentasen con asignaciones
+138_06: en la alfondiga de Lisboa pero hav[ien]do
+138_07: considerado los mu[cho]s accidentes que pueden
+138_08: embarazar aquella cobranza no les
+138_09: pareze dita segura. Con que insisten[?] en el C[onsej]o[?]
+138_10: p[ar]a que no concluyan paz con el tirano
+138_11: sin que primero se les de satisfacion de sus creditos
+138_12: Con que si no halla medio p[ar]a superarlo
+138_13: podra retardar su desp[ach]o &c.
+
+## Carta 25 (imagen 141)
+141_01: Aqui no ay otra cossa q[ue] regozijos Con el
+141_02: aviso q[ue] a llegado de la Gran Vitoria
+141_03: q[ue] la Armada desta Rep[ubli]ca ha
+141_04: tenido contra la de Olanda pues llegan
+141_05: a 40 navios de guerra los que han
+141_06: apressado quemado y hechado a pique
+141_07: que es Cossa tan estraña como se dexa consi-
+141_08: derar viendo tan repetida la ventaja
+141_09: de p[ar]te de los Ingleses de cuya flota
+141_10: solo se hecha menos dos navios. bien se puede
+141_11: Creer que si este golpe no obliga a los
+141_12: Olandeses a que admitan las condiciones
+141_13: q[ue] aqui les han propuesto que no vajaran
+141_14: dellas los deste Gov[ier]no. los diputados de
+141_15: Olanda no saven que partido tomar havi[en]do
+141_16: esto embarazado la resolucion de bolverse
+141_17: todos y assi la que an tomado me dizen es
+141_18: de bolverse dos dellos a dar q[uen]ta del estado de
+141_19: su negocio y quedar esperando los otros 4
+141_20: los Olandeses[?] que los Estados g[eneral]es les embiasen
+141_21: sobre la noticia individual del Intento
+141_22: del Parlam[en]to que es &c.
+
+## Carta 26 (imágenes 145-146; gastada en la prueba 2)
+145_01: Lo que de aqui puedo dezir a V.E. es que parece
+145_02: Se a cumplido a los amigos destas dos
+145_03: Republicas en este Ultimo Combate el desseo
+145_04: de que venzan entrambas pues en la Haya
+145_05: me escrive el Consejero Brun han dado por
+145_06: la Vitoria gracias p[ubli]cas y aqui se a señalado
+145_07: dia p[ar]a darlas tambien por el buen sucesso
+145_08: que tuvieron lo cierto es que el descalabro a sido
+145_09: grande en ambas partes y no menor
+145_10: El destroço de navios en Una y otra con q[ue]
+145_11: si se siguiese la buelta de los Comisarios de Olanda
+145_12: que an quedado aqui haviendo los otros dos la
+145_13: Semana passada partido a dar quenta a los Estados
+145_14: gen[eral]es a dar q[uen]ta de la colicion que se les a puesto
+145_15: Vendria a afijarse la guerra obstinadam[en]te
+145_16: y con duracion haga Dios su santa Voluntad
+145_17: El Portugues no acava de salir del embarazo de
+145_18: los acreedores y aora le a sobrevenido otro con
+145_19: haver buelto de Lisboa protestadas dos letras
+145_20: q[ue] havia dado a este estado de 140 [mil] es[cudo]s Por los
+145_21: dos primeros plazos de los tres en q[ue] se obligo a
+145_22: pagar los [tachado: gastos q[ue] pretendia] 200 [mil] q[ue] se ajustaron
+145_23: los gastos que pretendia havia hecho la Armada
+146_01: De esta Rep[ubli]ca quando fue a las costas de Portu-
+146_02: gal lo qual no parece pondra en buena fee
+146_03: a los mercaderes que tienen Consignaciones
+146_04: para cobrar en la alfondiga de Lisboa ni
+146_05: que se Contentaran con ellas sin la satisfacion q[ue]
+146_06: piden &c.
+
+## Carta 27 (imágenes 150-151)
+150_01: Bien merecido del capitan Ingles aunq[ue] lo obrado
+150_02: Por Bantromp el moço Con desatencion y bien
+150_03: desembarazada. a me hecho V.E. mucha m[erce]d
+150_04: En participarme tan individualm[en]te las circunstancias
+150_05: del casso en que V.E. se a portado con tanta prudenc[i]a
+150_06: que ninguna de las partes puede formar queja justa
+150_07: En q[ue] se aya faltado En prevenir el lance ni en dar
+150_08: toda la possible satisfacion despues de seguido
+150_09: de las cossas de por aca lo que puedo dezir a V.E. es q[ue] los
+150_10: Comisarios de Olanda no an negociado estos dias
+150_11: Con el C[onsej]o de estado ni se piensa lo haran hasta tener
+150_12: respuesta de los estados Gen[eral]es sobre la relacion que les
+150_13: fueron a hacer los comisarios que partieron a la Haya
+150_14: Mucho es lo que estos S[eño]res sienten que Olandeses les pongan
+150_15: a pleito la Vittoria que tuvieron Contra ellos y deven de
+150_16: ser mas dichosos[?] En conseguirla q[ue] en persuadirla a
+150_17: estos pueblos porque Como no aman este Gov[ier]no dan mas
+150_18: Credito a las nuevas que vienen de Olanda que a las
+150_19: que aqui se publican.
+150_20: el Frances no acava de Entablar su negociacion ni de
+150_21: tener respuesta a los papeles que a dado s[obr]e que
+150_22: travaja de noche y de dia pero hasta aora Con
+150_23: poco fruto el Portugues no halla camino
+151_01: P[ar]a librarse de los acreedores que instan
+151_02: por satisfacion de sus creditos y este C[onsej]o de Estado
+151_03: para tenerla de los suyos Con que se le embaraza
+151_04: la Conclusion de su tratado y se le retarda
+151_05: la partenza que penso haver y a hecho P[ar]a q[ue]
+151_06: havia pedido navio y señaladosele y no se save
+151_07: el exito q[ue] tendra su negociado. ayer dezian
+151_08: que despachava Un navio a Lisboa a in-
+151_09: plorando el auxilio de su amo y pidiendo
+151_10: socorro p[ar]a poder salir de aqui donde se halla
+151_11: reducido a gran penuria &c.
+
+## Carta 28 (imagen 155)
+155_01: En las de Escocia se abla sordamente. Los del Parlam[en]to
+155_02: dizen que estan ya acomodadas. Los demas aunque no
+155_03: lo creen no se atreven a decir claro lo contrario. Y como
+155_04: es cossa que dessean hacen mucho casso de aquellos principios
+155_05: Los Diputados de Olanda que quedaron aqui no negocian
+155_06: Esperando la respuesta de los estados y buelta de
+155_07: Los Compañeros y entretanto dan estos S[eño]res mucha
+155_08: priesa a la reparacion de sus navios y esta semana
+155_09: dizen podran salir 30 dellos a la mar que es argum[en]to
+155_10: del gran daño que recivio su Armada en el Ultimo
+155_11: Combate con Olandeses.
+155_12: El embiado del Tirano de Portugal trahia
+155_13: aqui por las Calles descubiertos sus lacayos y cocheros
+155_14: pero La penuria a que las Cossas se an reducido
+155_15: han llegado a despedirse los mas Con que se Cubren ya
+155_16: Los que han quedado. El a despachado a su amo y
+155_17: hasta que llegue la respuesta dize no hara aplicacion
+155_18: alg[un]a algo[?] desengañado de que si no da satisfacion
+155_19: a este estado de los 200 mill escudos y de casi
+155_20: Un millon a los mercaderes no tiene que esperar
+155_21: la Conclusion de su negociado. en el del Frances no se
+155_22: ofrece nov[eda]d q[ue] dezir a V.E. que es[?] &c.
+
+## Carta 29 (imagen 158)
+158_01: Y[a] he estado En la Junta de Comisarios
+158_02: deste g[obiern]o y presentadoles Los Articulos para
+158_03: la renobacion de la paz entre Su Mag[esta]d
+158_04: y esta rep[ubli]ca En conformidad de lo que se ajusto
+158_05: En las Conferencias que tuve con los Comisarios
+158_06: del govierno passado. No se si podremos llegar
+158_07: a la conclusion p[or]q[ue] Estos S[eño]res Como gente
+158_08: nueva Son tan difficultosos y tan desseosos
+158_09: de avanzar sus ventajas que hasta aora no an
+158_10: ajustado ningun [tachado: una palabra] Tratado de quantos
+158_11: han introducido Los ministros de Prin[cip]es q[ue] han
+158_12: Venido aqui En los demas negocios no se ofrece
+158_13: novedad ning[un]a que dezir a V.E. Cuya &c.
+
+## Carta 30 (imagen 161)
+161_01: En las cossas de por aca no veo novedad q[ue] dezir
+161_02: a V.E. ni en el neg[oci]o de los Olandeses
+161_03: por no haverles venido la Respuesta de los
+161_04: Estados gen[eral]es ni en el del Portug[ue]s Por falta de
+161_05: din[er]o que espera de Lisboa. Solo el embiado
+161_06: de Francia se entretiene en solicitar la resp[uest]a
+161_07: de Un papel que dio s[obr]e apresurar su tratado
+161_08: pero hacese poco casso del y Juntam[en]te se tiene
+161_09: desconfianza de que aquella Corona no procede
+161_10: con sinceridad Con esta rep[ubli]ca confirmandoles
+161_11: En esta opinion los avisos q[ue] tienen de Paris
+161_12: Esta rep[ubli]ca ha nombrado Embax[ad]or a la Reyna
+161_13: de Suecia y dicen partira brevem[en]te q[ue] Dios &c.
+
+## Carta 31 (imagen 164)
+164_01: Aca no hallo otra novedad q[ue] participar a V.E.
+164_02: sino es la de hallarse estos Pueblos tan descontentos
+164_03: del gov[ier]no presente que lo an mostrado en
+164_04: haver aparecido estos dias mu[cho]s y differentes
+164_05: Carteles Contra el por todas las Calles y puestos
+164_06: publicos desta plaza y p[articular]mente[?] Contra el G[enera]l[?] Cromuel
+164_07: acumulandole que el tiene la Culpa Por
+164_08: haver puesto en el g[obiern]o gente poco platica y ex-
+164_09: perimentada en negocios p[ar]a governarlo el todo
+164_10: y siendo assi es ning[un]a la ayuda q[ue] tiene en ella
+164_11: p[ar]a prevenir los accidentes q[ue] pueden suceder &c.
+
+## Carta 34 (imágenes 177-178)
+177_01: Cuya consequencia[?] ha sido p[ar]a q[ue] no se tenga
+177_02: noticia del estado En que se halla
+177_03: su Armada hasta que aya salido a
+177_04: la mar y aunque tengo poca Esperanza
+177_05: de que se permita passe el ordin[ari]o desta
+177_06: Semana me pongo a escrivir Por no
+177_07: faltar a bessar a V.E. l[as] m[anos] y dezirle
+177_08: el estado de las Cossas de por aca
+177_09: La neg[ociaci]on de los Olandeses anda muy
+177_10: viva y aunque a zerca de si se concluira
+177_11: ay Variedad de opiniones la mas Comun
+177_12: es que se Conzertaran Porque estos diputados
+177_13: de los estados no solo Exceden de la
+177_14: Comission que nos dizen traian Sino que
+177_15: Van conformando Con todo lo que aqui
+177_16: les piden si bien se piensa que en esto ay trampa
+177_17: y que el intento es hazer el ajustamiento
+177_18: Como pudieren y si las otras Provincias
+177_19: no quisieren venir en el la de Olanda
+177_20: sola le admitira Con que si esto sucediesse
+177_21: Seria cossa de mayores novedades.
+177_22: El lunes passado tuve aud[ienci]a en este C[onsej]o
+178_01: donde aprete quanto pude el punto de
+178_02: la liberacion de la fragata Santa Ana
+178_03: de cuyo Sucesso di quenta a V.E. en mi
+178_04: antecedente y tengo Esperanza de salir
+178_05: brevemente deste embarazo en viniendo
+178_06: la relacion que se les hace hacer a los
+178_07: Capitanes q[ue] la apresaron la qual se
+178_08: embio a pedir aquel mismo dia Con
+178_09: correo expresso Una ora antes q[ue] fuese
+178_10: a la audiencia, llego de Plemua Por
+178_11: la posta Un gen[tilhombr]e[?] frances Criado del
+178_12: Prin[cip]e de Conde que trae a su Cargo
+178_13: la plata y nos saco del cuidado En q[ue]
+178_14: nos tenia la noticia de que havian
+178_15: llevado la fragata a Irlanda Con
+178_16: asegurarnos de que dio la buelta a
+178_17: Plemua y que quedava en aquel
+178_18: puerto &c.
+
+## Carta 35 (imágenes 182-183)
+182_01: Estos S[eño]res no han tomado Resolucion
+182_02: de restituir la fragata Santa Anna
+182_03: andase En esso y De Plemua tengo
+182_04: aviso que havian Examinado a los
+182_05: que vienen Embarcados en ella con q[ue]
+182_06: hasta que vengan los papeles no la tomaran
+182_07: Otros tres navios de Amburgo han apre-
+182_08: ssado las fragatas de este Parlamento
+182_09: y llevadolos a Plemua donde oy se hallan
+182_10: segun escriven de alla y que traen mucha
+182_11: plata y es cossa bien admirable el que
+182_12: no obligue a escarmiento a los q[ue] sacan
+182_13: la plata de España Sin licencia el ver
+182_14: lo que aqui esta passando con la que se halla
+182_15: sequestrada Un año ha pero la gentecilla
+182_16: q[ue] la saca es tal que a trueque de defraudar
+182_17: a su Mag[esta]d de sus derechos querran perdella
+182_18: y que la tenga antes el turco
+182_19: La tratacion de Paz Con Olandeses
+182_20: se Continua con mucho secreto y esperan-
+182_21: ça de su conclusion pero sin embargo los
+182_22: deste Govierno no se descuidan en
+183_01: prevenir su Armada que dizen saldra
+183_02: a la mar En num[er]o de 80[?] navios
+183_03: Dentro de 4 dias y entretanto los puertos
+183_04: Estan cerrados Sin dexar salir ning[un]a
+183_05: Embarcacion porque los de Olanda no
+183_06: puedan tener aviso del Estado y fuerzas de la
+183_07: Flota de esta Rep[ubli]ca. los Diputados de
+183_08: aquellos Estados Comunican continuam[en]te
+183_09: al embiado de Francia todo lo q[ue] les
+183_10: passa en su negociacion en la qual Cami-
+183_11: nan de acuerdo y de comun Consentim[ien]to.
+183_12: y Somos muy amenazados pero Dios
+183_13: s[obr]e todo &c.

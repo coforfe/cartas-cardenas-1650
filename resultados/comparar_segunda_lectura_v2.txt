@@ -1,0 +1,123 @@
+# Parecido de cada renglón con la clave: copia del lector y segunda lectura v2. Control de errores, no prueba (la v2 se hizo con la clave delante).
+
+carta  renglones  lector  segunda lectura v2
+    6         27   0.820   0.872
+    7         55   0.803   0.845
+   19         26   0.872   0.904
+   23         17   0.822   0.888
+   24         84   0.820   0.866
+   25         22   0.824   0.876
+   26         29   0.810   0.874
+   27         34   0.827   0.876
+   28         22   0.840   0.864
+   29         13   0.894   0.922
+   30         13   0.817   0.894
+   31         11   0.820   0.881
+   34         40   0.772   0.830
+   35         35   0.847   0.887
+
+# Renglones donde la v2 se parece a la clave menos que la copia (más de 0,02):
+036_01  0.62 -> 0.58
+    lector: refuerço de 10 baxeles [¿?] p[ar]a q[ue]
+    v2:     refuerço de 20[?] Baxeles y orden p[ar]a q[ue]
+    clave:  refberiodesi
+041_03  0.94 -> 0.92
+    lector: Escocia que luego comenzaron a publicar que no queri-
+    v2:     Escocia que luego comenzaron a publicar q[ue] no queri-
+    clave:  scociaqbelbegocomeniaronapbpolicarqbenoqberi
+041_07  0.77 -> 0.75
+    lector: ya hace ocho dias embiaron a notificar al embax[ad]o[r]
+    v2:     oy hace ocho dias embiaron a notificar al Embax[ad]or
+    clave:  iacerasembiaronanoticaral
+041_16  0.76 -> 0.72
+    lector: miento que quieren en lugar[?] del aviso[?] que tengan[?]
+    v2:     miento que quieren en virtud del aviso q[ue] juzgan
+    clave:  mientoqbeqberenendelmoqbejbigan
+041_20  0.97 -> 0.94
+    lector: bien claro que haran conmigo lo mismo y aun
+    v2:     bien claro q[ue] haran conmigo lo mismo y aun
+    clave:  bienclaroqbearanconigoloismoiabn
+042_02  0.70 -> 0.64
+    lector: [¿?] de maneras[?] mayormente
+    v2:     sufrirles sus demasias mayormente
+    clave:  demasiasmaiorministro
+042_14  0.85 -> 0.81
+    lector: al Parlamento de que sus baxeles havian peleado
+    v2:     al Parlamento de q[ue] sus baxeles havian peleado
+    clave:  elparlamentedeqbesbsabianpeleado
+042_16  0.68 -> 0.63
+    lector: a Lisboa y hechadole a pique. Dizen tambien que
+    v2:     a Lisboa y hechadole a pique. Dizen tambien q[ue]
+    clave:  gosboaiecodoleapiqbesrceseqbe
+042_23  0.96 -> 0.93
+    lector: en que revocan las leyes penales que se hizieron
+    v2:     en q[ue] revocan las leyes penales que se hizieron
+    clave:  enqberebocanlasleiespenalesqbeseireron
+043_06  0.87 -> 0.84
+    lector: y esperase con este principio se passara a la dero-
+    v2:     y esperase con este Principio se pasara a la de-
+    clave:  iesperarseconesteosepasaraladero
+043_07  0.94 -> 0.87
+    lector: gacion de las demas leyes que ay contra
+    v2:     rogacion de las demas leyes q[ue] ay contra
+    clave:  garondelasdemasleiesqbeaiconra
+043_08  0.73 -> 0.47
+    lector: ellos que [¿?]
+    v2:     ellos &c. Dios[?] a V.E. &c.
+    clave:  elos
+110_23  0.88 -> 0.80
+    lector: la d[?]merad[?] que lo embarazava
+    v2:     la dificultad que lo embarazava
+    clave:  ladqbeloembarazaba
+137_21  0.89 -> 0.85
+    lector: guerra a lo que pareze se continua por largo
+    v2:     guerra a lo q[ue] pareze se continua Por largo
+    clave:  gberaloqbeparecesecontirearaporlargo
+141_14  0.94 -> 0.88
+    lector: della los deste G[obiern]o. Los diputados de
+    v2:     dellas los deste Gov[ier]no. los diputados de
+    clave:  elosdestegolosdipbtadosde
+146_06  0.94 -> 0.71
+    lector: que piden &c.
+    v2:     piden &c.
+    clave:  qbepiden
+151_07  0.88 -> 0.85
+    lector: el exito que tendra su negociado. ayer dezian
+    v2:     el exito q[ue] tendra su negociado. ayer dezian
+    clave:  leaitoqbetenirasbnegociodoaierdecian
+158_07  0.83 -> 0.79
+    lector: a la conclusion porq[ue] estos S[eño]res comiençan[?]
+    v2:     a la conclusion p[or]q[ue] Estos S[eño]res Como gente
+    clave:  alaconalbsionbporqbestosescomoc
+158_11  0.91 -> 0.85
+    lector: han introducido los ministros de Brem[en][?] q[ue] han
+    v2:     han introducido Los ministros de Prin[cip]es q[ue] han
+    clave:  antrodbcidolosministrosdeqbean
+158_13  0.72 -> 0.65
+    lector: nouedad ning[un]a q[ue] dezir a V.E. Cuya &c.
+    v2:     novedad ning[un]a que dezir a V.E. Cuya &c.
+    clave:  nobedadningbroqbeciba
+161_01  0.90 -> 0.88
+    lector: En las cossas de por aca no veo nouedad q[ue] decir
+    v2:     En las cossas de por aca no veo novedad q[ue] dezir
+    clave:  enlascosasdeporacasibeonobedadqbedeci
+161_10  0.98 -> 0.80
+    lector: [¿?] con esta repp[úbli]ca, confirmandole
+    v2:     con sinceridad Con esta rep[ubli]ca confirmandoles
+    clave:  conestarepcaconfirmandoles
+178_07  0.88 -> 0.84
+    lector: capitanes que la apresaron, la qual se
+    v2:     Capitanes q[ue] la apresaron la qual se
+    clave:  capitarisqbelapresaronlaqbels
+178_18  0.91 -> 0.83
+    lector: puerto
+    v2:     puerto &c.
+    clave:  pbert
+182_18  1.00 -> 0.98
+    lector: que la tenga antes el turco[?].
+    v2:     y que la tenga antes el turco
+    clave:  qbelatenganteseltbrco
+183_13  0.25 -> 0.18
+    lector: [¿?] lo de [¿?]
+    v2:     s[obr]e todo &c.
+    clave:  brez
