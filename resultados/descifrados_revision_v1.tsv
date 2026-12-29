@@ -1,6 +1,7 @@
 # Revisión de palabras dudosas de los descifrados de la época, mirando la foto (imágenes de PARES a tamaño completo, ampliadas) con lo que da la clave al lado (resultados/hoja_dudas_descifrados_v1.txt). 2026-12-29.
 # Las copias de los lectores no se tocan. grado: «visto» = se lee en la foto; «visto + clave» = se lee en la foto y la clave da lo mismo; «sigue dudoso» = ni la foto ni la clave lo resuelven.
-# Hechas: cartas 23, 25, 28, 29, 30, 31, 34 y 35. Faltan 6, 7, 19, 24, 26 y 27.
+# Hechas: cartas 23, 25, 26, 27, 28, 29, 30, 31, 34 y 35. Faltan 6, 7, 19 y 24.
+# La carta 26 se gastó en la prueba 2: aquí solo se corrige la copia, no cuenta como comprobación.
 carta	renglon	copia_del_lector	propuesta	grado	motivo
 29	158_07	comiençan[?]	comiençan	visto	se lee entera en la foto
 29	158_08	nueua[?] [¿?] frutos[?]	nueua son tan difficultosos	visto + clave	la clave da «son tan di» en ese hueco; en la foto se ve «Sontandi» y el final «-ultosos»; «frutos» era la segunda mitad de «difficultosos»
@@ -72,3 +73,34 @@ carta	renglon	copia_del_lector	propuesta	grado	motivo
 34	178_14	havían[?]	havían	visto	se lee en la foto
 34	178_16	asseguróme[?] ... pudo[?]	asseguróme ... pudo	visto	se lee en la foto
 34	178_17	Plemua[?] y que proseguía[?] en aque[l]	Plemua y que quedaua en aquel (probable)	visto + clave	la clave da «y que da» en el hueco; en la foto, «y q q[ue]daua en aquel»: no dice «proseguía»
+27	150_01	Bien merecido es el castigo[?] del capitan	Bien merecido del capitan	visto	en la foto no aparece «es el castigo»; la clave empieza «...o del capitan ingles»
+27	150_01-02	aunque lo [h]a[?] [?] [?] / [?] Bantromp[?] el moço	aunque lo obrado / por Bantromp el moço (probable)	visto + clave	la clave da «aunque bra d» y «por bantrompel moço»; en la foto, «aunq lo obrado / Por Bantromp el moço»
+27	150_02	con de [?] sevieron[?] a [?] / desembarazado	con desatencion y bien / desembarazado	visto + clave	la clave da «con desat»; en la foto, «con desatencion, y bien / desembaraçado»
+27	150_05	cas[tig]o[?]	caso	visto	en la foto, «del caso»
+27	150_07	ni[?] [?] se aya faltado	(sin resolver)	sigue dudoso	en la foto, «ni q» o «y q» abreviado; la clave da «de que»
+27	150_14	estos [?] sintiero[n][?]	estos S[eño]res sienten (probable)	visto	en la foto, «estos S^res» y un verbo corto; la clave no da nada útil
+27	150_16	di[?]gorios[?]	(sin resolver)	sigue dudoso	la foto dice «digorios»; la clave da «...sos en conseguirla»: quizá otra palabra, sin seguridad
+27	150_17	danme[?]	dan mas	visto + clave	la clave da «as» tras «dan m»; en la foto, «danmas credito»
+27	150_22	trava sa[?]	trabaja	visto + clave	la clave da «trabaja de noche y de dia pero hasta»; en la foto, «trauaja de noche»
+27	151_01	insistan[?]	instan	visto	en la foto, «q instan»
+27	151_03	cobranza[?]	(sin resolver)	sigue dudoso	en la foto no dice «cobranza»: algo como «tirarla» o «tenerla»; la clave da «-la de los suyos»
+27	151_05	ahecho[?] las[?]	(sin resolver)	sigue dudoso	en la foto, «y a hecho» y una abreviatura al final del renglón; la clave da «que»
+27	151_06	save[?]	save	visto	se lee «se saue» en la foto
+27	151_09	informarle[?]	(sin resolver)	sigue dudoso	la clave da «-ndo»; en la foto, algo como «-rando», a caballo de dos renglones
+27	151_09	aviso[?] de Ramo[?]	aviso de Ramo	visto	se lee en la foto; no sabemos quién es Ramo
+26	145_04	entrambas[?]	entrambas	visto	se lee en la foto
+26	145_05	mediacion[?]	mediacion	visto	se lee en la foto
+26	145_05	l[e] an dado[?] de gr-[?]	(sin resolver)	sigue dudoso	en la foto, «Brun landado de gr-»; la clave no lo aclara
+26	145_06	a la[?] Corona graves[?]	la Vitoria graves	visto + clave	la clave da «vit» en ese sitio; en la foto, «la Vitoria graues»: no dice «Corona»
+26	145_06	[?] car[?] despues[?]	(sin resolver)	sigue dudoso	en la foto, un rasgo grande, «car» volado y «de que» o «despues»; la clave no da nada
+26	145_08	sucedieron[?]	sucedieron	visto + clave	la clave da «-ieron lo»; se lee en la foto
+26	145_10	otra[?]	otra	visto	se lee en la foto
+26	145_11	supuesta[?]	supuesta	visto	se lee en la foto
+26	145_14	con[?] a dar	(sin resolver)	sigue dudoso	en la foto, «Con» con abreviatura; la clave da «les»
+26	145_14	colicion[?]	colicion	visto + clave	la clave da «-ion que se les a prop»; en la foto, «colicion»
+26	145_15	a f[?]arse	(sin resolver)	sigue dudoso	en la foto, «a ffarse» o «affearse»; la clave no da nada útil
+26	145_20	140 [mil][?]	140 mil	visto + clave	la clave da «mil»; en la foto, «140» subrayado y abreviatura
+26	145_20	y [?] pesos	(sin resolver)	sigue dudoso	en la foto, una abreviatura antes de «pesos»
+26	145_21	de los [?] que	(sin resolver)	sigue dudoso	en la foto, una palabra corta; la clave da «en»
+26	145_22	1000 [mil][?]	(sin resolver)	sigue dudoso	en la foto, una cifra subrayada y una abreviatura; no se asegura
+26	146_02	fee[?]	fee	visto	«en buena fee», claro en la foto
