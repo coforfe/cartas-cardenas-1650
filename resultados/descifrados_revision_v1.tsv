@@ -1,0 +1,16 @@
+# Revisión de palabras dudosas de los descifrados de la época, mirando la foto (imágenes de PARES a tamaño completo, ampliadas) con lo que da la clave al lado (resultados/hoja_dudas_descifrados_v1.txt). 2026-12-29.
+# Las copias de los lectores no se tocan. grado: «visto» = se lee en la foto; «visto + clave» = se lee en la foto y la clave da lo mismo; «sigue dudoso» = ni la foto ni la clave lo resuelven.
+# Hechas: cartas 29, 30 y 31 (las de menos dudas). Faltan 6, 7, 19, 23, 24, 25, 26, 27, 28, 34 y 35.
+carta	renglon	copia_del_lector	propuesta	grado	motivo
+29	158_07	comiençan[?]	comiençan	visto	se lee entera en la foto
+29	158_08	nueua[?] [¿?] frutos[?]	nueua son tan difficultosos	visto + clave	la clave da «son tan di» en ese hueco; en la foto se ve «Sontandi» y el final «-ultosos»; «frutos» era la segunda mitad de «difficultosos»
+29	158_11	Brem[en][?]	Brem[en]	sigue dudoso	la foto da «Brem» con abreviatura; la clave no da nada anclado
+29	158_12	offre[ce][?]	offrece	visto + clave	la clave da «ce»; en la foto se ve la terminación
+30	161_05	ord[e]n[?]	ord[e]n	visto	abreviatura clara en la foto
+30	161_06	[¿?] continua[?]	se continua	visto + clave	la clave da «se»; en la foto, «s» volada pegada a «continua»
+30	161_08	tiene[?]	se tiene	visto	«se» volado encima de «tiene», como en la copia
+30	161_09-10	aprouade[?] [¿?]	(sin resolver)	sigue dudoso	en la foto, «no se aprouade» y «Consinuridad» o parecido; la clave no da nada anclado
+31	164_06	[¿?]mente	(sin resolver)	sigue dudoso	en la foto, «y» y una palabra abreviada en «-mente» (¿expresamente?); la clave da «comoimento», sin sentido
+31	164_08-09	dexo[?] [¿?]mentada	y ex- / -perimentada	visto + clave	la clave da «peri» en el hueco; en la foto el renglón 8 acaba en «y ex» y el 9 empieza por «-rimentada»: «gente poco platica y experimentada en negocios»
+31	164_09	[¿?]	todo	visto + clave	la clave da «el todo»; en la foto, tras «gouernarlo», una palabra que se lee «todo»
+31	164_11	aduertidos[?] y [¿?] diga[?]	(sin resolver)	sigue dudoso	en la foto, «los aduertidos» claro; lo que sigue («quien ... diga») no se lee bien; la clave no da nada anclado

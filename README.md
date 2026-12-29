@@ -224,7 +224,9 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
     `tabla_b_v2_palabras.tsv`).
   - **The doubts in the 14 decipherments:** a worksheet with the 268 words marked "[?]" and what the key gives at each place
     (`resultados/hoja_dudas_descifrados_v1.txt`). **They still have to be checked in the photographs:** the key is a hint, not enough
-    to correct the copy.
+    to correct the copy. Letters 29, 30 and 31 are done (`resultados/descifrados_revision_v1.tsv`): of 12 places, 5 are settled by the
+    photograph and the key together (in letter 29, what had been copied as "frutos" is *son tan difficultosos*), 3 by the photograph
+    alone, and 4 remain doubtful.
 
 ### The two keys of the London embassy, rebuilt and tested · 28 December 2026
 

@@ -223,6 +223,8 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
     (`resultados/edicion_tabla_b_v2.txt`, `tabla_b_v2_palabras.tsv`).
   - **Las dudas de los 14 descifrados:** hoja de trabajo con las 268 palabras marcadas «[?]» y lo que da la clave en cada sitio
     (`resultados/hoja_dudas_descifrados_v1.txt`). **Falta mirarlas en las fotos:** la clave es una pista, no basta para corregir la copia.
+    Hechas las cartas 29, 30 y 31 (`resultados/descifrados_revision_v1.tsv`): de 12 sitios, 5 quedan resueltos con la foto y la clave a la vez
+    (en la carta 29, lo que se había copiado como «frutos» es *son tan difficultosos*), 3 con la foto sola y 4 siguen dudosos.
 
 ### Las dos claves de la embajada de Londres, reconstruidas y probadas · 28 de diciembre de 2026
 
