@@ -1,0 +1,28 @@
+# Trozos repetidos entre signos seguidos de la tabla B (issue 4794). Parecido ponderado, cartas de la tabla B. Base: 0.8364
+signo_1	signo_2	veces_seguidos	valor_1	valor_2	valor_2_propuesto_tras_signo_1	parecido	diferencia	entra
+118	et	8	ngles	es	∅	0.8360	-0.0004	no
+120^+	169	2	pe	per	r	0.8365	+0.0001	sí
+162	et	2	ugues	es	∅	0.8363	-0.0001	no
+oen	et	12	des	es	∅	0.8360	-0.0004	no
+pe	pe	2	de	de	∅	0.8364	-0.0000	no
+ro	ro	2	to	to	∅	0.8365	+0.0001	sí
+# Con los aceptados juntos (2): 0.8365 (+0.0001)
+
+# Palabras de nomenclátor repartidas entre vecinos. Base de esta parte: tabla B con las uniones aceptadas arriba.
+signo	valor_tabla_B	palabra_propuesta	veces	parecido	diferencia	entra
+113	None	go	4	0.8372	+0.0006	sí
+118	ngles	ingles	9	0.8374	+0.0003	sí
+141	None	mento	13	0.8400	+0.0026	sí
+143	inis	ministro	2	0.8403	+0.0003	sí
+144	nego	negocio	5	0.8407	+0.0003	sí
+145	None	acion	4	0.8413	+0.0007	sí
+156	None	tro	5	0.8427	+0.0013	sí
+161	ortug	portugues	4	0.8430	+0.0004	sí
+162	ugues	portugues	2	0.8433	+0.0002	sí
+167	robi	probincia	4	0.8440	+0.0007	sí
+180	sum	sumagd	3	0.8444	+0.0004	sí
+190	None	enor	2	0.8443	-0.0001	no
+193	tiemp	tpo	3	0.8445	+0.0001	sí
+196	mbien	tambien	2	0.8447	+0.0002	sí
+611	ta	trata	2	0.8449	+0.0002	sí
+# Con todo lo aceptado (uniones 2, palabras 14): 0.8449 (+0.0084 sobre la tabla B)

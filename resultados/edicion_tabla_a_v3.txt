@@ -1,0 +1,9 @@
+# Edición de la tabla A con valores de la K2 (issue 4794). Parecido ponderado por longitud, cartas 1-10. Base (tabla A sellada): 0.8785
+signo	valor_K2	veces_en_1-10	valor_tabla_A	parecido_con_el_valor	diferencia	entra
+a	h	2	None	0.8785	+0.0000	no
+pe	ye	6	None	0.8787	+0.0002	sí
+2	n	2	None	0.8786	+0.0001	sí
+4	s	6	None	0.8786	+0.0001	sí
+12	d	1	None	0.8785	-0.0000	no
+# Con los aceptados juntos (pe = ye, 2 = n, 4 = s): 0.8789 (+0.0004)
+# Por carta, antes -> después: 1: 0.951 -> 0.951; 2: 0.935 -> 0.935; 3: 0.891 -> 0.891; 4: 0.886 -> 0.887; 5: 0.898 -> 0.898; 6: 0.822 -> 0.823; 7: 0.805 -> 0.806; 8: 0.850 -> 0.850; 9: 0.877 -> 0.877; 10: 0.867 -> 0.867

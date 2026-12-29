@@ -213,6 +213,16 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
   cifra hasta noviembre de 1650 (inferido por Cyphersolver).
 - **La tabla B es nueva:** no le conocemos lectura anterior.
 - Respuesta completa en el [aviso 4794](https://github.com/dbourdeau/cyphersolver/issues/4794).
+- **Lo que proponía Cyphersolver, hecho como edición** (no son pruebas: las cartas ya se usaron), con la regla de que un valor entra
+  solo si sube el parecido con el descifrado de la época:
+  - **Cinco valores de la K2** que la tabla A dejaba sin valor: entran pe = ye, 2 = n y 4 = s; a = h y 12 = d no cambian nada. Son signos
+    raros: el parecido de las cartas 1-10 pasa de 0,8785 a 0,8789 (`resultados/edicion_tabla_a_v3.txt`).
+  - **Palabras partidas en la tabla B:** el emparejamiento automático repartía algunas palabras del nomenclátor entre signos vecinos
+    (161 = «ortug», con la p en el signo de antes). Juntadas, entran 14, entre ellas 161 y 162 = *portugues*, 118 = *ingles*,
+    143 = *ministro*, 144 = *negocio* y 167 = *probincia*. El parecido de las cartas de la tabla B pasa de 0,836 a 0,845
+    (`resultados/edicion_tabla_b_v2.txt`, `tabla_b_v2_palabras.tsv`).
+  - **Las dudas de los 14 descifrados:** hoja de trabajo con las 268 palabras marcadas «[?]» y lo que da la clave en cada sitio
+    (`resultados/hoja_dudas_descifrados_v1.txt`). **Falta mirarlas en las fotos:** la clave es una pista, no basta para corregir la copia.
 
 ### Las dos claves de la embajada de Londres, reconstruidas y probadas · 28 de diciembre de 2026
 

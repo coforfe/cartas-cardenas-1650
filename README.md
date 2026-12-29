@@ -214,6 +214,17 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
   until November 1650 (inferred by Cyphersolver).
 - **Table B is new:** we know of no earlier reading of it.
 - Full answer in [notice 4794](https://github.com/dbourdeau/cyphersolver/issues/4794).
+- **What Cyphersolver suggested, done as editing** (not tests: the letters have already been used), with the rule that a value enters
+  only if it raises the match with the period decipherment:
+  - **Five K2 values** that table A left without a value: pe = ye, 2 = n and 4 = s enter; a = h and 12 = d change nothing. They are rare
+    signs: the match of letters 1-10 goes from 0.8785 to 0.8789 (`resultados/edicion_tabla_a_v3.txt`).
+  - **Split words in table B:** the automatic alignment spread some nomenclator words across neighbouring signs (161 = "ortug", with the
+    p on the sign before). Joined, 14 enter, among them 161 and 162 = *portugues*, 118 = *ingles*, 143 = *ministro*, 144 = *negocio*
+    and 167 = *probincia*. The match of the table-B letters goes from 0.836 to 0.845 (`resultados/edicion_tabla_b_v2.txt`,
+    `tabla_b_v2_palabras.tsv`).
+  - **The doubts in the 14 decipherments:** a worksheet with the 268 words marked "[?]" and what the key gives at each place
+    (`resultados/hoja_dudas_descifrados_v1.txt`). **They still have to be checked in the photographs:** the key is a hint, not enough
+    to correct the copy.
 
 ### The two keys of the London embassy, rebuilt and tested · 28 December 2026
 

@@ -1,0 +1,301 @@
+# Palabras dudosas de 14 descifrados de la época, con lo que da la clave en ese sitio (tabla A v3 en 1-10; tabla B con las uniones y
+# palabras de la edición v2 en 11-37). Texto normalizado como en las medidas (sin h, v/u = b, y = i, sin letras dobles).
+# Columnas: renglón · lo que copió el lector · contexto del descifrado (# = la duda) · lo que da la clave entre los mismos vecinos.
+# 268 dudas en total.
+
+## Carta 6 (24 dudas; parecido de toda la carta 0.822)
+035_03	[?]	adsinoqbesea#dadolibertad	bia
+035_03	[¿?]	adsinoqbesea#dadolibertad	bia
+035_05	[?]	resqbeabiali#delpartidopa	senoresqbeabialidelpartidop
+035_06	[tachado: conçienda?]	senretirarse#consegbridad	bdiesenretirarsecon
+035_07	[¿?]	incabsadeqbe#concertadabe	andose
+035_08	[?]	beconcertada#bentajalacib	ntabentajalacibdad
+035_12	[?]	spbesnicapaz#qeranlosprin	(nada)
+035_13	[?]	ianpedidopor#parlamentari	de
+035_14	[¿?]	podiaesperar#tpodescocias	es
+035_16	[?]	adoiabratres#oqbatrodiasq	c
+035_16	[al margen: Clo?]	adoiabratres#oqbatrodiasq	c
+035_17	[?]	qbecomprensa#legoaqbisbss	to
+035_17	[¿?]	qbecomprensa#legoaqbisbss	to
+035_17	[?]	alegoaqbisbs#secroastaora	p
+035_18	[?]	aqbisbssecro#astaoranosea	roastaoranoseapodidopene
+035_20	[?]	abelasnbebas#deloqbeobran	rto
+035_22	[?]	ienendeberan#retirarseafi	ianretirarsepor
+035_23	[?]	rseafindebre#peroaoraoigo	setiemporeperoaora
+035_23	[?]	irselesembia#refbercodeba	cirselesembiarefberi
+036_01	[¿?]	rcodebaxeles#paqpersebere	i
+036_04	[¿?]	lbrasildelos#sbcediendoqb	q
+036_04	[?]	ossbcediendo#qbedando	ir
+036_04	[?]	endoqbedando#	(nada)
+036_04	[¿?]	endoqbedando#	(nada)
+
+## Carta 7 (30 dudas; parecido de toda la carta 0.805)
+041_04	[?]	adelainjbria#qbelosprinci	riaqbelos
+041_06	[?]	sinreconocer#paraelestado	ia
+041_08	[?]	aqbedentrode#saliesedelre	ga
+041_10	[?]	rconbrebedad#estasemanapa	i
+041_16	[?]	ierenenlbgar#delabisoqbet	(nada)
+041_16	[?]	bgardelabiso#qbetenganabr	moqbejbi
+041_16	[?]	isoqbetengan#abrebiadodel	jbiganapo
+041_17	[?]	ganabrebiado#delosmediosq	dadodelosmot
+041_17	[?]	smediosqbeio#noadmitieren	(nada)
+041_17	[?]	admitierenla#otraperoenpa	onlaotraperoenpasandoeltes
+041_18	[?]	terminoqbeme#amenosenqbem	as
+041_18	[¿?]	terminoqbeme#amenosenqbem	as
+041_19	[?]	enqbemeqbeda#elosledizenb	nir
+041_19	[¿?]	enqbemeqbeda#elosledizenb	nir
+041_22	[?]	bebengaenelo#prescribiend	i
+042_02	[¿?]	agenteobliga#demanerasmai	sbfrirlesbs
+042_02	[?]	igademaneras#maiormenteqb	siasmaiormi
+042_07	[?]	irbademandar#nbebaresolbc	se
+042_07	[¿?]	irbademandar#nbebaresolbc	se
+042_07	[?]	baresolbcion#sobrestanobe	(nada)
+042_08	[?]	conbeniencia#descbsarelan	sladescbsarelaic
+042_09	[?]	qbiobligaese#agbardedesco	s
+042_10	[?]	gaeseagbarde#descocianose	edescocianoseoiecosaparticblar
+042_11	[¿?]	descocianose#peroeltiempo	oiecosaparticblar
+042_18	[?]	bresolosqbea#brandoparapo	po
+042_18	[?]	osqbeabrando#paraportbgal	sidoparap
+042_20	[?]	estegobierno#elacberdoest	amasrficbltosoelacberdoestosr
+042_20	[¿?]	estegobierno#elacberdoest	amasrficbltosoelacberdoestosr
+043_03	[¿?]	riosqbenoson#nosalcancabe	iresbiteria
+043_08	[¿?]	ontraelosqbe#	(nada)
+
+## Carta 19 (17 dudas; parecido de toda la carta 0.874)
+110_01	[?]	eldipdo#deolandaqbes	btadode
+110_02	[?]	dienciaenelg#elbnespasado	(nada)
+110_03	[?]	alabeltadela#qbeabianlega	o
+110_05	[?]	nmiercoleste#dosdestemesc	(sin anclar)
+110_07	[?]	elesadadolia#parablasebar	b
+110_07	[?]	liaparablase#bariamentene	bablasebariamento
+110_11	[?]	iensanqbesed#landeremitir	si
+110_14	[?]	arambcorbmor#lospasosqbeb	s
+110_14	[?]	oideclaraban#paraeladelar	e
+110_14	[?]	rabanparaela#delarmadanab	(nada)
+110_19	[?]	qbeserecbjan#encostandose	nesg
+110_20	[?]	encostandose#porlanorbega	lbondoseporlanorbegala
+110_23	[?]	rseporqbelad#meradqbeloem	(nada)
+110_23	[?]	rqbeladmerad#qbeloembaraz	adqbeloembarazabaerasobre
+111_01	[?]	restitbiesen#alosingleses	(sin anclar)
+111_03	[?]	nlisboaiqenm#estacercadea	dicenmestacercadeai
+111_03	[?]	deacomodarse#	(nada)
+
+## Carta 23 (17 dudas; parecido de toda la carta 0.823)
+129_01	[?]	poco#codeaqbiqbob	beb
+129_01	[?]	pococo#deaqbiqbobia	beb
+129_01	[?]	odeaqbiqbobi#aransterolos	(nada)
+129_01	[?]	obiaranstero#losdipdosdeo	eb
+129_03	[tan?]	cadadiadelan#iecrbenlargo	blaniesa
+129_03	[?]	delaniecrben#largoqbantom	ibenlargoim
+129_04	[?]	argoqbantoms#enlaflaqbeza	(nada)
+129_05	[?]	losdestedomo#perocomodeam	goperoi
+129_08	[?]	aranisentren#tasancenlara	entar
+129_09	[?]	trentasancen#larazonables	onlo
+129_11	[?]	nolesqbedara#qberecbrirsi	seaqberecbrirsa
+129_11	[de?]	erecbrirsino#alasarmasqaz	anoalasarmaoi
+129_12	[?]	esteconsamto#bereaseatodo	ientobercano
+129_13	[?]	samtoberease#atodosjbzgar	g
+129_14	[?]	esnosealasan#mbcopbestoqs	ranmbcofr
+129_14	[?]	bcopbestoqse#atratadoelpo	(nada)
+129_14	[?]	oqseatratado#elportbgnoac	tratadoelportbgbes
+
+## Carta 24 (47 dudas; parecido de toda la carta 0.823)
+135_04	[?]	inbelsalirde#pbertoaimped	l
+135_08	[?]	osdestegobno#ilesagacasti	(nada)
+135_10	[?]	cosasdefrana#qbedabanlasc	(nada)
+135_17	[?]	elosdestegno#pareceqbedan	(nada)
+135_18	[?]	ndespensados#enlasatisfac	(nada)
+135_18	[tachado?: tiempo]	satisfacioni#qbeanteceden	iqbeantecedentemento
+135_21	[?]	besingrandes#expresionesd	las
+135_21	[?]	besingrandes#expresionesd	las
+136_04	[?]	ecabnasolaca#ibnasolalmai	(nada)
+136_05	[?]	basacbiosdeb#osselesconze	it
+136_05	[?]	sacbiosdebos#selesconzede	(nada)
+136_08	[?]	tepapeldelso#delconsotoma	misarios
+136_10	[?]	siderarleiar#larespbestae	(nada)
+136_17	[?]	beseadebotar#delosmagestr	e
+136_21	[?]	endranenlaia#delosmagestr	isean
+136_22	[?]	iasembleasds#comolosmismo	genlescomolosmismos
+137_05	[?]	delosestados#defirmeneste	tadosdif
+137_07	[?]	acberdorecto#ibnabaiconbe	istoibroj
+137_07	[?]	orectoibnaba#iconbeniente	stai
+137_10	[?]	iasipidieron#laingenbidad	nopidieronlicenci
+137_10	[?]	laingenbidad#amtedeqbebsa	adamen
+137_10	[?]	genbidadamte#deqbebsandes	qbejan
+137_11	[?]	edeqbebsande#sigbieraneng	(nada)
+137_11	[?]	ndesigbieran#enganarcones	ianengaro
+137_11	[?]	ndesigbieran#enganarcones	ianengaro
+137_13	[?]	leinsegbible#comosbcedioa	aeqbebiblecomosbcedib
+137_14	[?]	losescozeses#enlabnionisi	cesesenlabnionqbe
+137_14	[?]	onisigbieran#conelospbesr	onconi
+137_17	[?]	silosdestego#belbenabelbe	cobi
+137_17	[?]	estegobelben#abelbenlosol	se
+137_17	[?]	stegobelbena#belbenlosola	se
+137_19	[?]	elmodoordino#detratarcosa	arib
+137_19	[?]	bejbstoseria#lambidificbl	por
+137_22	[?]	poinoesmenos#qbeastaqbiel	rbdeza
+137_24	[?]	rleperoalase#delosmercade	bado
+137_24	[?]	rleperoalase#delosmercade	bado
+138_01	[?]	eresaqbienes#debiadelosbi	bamo
+138_02	[?]	elesingleses#delbrmilonde	rca
+138_02	[?]	nglesesdelbr#milondescbdo	n
+138_05	[?]	econtinbasen#conasignacio	tasenconanogi
+138_09	[?]	nqbeinsistio#enelcoaqbeno	cen
+138_09	[?]	sistioenelco#aqbenoconclb	(nada)
+138_10	[?]	enelcoaqbeno#conclbianpor	qbenocona
+138_10	[?]	ianporalante#tiranosinqbe	(nada)
+138_10	[?]	alantetirano#sinqbeprimer	(nada)
+138_12	[?]	ioasbperarlo#podraretarda	a
+138_13	[?]	tardarsedese#c	n
+
+## Carta 25 (14 dudas; parecido de toda la carta 0.824)
+141_01	[?]	cosaqreferir#sinoelabisoq	jo
+141_03	[?]	dadestarepca#latenidocont	(nada)
+141_04	[?]	epcalatenido#contraladeol	atenidocontro
+141_04	[?]	daqbesilegan#aonabiosdegb	legana
+141_05	[?]	qbesileganao#nabiosdegber	(nada)
+141_08	[?]	rarsiendotan#labentajaded	repetida
+141_13	[?]	bandopasaron#delalosdeste	(nada)
+141_16	[?]	marabienesto#embarazadola	(nada)
+141_17	[?]	osqasilabian#tomadolosmed	eantomado
+141_17	[?]	osmedianeros#deolandesesd	sdeir
+141_19	[?]	tadodelanego#iqbedaresper	sb
+141_20	[?]	osestadosgls#lesembiasens	eslesembiar
+141_21	[?]	baindibidbal#delintentode	(sin anclar)
+141_21	[?]	aldelintento#delparlamtoq	(sin anclar)
+
+## Carta 26 (20 dudas; parecido de toda la carta 0.815)
+145_04	[?]	nenentrambas#qbenlaiamedi	p
+145_05	[?]	aiamediacion#elcomisariob	b
+145_05	[?]	obrbnlandado#degralacoron	po
+145_05	[?]	nlandadodegr#alacoronagra	(nada)
+145_06	[?]	ndadodegrala#coronagrabes	bit
+145_06	[?]	coronagrabes#cardespbesse	(nada)
+145_06	[?]	coronagrabes#cardespbesse	(nada)
+145_06	[?]	onagrabescar#despbessease	(nada)
+145_06	[?]	escardespbes#seasenaladod	iaqbi
+145_08	[?]	sosbcedieron#lociertoesqb	ieronlo
+145_10	[?]	enlabnaiotra#consbpbestal	o
+145_11	[?]	aconsbpbesta#labeltadelos	isesigbiese
+145_14	[?]	alostadoscon#adarqtadelac	les
+145_14	[?]	delacolicion#qbeselesapbe	eonqbeselesaprop
+145_15	[?]	tobendrialaf#arselagberao	ij
+145_20	[?]	aestestadode#ipesosdospri	m
+145_20	[?]	estestadodei#pesosdosprim	l
+145_21	[?]	splacosdelos#qbeseobligoa	en
+145_22	[?]	igoapagarlos#qbeseasentar	gastosqbepretendiamilen
+146_02	[?]	ndraenbenafe#alosmercader	(sin anclar)
+
+## Carta 27 (26 dudas; parecido de toda la carta 0.833)
+150_01	[?]	oeselcastigo#delcapitanin	odelcapitaninglesabnqbebrad
+150_01	[?]	lesabnqbeloa#bantrompelmo	por
+150_01	[?]	lesabnqbeloa#bantrompelmo	por
+150_01	[?]	lesabnqbeloa#bantrompelmo	por
+150_02	[?]	lesabnqbeloa#bantrompelmo	por
+150_02	[?]	eloabantromp#elmococondes	porbantrompelmozb
+150_02	[?]	pelmococonde#sebieronades	zbcondesat
+150_02	[?]	ondesebieron#adesembaraza	(nada)
+150_02	[?]	ndesebierona#desembarazad	(nada)
+150_05	[?]	nciasdelcaso#enqbebeseapo	j
+150_07	[?]	qbejajbstani#seaiafaltado	deqbe
+150_07	[?]	qbejajbstani#seaiafaltado	deqbe
+150_14	[?]	cosloqbestos#sintieroqbeo	e
+150_14	[?]	stossintiero#qbeolandeses	n
+150_16	[?]	endedermasdi#goriosencons	c
+150_16	[?]	rmasdigorios#enconsegbirl	sosenconsegbirlaqb
+150_17	[?]	tegobnodanme#creditoalasn	asa
+150_22	[?]	oiqbetrabasa#denoceidedia	jadenoceidediaperoastab
+151_01	[?]	sqbeinsistan#porsatisfaci	l
+151_03	[?]	paracobranza#delosbioscon	ladelosb
+151_05	[?]	nsoaberiaeco#lasabiapedid	qbe
+151_05	[?]	aberiaecolas#abiapedidona	qbe
+151_06	[?]	abnqbesesabe#elexitoqbete	(nada)
+151_09	[?]	oainformarle#elabisoderam	ndo
+151_09	[?]	marleelabiso#deramoipidie	lib
+151_09	[?]	labisoderamo#ipidiendosoc	sbamoipidiendosocob
+
+## Carta 28 (12 dudas; parecido de toda la carta 0.840)
+155_04	[?]	bedeseanazen#mbcocasodeaq	cenmi
+155_14	[?]	sicocerospor#lapenbriaqbe	(nada)
+155_15	[?]	nqbesecbrian#losqbeanqbed	(nada)
+155_16	[?]	pacadoajbamo#iastaqbelegb	sbamoiastaqbele
+155_17	[?]	oajbamoiasta#qbelegbelare	sbamoiastaqbele
+155_17	[?]	spbestaisino#araplicacion	cenoaraplicacionrmad
+155_18	[?]	acionalgalgo#desenganadod	(nada)
+155_18	[¿?]	nganadodeqbe#dasatisfacio	sino
+155_22	[?]	seofrecenobd#idbraleqbe	a
+155_22	[?]	ecenobdidbra#leqbe	(nada)
+155_22	[?]	enobdidbrale#qbe	(nada)
+155_22	[?]	bdidbraleqbe#	decia
+
+## Carta 29 (6 dudas; parecido de toda la carta 0.893)
+158_07	[?]	rescomiencan#nbebafrbtosi	(nada)
+158_08	[?]	miencannbeba#frbtosigrand	sontandi
+158_08	[¿?]	miencannbeba#frbtosigrand	sontandi
+158_08	[?]	nnbebafrbtos#igrandesefec	os
+158_11	[?]	istrosdebrem#qanbenidoaqb	(nada)
+158_12	[?]	ciosnoseofre#nobedadninga	ce
+
+## Carta 30 (7 dudas; parecido de toda la carta 0.817)
+161_04	[?]	losestadospo#nieneldelpor	genles
+161_05	[?]	faltarleordn#qbesperadeli	(nada)
+161_06	[¿?]	adodefrancia#continbaenso	se
+161_06	[?]	nciacontinba#ensolicitarl	ri
+161_08	[?]	tamtesetiene#desconfianza	ri
+161_09	[?]	anosaprobade#conestarepca	(nada)
+161_10	[¿?]	anosaprobade#conestarepca	(nada)
+
+## Carta 31 (7 dudas; parecido de toda la carta 0.826)
+164_06	[¿?]	sdestaplazai#mentecontrae	comoimento
+164_08	[?]	oplaticadexo#mentadaenego	peri
+164_09	[¿?]	oplaticadexo#mentadaenego	peri
+164_09	[¿?]	pagobernarlo#qsiendoasies	eltodoi
+164_11	[?]	osadbertidos#idigac	(nada)
+164_11	[¿?]	sadbertidosi#digac	(nada)
+164_11	[?]	ertidosidiga#c	(nada)
+
+## Carta 34 (23 dudas; parecido de toda la carta 0.775)
+177_01	[?]	conseqbencia#asidopaqbeno	r
+177_10	[?]	andambilenta#iabnqbeagora	bibaiabnqbece
+177_10	[?]	beagoradecia#seconclbiria	(nada)
+177_10	[?]	seconclbiria#aibariedadeo	(nada)
+177_12	[?]	econserbaran#porqbestosdi	taranporqbestosdipbtadosdelos
+177_14	[¿?]	isionqbesele#dizenqbebanc	(nada)
+177_14	[?]	qbeseledizen#qbebanconfor	traiansino
+177_16	[?]	bilespidensn#sepresbmeqbe	ibi
+177_16	[?]	nsnsepresbme#qbenoseatreb	a
+177_16	[?]	enoseatreben#iqbelintento	ampa
+177_22	[¿?]	beabdiaenest#dondeapreteq	eo
+178_02	[?]	tasantancana#decbiosbceso	ro
+178_09	[?]	obnacartamia#ilegoalabdie	(nada)
+178_09	[?]	artamiailego#alabdiencial	sqbefbese
+178_10	[?]	begodeplemba#porlapostabn	egodeplembaporlapostabnget
+178_10	[?]	odeplembapor#lapostabndon	egodeplembaporlapostabnget
+178_11	[?]	baporlaposta#bndonfrancoc	egodeplembaporlapostabnget
+178_11	[?]	abndonfranco#criadodelpri	a
+178_14	[?]	iadeqbeabian#conlebadolaf	t
+178_16	[?]	ndaasegbrome#deqbepbdodar	strata
+178_16	[?]	omedeqbepbdo#darlabeltapl	(nada)
+178_17	[?]	abeltaplemba#iqbeprosegbi	labeltaplembaiqbeda
+178_17	[?]	qbeprosegbia#enaqbepberto	aenaqbeto
+
+## Carta 35 (18 dudas; parecido de toda la carta 0.852)
+182_01	[¿?]	estos#noantomadore	sesnoantomadot
+182_06	[?]	snolatomaran#otrostresnab	(nada)
+182_07	[?]	sdeambrgolan#apresadolasf	(sin anclar)
+182_10	[?]	lansepresbme#bienendealai	(nada)
+182_10	[?]	ebienendeala#iqbetraenmbc	aiqbetraenmbcaplatab
+182_12	[?]	qbenoblegben#escarmientos	a
+182_15	[¿?]	laqbesealade#nabioperolag	ab
+182_15	[¿?]	sealadenabio#perolagented	a
+182_18	[?]	anteseltbrco#latrataciond	iqbelatenganteseltbrcolagb
+182_19	[?]	olatratacion#depazconolan	gbciondepazcon
+182_21	[?]	toiesperanca#desbconclbsi	l
+183_02	[?]	arconbmerode#nabiosdentro	(sin anclar)
+183_08	[¿?]	banenteneram#losembiadosd	t
+183_09	[¿?]	destodoloqbe#pasaensbnego	les
+183_11	[?]	ombnconbento#isomosmbiame	sencimientoisomosmbiamero
+183_12	[?]	adosperodios#lode	br
+183_13	[¿?]	adosperodios#lode	br
+183_13	[¿?]	perodioslode#	z
+
