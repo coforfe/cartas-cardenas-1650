@@ -204,6 +204,23 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
 
 ## Cambios recientes y conclusiones
 
+### La tabla B servía también en Milán y Nápoles · 1 de enero de 2027
+
+La misma clave aparece en dos cartas de 1650 y 1651 entre el marqués de Caracena, gobernador de Milán, y el conde de Oñate, virrey de
+Nápoles: [cartas-caracena-onate-1650](https://github.com/coforfe/cartas-caracena-onate-1650). No era, por tanto, solo la cifra de la embajada de Londres. Aplicada sin cambiar nada,
+coincide en un 88 % con la copia en claro de la carta de Oñate; la mejor de 200 tablas barajadas, en un 45 %.
+
+Con las dos series juntas se ha repetido la alineación, palabra por palabra, y unos 35 signos que no tenían valor o tenían solo un trozo
+de la palabra quedan añadidos o corregidos. Los más usados:
+
+| pon | fan | b- | q-, g- | 190 | tal | pen | ft | 38- | 33-, 37-, 77- | 187 | tt- | P | oin |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| para | Francia | consejo | como | señor | tanto | particular | conveniencia | habiendo | hacer | satisfacción | cual | aquella | ocasión |
+
+También «156» es «otro» (antes «tro»), y la fila *xa, xe, xi, xo* es «cha, che, chi, cho». La lista completa, con los recuentos, está en
+[`valores_para_cardenas_B.tsv`](https://github.com/coforfe/cartas-caracena-onate-1650/blob/main/resultados/valores_para_cardenas_B.tsv). La tabla de más arriba sigue siendo la v2: no se
+ha vuelto a medir con estos valores.
+
 ### Corregida la revisión de los 14 descifrados · 29 de diciembre de 2026
 
 ![Tres renglones: lo que decía la copia y lo que dicen la foto y la clave](docs/img/segunda_lectura_ejemplos.png)

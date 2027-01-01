@@ -205,6 +205,23 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
 
 ## Recent changes and conclusions
 
+### Table B was also used in Milan and Naples · 1 January 2027
+
+The same key appears in two letters of 1650 and 1651 between the Marquis of Caracena, governor of Milan, and the Count of Oñate, viceroy
+of Naples: [cartas-caracena-onate-1650](https://github.com/coforfe/cartas-caracena-onate-1650). So it was not only the cipher of the London embassy. Applied with nothing changed, it
+agrees 88% with the plain copy of Oñate's letter; the best of 200 shuffled tables, 45%.
+
+With the two series together the alignment has been repeated, word by word, and some 35 signs that had no value, or only a piece of the
+word, are added or corrected. The most used:
+
+| pon | fan | b- | q-, g- | 190 | tal | pen | ft | 38- | 33-, 37-, 77- | 187 | tt- | P | oin |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| para | Francia | consejo | como | señor | tanto | particular | conveniencia | habiendo | hacer | satisfacción | cual | aquella | ocasión |
+
+Also, “156” is “otro” (it was “tro”), and the row *xa, xe, xi, xo* is “cha, che, chi, cho”. The full list, with the counts, is in
+[`valores_para_cardenas_B.tsv`](https://github.com/coforfe/cartas-caracena-onate-1650/blob/main/resultados/valores_para_cardenas_B.tsv). The table above is still v2: it has not been
+measured again with these values.
+
 ### The review of the 14 decipherments, corrected · 29 December 2026
 
 ![Three lines: what the copy said and what the photograph and the key say](docs/img/segunda_lectura_ejemplos.png)
