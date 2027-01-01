@@ -112,7 +112,7 @@ the peace talks, the Spanish silver seized by English ships and Cromwell's gover
 
 ## La clave y el sistema de cifrado
 
-La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650, la A; desde el 11 de noviembre, la B. En las dos, la sílaba escrita cambia la consonante y conserva la vocal, los números de dos cifras van en filas de cinco y hay un nomenclátor de palabras y signos sin valor. Lo que sigue lo escribe `analisis/clave_en_readme_v2.py` desde las tablas selladas y sus ediciones posteriores; no se corrige a mano. Un «·» en la tabla quiere decir «cualquier vocal».
+La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650, la A; desde el 11 de noviembre, la B. En las dos, la sílaba escrita cambia la consonante y conserva la vocal, los números de dos cifras van en filas de cinco y hay un nomenclátor de palabras y signos sin valor. Lo que sigue lo escribe `analisis/clave_en_readme_v3.py` desde las tablas selladas y sus ediciones posteriores; no se corrige a mano. Un «·» en la tabla quiere decir «cualquier vocal».
 
 #### Tabla A: del 7 de septiembre al 4 de noviembre de 1650 (cartas 1-10)
 
@@ -148,15 +148,15 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
 | 50-54 | ta te ti to tu |
 | 57-61 | ja je ji jo ju |
 
-**Letras, números y signos sueltos**: `2` n · `3` a · `4` s · `6` i · `7` v · `18` l · `19` m · `43` no · `55` que · `60` jo · `98` lo · `e` n · `f` o · `g` y · `ig` m · `m` r · `m4` lla · `m=` rr · `n` s · `q` y · `t` c · `u` d · `van` rey · `x` e · `y` f
+**Letras, números y signos sueltos**: `2` n · `3` a · `4` s · `6` i · `7` v · `18` l · `19` m · `43` no · `55` que · `60` jo · `98` lo · `e` n · `f` o · `g` y · `ig` m · `m` r · `m4` lla · `m=` rr · `n` s · `p` x · `q` y · `t` c · `u` d · `van` rey · `x` e · `y` f
 
-**Sílabas que no siguen su fila**: `da` ba · `de` be · `fe` che · `fo` yo · `lo` po · `pe` ye · `po` yo · `qi` ne · `si` te · `so` ta · `ti` mi · `xe` ce
+**Sílabas que no siguen su fila**: `da` ba · `de` be · `fe` che · `fo` yo · `lo` po · `pe` ye · `po` yo · `pu` yu · `qi` ne · `si` te · `so` ta · `ti` mi · `xe` ce
 
-**Nomenclátor: palabras con signo propio**: `10` aviso · `70` bien · `72` buenos · `74` como · `75` consejo · `85` consideracion · `93` conveniente · `124` ellos · `135` hecho · `136` particular · `144` mucho · `163` otra · `176` particular · `177` para · `192` resolucion · `207` señor · `2ot` satisfacion · `D` ingles · `dil` su magestad · `dol` estado · `fal` flandes · `fil` francia · `fol` frances · `gi` catolico · `go` ciudad · `gos` gente · `gu` guerra · `gus` guerra · `lot` carta · `mil` mente · `mol` medio · `mul` ministro · `pol` portugal · `poz` portugal · `rog` secretaria · `t-` aquello · `ten` tiempo · `tin` todos · `tos` trata · `vin` v.e.
+**Nomenclátor: palabras con signo propio**: `10` aviso · `70` bien · `72` buenos · `74` como · `75` consejo · `85` consideracion · `93` conveniente · `124` ellos · `135` hecho · `136` particular · `144` mucho · `153` orden · `163` otra · `176` particular · `177` para · `179` quenta · `180` quanto · `192` resolucion · `207` señor · `2ot` satisfacion · `D` ingles · `dil` su magestad · `dol` estado · `fal` flandes · `fil` francia · `fol` frances · `gi` catolico · `go` ciudad · `gos` gente · `gu` guerra · `gus` guerra · `hac` haviendo · `lot` carta · `mil` mente · `mol` medio · `mul` ministro · `pol` portugal · `poz` portugal · `rog` secretaria · `sil` su magestad · `t-` aquello · `ten` tiempo · `tin` todos · `tos` trata · `vin` v.e.
 
 **Signos sin valor** (nulos o de puntuación): `/` · `4*`
 
-*La tabla A se cerró y se selló antes de la prueba 1. Después, como edición, se añadieron pe = ye, 2 = n y 4 = s, tres valores de la clave K2 de Cyphersolver (`albornoz1648`) que suben un poco el parecido (`resultados/edicion_tabla_a_v3.txt`). Las equivalencias de palabra con pocos casos son menos seguras.*
+*La tabla A se cerró y se selló antes de la prueba 1. Después, como edición, se añadieron pe = ye, 2 = n y 4 = s, tres valores de la clave K2 de Cyphersolver (`albornoz1648`) que suben un poco el parecido (`resultados/edicion_tabla_a_v3.txt`), y siete más con la carta de Laura y K2c: 153, 179, 180, hac, p, sil y pu (`resultados/edicion_tabla_a_v4.txt`). Las equivalencias de palabra con pocos casos son menos seguras.*
 
 #### Tabla B: del 11 de noviembre de 1650 a diciembre de 1653 (cartas 11-37)
 
@@ -203,6 +203,28 @@ La embajada usó dos tablas de la misma familia: hasta el 4 de noviembre de 1650
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### La tabla A servía también en Génova, y siete valores nuevos · 1 de enero de 2027
+
+Diego de Laura, secretario de la embajada en Génova, escribió el 18 de marzo de 1650 con la misma tabla A:
+[carta-laura-1650](https://github.com/coforfe/carta-laura-1650). Como esa carta tiene copia en claro, da el valor de signos que aquí
+estaban vacíos. Cuatro se confirman en estas cartas, con el descifrado de la época delante, y un quinto con una excepción:
+
+| Signo | Vale | Dónde se ve aquí |
+|:---:|:---:|:---|
+| 153 | orden | «ordenes», «por su orden», «en orden a», «de la orden» (cartas 6, 9 y 10) |
+| 180 | quanto | «en quanto pudiese», «quanto se continuan», «quanto puedo», «quanto pudiere» (cartas 3, 4 y 9) |
+| 179 | quenta | «dado ya quenta» (carta 7) |
+| hac | haviendo | «haviendo pedido» (carta 10) |
+| p | x | «expugnacion», «exito», «experiencias», «execucion» (cartas 9 y 10); en contra, «protesto» (carta 3) |
+
+Con ellos entran *sil* = su Magestad, que ya estaba en la ampliación K2c de Brice Dudout, y *pu* = yu («ayudara», carta 9, una sola vez). Es una
+edición, no una prueba: el parecido de las cartas 1-10 pasa de 0,8789 a 0,8813 (`resultados/edicion_tabla_a_v4.txt`). De Laura queda fuera
+209 = secretario, que aquí no sube el parecido. Los sitios, uno a uno, están en `resultados/atestacion_valores_a_v4.tsv`.
+
+Ese archivo recoge además *xo* = ho («hostilidad», «homicidios», «ahorcados», «Orcades») y *xu* = hu («huviera», «humillaba», «hubo»; en contra,
+«hara»), dos valores que la tabla A ya daba y que en la carta del 24 de noviembre de 1649 de la carpeta
+[`penaranda1649`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/penaranda1649) seguían sin confirmar.
 
 ### La tabla B servía también en Milán y Nápoles · 1 de enero de 2027
 
@@ -313,7 +335,7 @@ Los programas solo leen las transcripciones de estas cartas. Las fotos no van en
 python3 -I analisis/prueba_cotejo.py . comprobar
 python3 -I analisis/prueba_tabla_b.py . comprobar
 python3 -I analisis/leer_todas.py .
-python3 -I analisis/clave_en_readme_v2.py .
+python3 -I analisis/clave_en_readme_v3.py .
 ```
 
 ## Licencia y créditos

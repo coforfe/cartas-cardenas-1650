@@ -113,7 +113,7 @@ en diciembre.
 
 ## The key and the cipher system
 
-The embassy used two tables of the same family: table A until 4 November 1650 and table B from 11 November. In both, a written syllable changes its consonant and keeps its vowel, two-digit numbers go in rows of five, and there is a nomenclator of words and signs with no value. What follows is written by `analisis/clave_en_readme_v2.py` from the sealed tables and their later editions; it is not edited by hand. A «·» in the table stands for «any vowel».
+The embassy used two tables of the same family: table A until 4 November 1650 and table B from 11 November. In both, a written syllable changes its consonant and keeps its vowel, two-digit numbers go in rows of five, and there is a nomenclator of words and signs with no value. What follows is written by `analisis/clave_en_readme_v3.py` from the sealed tables and their later editions; it is not edited by hand. A «·» in the table stands for «any vowel».
 
 #### Table A: 7 September to 4 November 1650 (letters 1-10)
 
@@ -149,15 +149,15 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
 | 50-54 | ta te ti to tu |
 | 57-61 | ja je ji jo ju |
 
-**Single letters, numbers and signs**: `2` n · `3` a · `4` s · `6` i · `7` v · `18` l · `19` m · `43` no · `55` que · `60` jo · `98` lo · `e` n · `f` o · `g` y · `ig` m · `m` r · `m4` lla · `m=` rr · `n` s · `q` y · `t` c · `u` d · `van` rey · `x` e · `y` f
+**Single letters, numbers and signs**: `2` n · `3` a · `4` s · `6` i · `7` v · `18` l · `19` m · `43` no · `55` que · `60` jo · `98` lo · `e` n · `f` o · `g` y · `ig` m · `m` r · `m4` lla · `m=` rr · `n` s · `p` x · `q` y · `t` c · `u` d · `van` rey · `x` e · `y` f
 
-**Syllables that do not follow their row**: `da` ba · `de` be · `fe` che · `fo` yo · `lo` po · `pe` ye · `po` yo · `qi` ne · `si` te · `so` ta · `ti` mi · `xe` ce
+**Syllables that do not follow their row**: `da` ba · `de` be · `fe` che · `fo` yo · `lo` po · `pe` ye · `po` yo · `pu` yu · `qi` ne · `si` te · `so` ta · `ti` mi · `xe` ce
 
-**Nomenclator: words with a sign of their own**: `10` aviso · `70` bien · `72` buenos · `74` como · `75` consejo · `85` consideracion · `93` conveniente · `124` ellos · `135` hecho · `136` particular · `144` mucho · `163` otra · `176` particular · `177` para · `192` resolucion · `207` señor · `2ot` satisfacion · `D` ingles · `dil` su magestad · `dol` estado · `fal` flandes · `fil` francia · `fol` frances · `gi` catolico · `go` ciudad · `gos` gente · `gu` guerra · `gus` guerra · `lot` carta · `mil` mente · `mol` medio · `mul` ministro · `pol` portugal · `poz` portugal · `rog` secretaria · `t-` aquello · `ten` tiempo · `tin` todos · `tos` trata · `vin` v.e.
+**Nomenclator: words with a sign of their own**: `10` aviso · `70` bien · `72` buenos · `74` como · `75` consejo · `85` consideracion · `93` conveniente · `124` ellos · `135` hecho · `136` particular · `144` mucho · `153` orden · `163` otra · `176` particular · `177` para · `179` quenta · `180` quanto · `192` resolucion · `207` señor · `2ot` satisfacion · `D` ingles · `dil` su magestad · `dol` estado · `fal` flandes · `fil` francia · `fol` frances · `gi` catolico · `go` ciudad · `gos` gente · `gu` guerra · `gus` guerra · `hac` haviendo · `lot` carta · `mil` mente · `mol` medio · `mul` ministro · `pol` portugal · `poz` portugal · `rog` secretaria · `sil` su magestad · `t-` aquello · `ten` tiempo · `tin` todos · `tos` trata · `vin` v.e.
 
 **Signs with no value** (nulls or punctuation): `/` · `4*`
 
-*Table A was closed and sealed before test 1. Later, as an edition, pe = ye, 2 = n and 4 = s were added: three values of Cyphersolver's K2 key (`albornoz1648`) that raise the match slightly (`resultados/edicion_tabla_a_v3.txt`). Word equivalents with few cases are less certain.*
+*Table A was closed and sealed before test 1. Later, as an edition, pe = ye, 2 = n and 4 = s were added: three values of Cyphersolver's K2 key (`albornoz1648`) that raise the match slightly (`resultados/edicion_tabla_a_v3.txt`), and seven more from Laura's letter and K2c: 153, 179, 180, hac, p, sil and pu (`resultados/edicion_tabla_a_v4.txt`). Word equivalents with few cases are less certain.*
 
 #### Table B: 11 November 1650 to December 1653 (letters 11-37)
 
@@ -204,6 +204,28 @@ The embassy used two tables of the same family: table A until 4 November 1650 an
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### Table A was also used in Genoa, and seven new values · 1 January 2027
+
+Diego de Laura, secretary of the embassy in Genoa, wrote on 18 March 1650 with the same table A:
+[carta-laura-1650](https://github.com/coforfe/carta-laura-1650). That letter has a copy in clear, so it gives the value of signs that were
+empty here. Four are confirmed in these letters against the period decipherment, and a fifth with one exception:
+
+| Sign | Value | Where it is seen here |
+|:---:|:---:|:---|
+| 153 | orden | «ordenes», «por su orden», «en orden a», «de la orden» (letters 6, 9 and 10) |
+| 180 | quanto | «en quanto pudiese», «quanto se continuan», «quanto puedo», «quanto pudiere» (letters 3, 4 and 9) |
+| 179 | quenta | «dado ya quenta» (letter 7) |
+| hac | haviendo | «haviendo pedido» (letter 10) |
+| p | x | «expugnacion», «exito», «experiencias», «execucion» (letters 9 and 10); against, «protesto» (letter 3) |
+
+With them enter *sil* = su Magestad, already in Brice Dudout's extension K2c, and *pu* = yu («ayudara», letter 9, once only). This is an
+edition, not a test: the match of letters 1-10 goes from 0.8789 to 0.8813 (`resultados/edicion_tabla_a_v4.txt`). Of Laura's values,
+209 = secretario stays out: it does not raise the match here. The places, one by one, are in `resultados/atestacion_valores_a_v4.tsv`.
+
+That file also lists *xo* = ho («hostilidad», «homicidios», «ahorcados», «Orcades») and *xu* = hu («huviera», «humillaba», «hubo»; against,
+«hara»), two values that table A already gave and that were still unconfirmed in the letter of 24 November 1649 of the folder
+[`penaranda1649`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/penaranda1649).
 
 ### Table B was also used in Milan and Naples · 1 January 2027
 
@@ -316,7 +338,7 @@ The programs only read the transcriptions of these letters. The photos are not i
 python3 -I analisis/prueba_cotejo.py . comprobar
 python3 -I analisis/prueba_tabla_b.py . comprobar
 python3 -I analisis/leer_todas.py .
-python3 -I analisis/clave_en_readme_v2.py .
+python3 -I analisis/clave_en_readme_v3.py .
 ```
 
 ## Licence and credits

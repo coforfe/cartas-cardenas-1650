@@ -1,0 +1,34 @@
+# Dónde aparece cada valor en las cartas 1-10 y qué palabra da allí el descifrado de la época. Mirado el 2027-01-01 en las copias de los lectores;
+# los sitios de xo, xu y pu, menos 046_16, también en la foto. En la carta 7, cuatro «xo?» (038_06, 039_06, 039_15, 040_01) son en la foto una sola x en forma
+# de ocho, que vale e (fuerças, pueda, fuerças, llegado): no son xo.
+signo	valor	carta	cifra	descifrado	palabra	veredicto
+xo	ho	04	022_14	025_10	hostilidad	a favor
+xo	ho	05	026_13	029_14	homicidios	a favor
+xo	ho	05	027_02	029_16	ahorcados	a favor
+xo	ho	08	046_16	048_04	ostilidad	a favor
+xo	ho	10	057_08	060_09	Orcades	a favor
+xu	hu	01	003_22	006_07	huviera	a favor
+xu	hu	03	014_22	018_06	humillaba	a favor
+xu	hu	10	059_04	060_20	hubo	a favor
+xu	hu	09	052_02	054_18	hara	en contra (el signo puede ser xa)
+xu	hu	09	052_14	055_06	uy[…] (huyó; cortado por el margen)	no cuenta
+pu	yu	09	052_06	054_22	ayudara	a favor
+153	orden	06	034_10	035_22	ordenes	a favor
+153	orden	09	051_05	053_20	por su orden	a favor
+153	orden	09	052_05	054_20	en orden a	a favor
+153	orden	10	059_01	060_16	de la orden	a favor
+153	orden	06	034_13			sin localizar
+180	quanto	03	015_01	018_08	en quanto pudiese	a favor
+180	quanto	04	022_14	025_11	quanto se continuan	a favor
+180	quanto	09	051_08	053_24	quanto puedo	a favor
+180	quanto	09	052_02	054_18	q[uan]to pudiere	a favor
+180	quanto	04	022_07			sin localizar
+179	quenta	07	039_18	042_06	dado ya quenta	a favor
+179	quenta	06	034_16			sin localizar
+hac	haviendo	10	059_02	060_18	haviendo pedido	a favor
+p	x	09	052_09	054_25	expugnacion	a favor
+p	x	10	057_10	060_10	exito	a favor
+p	x	10	057_12	060_13	experiencias	a favor
+p	x	10	058_01	060_16	execucion	a favor
+p	x	03	014_22	018_06	protesto	en contra
+p	x	03	015_05			sin localizar

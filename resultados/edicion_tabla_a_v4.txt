@@ -1,0 +1,13 @@
+# Edición v4 de la tabla A. Parecido ponderado por longitud, cartas 1-10. Base (tabla A v3): 0.8789
+signo	valor	veces_en_1-10	valor_tabla_A	parecido_con_el_valor	diferencia	entra
+153	orden	5	None	0.8796	+0.0007	sí
+179	quenta	2	None	0.8789	+0.0000	sí
+180	quanto	5	None	0.8795	+0.0007	sí
+209	secretario	1	None	0.8787	-0.0002	no
+hac	haviendo	1	None	0.8792	+0.0003	sí
+p	x	6	None	0.8790	+0.0001	sí
+sil	su magestad	4	None	0.8794	+0.0005	sí
+xu	hu	5	hu	0.8789	+0.0000	no
+pu	yu	1	None	0.8790	+0.0001	sí
+# Con los aceptados juntos (153 = orden, 179 = quenta, 180 = quanto, hac = haviendo, p = x, sil = su magestad, pu = yu): 0.8813 (+0.0024)
+# Por carta, antes -> después: 1: 0.951 -> 0.951; 2: 0.935 -> 0.935; 3: 0.891 -> 0.893; 4: 0.887 -> 0.889; 5: 0.898 -> 0.898; 6: 0.823 -> 0.821; 7: 0.806 -> 0.811; 8: 0.850 -> 0.850; 9: 0.877 -> 0.883; 10: 0.867 -> 0.879
